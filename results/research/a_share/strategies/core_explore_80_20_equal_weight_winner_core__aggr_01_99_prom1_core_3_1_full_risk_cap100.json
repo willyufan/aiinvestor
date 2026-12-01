@@ -13,9 +13,9 @@
       "sample_tag_label": "2017窗口",
       "summary_meta": {
         "sample_start": "2017-01-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2017-01 起",
         "sample_short_label": "2017-01",
@@ -28,55 +28,60 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9122,
+      "target_total_exposure": 0.9219,
       "latest_weights": [
         {
           "ts_code": "300760.SZ",
           "name": "迈瑞医疗",
-          "weight": 0.821089
+          "weight": 0.804934
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.087757
+          "weight": 0.07815
         },
         {
-          "ts_code": "601998.SH",
-          "name": "中信银行",
-          "weight": 0.016453
+          "ts_code": "601838.SH",
+          "name": "成都银行",
+          "weight": 0.017541
+        },
+        {
+          "ts_code": "603939.SH",
+          "name": "益丰药房",
+          "weight": 0.017505
         },
         {
           "ts_code": "600887.SH",
           "name": "伊利股份",
-          "weight": 0.016085
+          "weight": 0.017479
         },
         {
-          "ts_code": "688029.SH",
-          "name": "南微医学",
-          "weight": 0.015739
+          "ts_code": "601998.SH",
+          "name": "中信银行",
+          "weight": 0.016824
         },
         {
-          "ts_code": "600079.SH",
-          "name": "ST人福",
-          "weight": 0.015041
+          "ts_code": "601728.SH",
+          "name": "中国电信",
+          "weight": 0.016225
         },
         {
-          "ts_code": "002818.SZ",
-          "name": "富森美",
-          "weight": 0.014103
+          "ts_code": "601088.SH",
+          "name": "中国神华",
+          "weight": 0.016111
         },
         {
-          "ts_code": "688505.SH",
-          "name": "复旦张江",
-          "weight": 0.013732
+          "ts_code": "603198.SH",
+          "name": "迎驾贡酒",
+          "weight": 0.015231
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -558,6 +563,10 @@
         {
           "date": "2026-11-30",
           "nav": 0.258091
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 0.258398
         }
       ],
       "snapshots": [
@@ -7568,117 +7577,70 @@
               "weight": 0.013732
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "300760.SZ",
+              "name": "迈瑞医疗",
+              "weight": 0.804934
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.07815
+            },
+            {
+              "ts_code": "601838.SH",
+              "name": "成都银行",
+              "weight": 0.017541
+            },
+            {
+              "ts_code": "603939.SH",
+              "name": "益丰药房",
+              "weight": 0.017505
+            },
+            {
+              "ts_code": "600887.SH",
+              "name": "伊利股份",
+              "weight": 0.017479
+            },
+            {
+              "ts_code": "601998.SH",
+              "name": "中信银行",
+              "weight": 0.016824
+            },
+            {
+              "ts_code": "601728.SH",
+              "name": "中国电信",
+              "weight": 0.016225
+            },
+            {
+              "ts_code": "601088.SH",
+              "name": "中国神华",
+              "weight": 0.016111
+            },
+            {
+              "ts_code": "603198.SH",
+              "name": "迎驾贡酒",
+              "weight": 0.015231
+            }
+          ]
         }
       ],
       "split_view": {},
-      "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
-        "risk_state": "risk_off",
-        "target_total_exposure": 1.0,
-        "market_momentum": -0.1195,
-        "holdings": [
-          {
-            "ts_code": "300760.SZ",
-            "name": "迈瑞医疗",
-            "weight": 0.804304
-          },
-          {
-            "ts_code": "300357.SZ",
-            "name": "我武生物",
-            "weight": 0.017734
-          },
-          {
-            "ts_code": "603129.SH",
-            "name": "春风动力",
-            "weight": 0.017524
-          },
-          {
-            "ts_code": "688235.SH",
-            "name": "百济神州-U",
-            "weight": 0.017075
-          },
-          {
-            "ts_code": "688581.SH",
-            "name": "安杰思",
-            "weight": 0.016716
-          },
-          {
-            "ts_code": "002233.SZ",
-            "name": "塔牌集团",
-            "weight": 0.016267
-          },
-          {
-            "ts_code": "002032.SZ",
-            "name": "苏泊尔",
-            "weight": 0.016237
-          },
-          {
-            "ts_code": "688617.SH",
-            "name": "惠泰医疗",
-            "weight": 0.009517
-          },
-          {
-            "ts_code": "600809.SH",
-            "name": "山西汾酒",
-            "weight": 0.009252
-          },
-          {
-            "ts_code": "603198.SH",
-            "name": "迎驾贡酒",
-            "weight": 0.008965
-          },
-          {
-            "ts_code": "600428.SH",
-            "name": "中远海特",
-            "weight": 0.008754
-          },
-          {
-            "ts_code": "002262.SZ",
-            "name": "恩华药业",
-            "weight": 0.008716
-          },
-          {
-            "ts_code": "600018.SH",
-            "name": "上港集团",
-            "weight": 0.008315
-          },
-          {
-            "ts_code": "688293.SH",
-            "name": "奥浦迈",
-            "weight": 0.008278
-          },
-          {
-            "ts_code": "600398.SH",
-            "name": "海澜之家",
-            "weight": 0.008164
-          },
-          {
-            "ts_code": "603658.SH",
-            "name": "安图生物",
-            "weight": 0.008124
-          },
-          {
-            "ts_code": "600377.SH",
-            "name": "宁沪高速",
-            "weight": 0.008096
-          },
-          {
-            "ts_code": "600674.SH",
-            "name": "川投能源",
-            "weight": 0.00796
-          }
-        ]
-      }
+      "month_end_preview": {}
     },
     "since_2020_01": {
       "sample_tag": "since_2020_01",
       "sample_tag_label": "2020窗口",
       "summary_meta": {
         "sample_start": "2020-01-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2020-01 起",
         "sample_short_label": "2020-01",
@@ -7691,55 +7653,60 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9112,
+      "target_total_exposure": 0.9226,
       "latest_weights": [
         {
-          "ts_code": "688169.SH",
-          "name": "石头科技",
-          "weight": 0.807955
+          "ts_code": "600941.SH",
+          "name": "中国移动",
+          "weight": 0.804243
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.088788
+          "weight": 0.077412
         },
         {
           "ts_code": "601998.SH",
           "name": "中信银行",
-          "weight": 0.020614
+          "weight": 0.018486
+        },
+        {
+          "ts_code": "601838.SH",
+          "name": "成都银行",
+          "weight": 0.017602
+        },
+        {
+          "ts_code": "603939.SH",
+          "name": "益丰药房",
+          "weight": 0.017566
         },
         {
           "ts_code": "600887.SH",
           "name": "伊利股份",
-          "weight": 0.017795
+          "weight": 0.016958
         },
         {
-          "ts_code": "688029.SH",
-          "name": "南微医学",
-          "weight": 0.017413
+          "ts_code": "601728.SH",
+          "name": "中国电信",
+          "weight": 0.016282
         },
         {
-          "ts_code": "600079.SH",
-          "name": "ST人福",
-          "weight": 0.01664
+          "ts_code": "601088.SH",
+          "name": "中国神华",
+          "weight": 0.016168
         },
         {
-          "ts_code": "002818.SZ",
-          "name": "富森美",
-          "weight": 0.015603
-        },
-        {
-          "ts_code": "688505.SH",
-          "name": "复旦张江",
-          "weight": 0.015192
+          "ts_code": "603198.SH",
+          "name": "迎驾贡酒",
+          "weight": 0.015284
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -8077,6 +8044,10 @@
         {
           "date": "2026-11-30",
           "nav": 0.119292
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 0.120895
         }
       ],
       "snapshots": [
@@ -12406,117 +12377,70 @@
               "weight": 0.015192
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "600941.SH",
+              "name": "中国移动",
+              "weight": 0.804243
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.077412
+            },
+            {
+              "ts_code": "601998.SH",
+              "name": "中信银行",
+              "weight": 0.018486
+            },
+            {
+              "ts_code": "601838.SH",
+              "name": "成都银行",
+              "weight": 0.017602
+            },
+            {
+              "ts_code": "603939.SH",
+              "name": "益丰药房",
+              "weight": 0.017566
+            },
+            {
+              "ts_code": "600887.SH",
+              "name": "伊利股份",
+              "weight": 0.016958
+            },
+            {
+              "ts_code": "601728.SH",
+              "name": "中国电信",
+              "weight": 0.016282
+            },
+            {
+              "ts_code": "601088.SH",
+              "name": "中国神华",
+              "weight": 0.016168
+            },
+            {
+              "ts_code": "603198.SH",
+              "name": "迎驾贡酒",
+              "weight": 0.015284
+            }
+          ]
         }
       ],
       "split_view": {},
-      "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
-        "risk_state": "risk_off",
-        "target_total_exposure": 1.0,
-        "market_momentum": -0.1195,
-        "holdings": [
-          {
-            "ts_code": "603195.SH",
-            "name": "公牛集团",
-            "weight": 0.804302
-          },
-          {
-            "ts_code": "300357.SZ",
-            "name": "我武生物",
-            "weight": 0.017734
-          },
-          {
-            "ts_code": "603129.SH",
-            "name": "春风动力",
-            "weight": 0.017524
-          },
-          {
-            "ts_code": "688235.SH",
-            "name": "百济神州-U",
-            "weight": 0.017075
-          },
-          {
-            "ts_code": "688581.SH",
-            "name": "安杰思",
-            "weight": 0.016716
-          },
-          {
-            "ts_code": "002233.SZ",
-            "name": "塔牌集团",
-            "weight": 0.016267
-          },
-          {
-            "ts_code": "002032.SZ",
-            "name": "苏泊尔",
-            "weight": 0.016237
-          },
-          {
-            "ts_code": "688617.SH",
-            "name": "惠泰医疗",
-            "weight": 0.009525
-          },
-          {
-            "ts_code": "600809.SH",
-            "name": "山西汾酒",
-            "weight": 0.009257
-          },
-          {
-            "ts_code": "603198.SH",
-            "name": "迎驾贡酒",
-            "weight": 0.008974
-          },
-          {
-            "ts_code": "600428.SH",
-            "name": "中远海特",
-            "weight": 0.008753
-          },
-          {
-            "ts_code": "002262.SZ",
-            "name": "恩华药业",
-            "weight": 0.008714
-          },
-          {
-            "ts_code": "600018.SH",
-            "name": "上港集团",
-            "weight": 0.008317
-          },
-          {
-            "ts_code": "688293.SH",
-            "name": "奥浦迈",
-            "weight": 0.008271
-          },
-          {
-            "ts_code": "600398.SH",
-            "name": "海澜之家",
-            "weight": 0.008156
-          },
-          {
-            "ts_code": "603658.SH",
-            "name": "安图生物",
-            "weight": 0.008124
-          },
-          {
-            "ts_code": "600377.SH",
-            "name": "宁沪高速",
-            "weight": 0.008095
-          },
-          {
-            "ts_code": "600674.SH",
-            "name": "川投能源",
-            "weight": 0.007958
-          }
-        ]
-      }
+      "month_end_preview": {}
     },
     "since_2023_01": {
       "sample_tag": "since_2023_01",
       "sample_tag_label": "2023窗口",
       "summary_meta": {
         "sample_start": "2023-01-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2023-01 起",
         "sample_short_label": "2023-01",
@@ -12529,55 +12453,60 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9092,
+      "target_total_exposure": 0.9263,
       "latest_weights": [
         {
           "ts_code": "301269.SZ",
           "name": "华大九天",
-          "weight": 0.806525
+          "weight": 0.832846
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.090819
-        },
-        {
-          "ts_code": "601998.SH",
-          "name": "中信银行",
-          "weight": 0.019381
+          "weight": 0.073687
         },
         {
           "ts_code": "600887.SH",
           "name": "伊利股份",
-          "weight": 0.01794
+          "weight": 0.015825
         },
         {
-          "ts_code": "688029.SH",
-          "name": "南微医学",
-          "weight": 0.017539
+          "ts_code": "603939.SH",
+          "name": "益丰药房",
+          "weight": 0.015121
         },
         {
-          "ts_code": "600079.SH",
-          "name": "ST人福",
-          "weight": 0.016769
+          "ts_code": "601728.SH",
+          "name": "中国电信",
+          "weight": 0.014031
         },
         {
-          "ts_code": "002818.SZ",
-          "name": "富森美",
-          "weight": 0.015731
+          "ts_code": "601088.SH",
+          "name": "中国神华",
+          "weight": 0.014013
         },
         {
-          "ts_code": "688505.SH",
-          "name": "复旦张江",
-          "weight": 0.015295
+          "ts_code": "601658.SH",
+          "name": "邮储银行",
+          "weight": 0.014008
+        },
+        {
+          "ts_code": "603198.SH",
+          "name": "迎驾贡酒",
+          "weight": 0.013234
+        },
+        {
+          "ts_code": "601998.SH",
+          "name": "中信银行",
+          "weight": 0.007234
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -12771,6 +12700,10 @@
         {
           "date": "2026-11-30",
           "nav": 1.324329
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 1.250182
         }
       ],
       "snapshots": [
@@ -15174,117 +15107,70 @@
               "weight": 0.015295
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "301269.SZ",
+              "name": "华大九天",
+              "weight": 0.832846
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.073687
+            },
+            {
+              "ts_code": "600887.SH",
+              "name": "伊利股份",
+              "weight": 0.015825
+            },
+            {
+              "ts_code": "603939.SH",
+              "name": "益丰药房",
+              "weight": 0.015121
+            },
+            {
+              "ts_code": "601728.SH",
+              "name": "中国电信",
+              "weight": 0.014031
+            },
+            {
+              "ts_code": "601088.SH",
+              "name": "中国神华",
+              "weight": 0.014013
+            },
+            {
+              "ts_code": "601658.SH",
+              "name": "邮储银行",
+              "weight": 0.014008
+            },
+            {
+              "ts_code": "603198.SH",
+              "name": "迎驾贡酒",
+              "weight": 0.013234
+            },
+            {
+              "ts_code": "601998.SH",
+              "name": "中信银行",
+              "weight": 0.007234
+            }
+          ]
         }
       ],
       "split_view": {},
-      "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
-        "risk_state": "risk_off",
-        "target_total_exposure": 1.0,
-        "market_momentum": -0.1195,
-        "holdings": [
-          {
-            "ts_code": "301269.SZ",
-            "name": "华大九天",
-            "weight": 0.804272
-          },
-          {
-            "ts_code": "300357.SZ",
-            "name": "我武生物",
-            "weight": 0.017779
-          },
-          {
-            "ts_code": "603129.SH",
-            "name": "春风动力",
-            "weight": 0.017578
-          },
-          {
-            "ts_code": "688235.SH",
-            "name": "百济神州-U",
-            "weight": 0.017146
-          },
-          {
-            "ts_code": "688581.SH",
-            "name": "安杰思",
-            "weight": 0.016599
-          },
-          {
-            "ts_code": "002233.SZ",
-            "name": "塔牌集团",
-            "weight": 0.016282
-          },
-          {
-            "ts_code": "002032.SZ",
-            "name": "苏泊尔",
-            "weight": 0.016167
-          },
-          {
-            "ts_code": "688617.SH",
-            "name": "惠泰医疗",
-            "weight": 0.009533
-          },
-          {
-            "ts_code": "600809.SH",
-            "name": "山西汾酒",
-            "weight": 0.009268
-          },
-          {
-            "ts_code": "603198.SH",
-            "name": "迎驾贡酒",
-            "weight": 0.008981
-          },
-          {
-            "ts_code": "600428.SH",
-            "name": "中远海特",
-            "weight": 0.008746
-          },
-          {
-            "ts_code": "002262.SZ",
-            "name": "恩华药业",
-            "weight": 0.008731
-          },
-          {
-            "ts_code": "600018.SH",
-            "name": "上港集团",
-            "weight": 0.008307
-          },
-          {
-            "ts_code": "688293.SH",
-            "name": "奥浦迈",
-            "weight": 0.008269
-          },
-          {
-            "ts_code": "600398.SH",
-            "name": "海澜之家",
-            "weight": 0.008156
-          },
-          {
-            "ts_code": "603658.SH",
-            "name": "安图生物",
-            "weight": 0.008124
-          },
-          {
-            "ts_code": "600377.SH",
-            "name": "宁沪高速",
-            "weight": 0.008088
-          },
-          {
-            "ts_code": "600674.SH",
-            "name": "川投能源",
-            "weight": 0.007974
-          }
-        ]
-      }
+      "month_end_preview": {}
     },
     "since_2025_01": {
       "sample_tag": "since_2025_01",
       "sample_tag_label": "2025窗口",
       "summary_meta": {
         "sample_start": "2025-01-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2025-01 起",
         "sample_short_label": "2025-01",
@@ -15297,55 +15183,60 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.8941,
+      "target_total_exposure": 0.9239,
       "latest_weights": [
         {
           "ts_code": "688411.SH",
           "name": "海博思创",
-          "weight": 0.775135
+          "weight": 0.821255
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.105943
-        },
-        {
-          "ts_code": "601998.SH",
-          "name": "中信银行",
-          "weight": 0.022131
+          "weight": 0.076058
         },
         {
           "ts_code": "600887.SH",
           "name": "伊利股份",
-          "weight": 0.020852
+          "weight": 0.01976
         },
         {
-          "ts_code": "688029.SH",
-          "name": "南微医学",
-          "weight": 0.020386
+          "ts_code": "603939.SH",
+          "name": "益丰药房",
+          "weight": 0.016155
         },
         {
-          "ts_code": "600079.SH",
-          "name": "ST人福",
-          "weight": 0.019491
+          "ts_code": "601728.SH",
+          "name": "中国电信",
+          "weight": 0.014991
         },
         {
-          "ts_code": "002818.SZ",
-          "name": "富森美",
-          "weight": 0.018285
+          "ts_code": "601088.SH",
+          "name": "中国神华",
+          "weight": 0.014971
         },
         {
-          "ts_code": "688505.SH",
-          "name": "复旦张江",
-          "weight": 0.017778
+          "ts_code": "601658.SH",
+          "name": "邮储银行",
+          "weight": 0.014966
+        },
+        {
+          "ts_code": "603198.SH",
+          "name": "迎驾贡酒",
+          "weight": 0.014139
+        },
+        {
+          "ts_code": "601998.SH",
+          "name": "中信银行",
+          "weight": 0.007704
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -15443,6 +15334,10 @@
         {
           "date": "2026-11-30",
           "nav": 2.064643
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 2.000678
         }
       ],
       "snapshots": [
@@ -16592,117 +16487,70 @@
               "weight": 0.017778
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "688411.SH",
+              "name": "海博思创",
+              "weight": 0.821255
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.076058
+            },
+            {
+              "ts_code": "600887.SH",
+              "name": "伊利股份",
+              "weight": 0.01976
+            },
+            {
+              "ts_code": "603939.SH",
+              "name": "益丰药房",
+              "weight": 0.016155
+            },
+            {
+              "ts_code": "601728.SH",
+              "name": "中国电信",
+              "weight": 0.014991
+            },
+            {
+              "ts_code": "601088.SH",
+              "name": "中国神华",
+              "weight": 0.014971
+            },
+            {
+              "ts_code": "601658.SH",
+              "name": "邮储银行",
+              "weight": 0.014966
+            },
+            {
+              "ts_code": "603198.SH",
+              "name": "迎驾贡酒",
+              "weight": 0.014139
+            },
+            {
+              "ts_code": "601998.SH",
+              "name": "中信银行",
+              "weight": 0.007704
+            }
+          ]
         }
       ],
       "split_view": {},
-      "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
-        "risk_state": "risk_off",
-        "target_total_exposure": 1.0,
-        "market_momentum": -0.1195,
-        "holdings": [
-          {
-            "ts_code": "688411.SH",
-            "name": "海博思创",
-            "weight": 0.804259
-          },
-          {
-            "ts_code": "300357.SZ",
-            "name": "我武生物",
-            "weight": 0.017776
-          },
-          {
-            "ts_code": "603129.SH",
-            "name": "春风动力",
-            "weight": 0.017578
-          },
-          {
-            "ts_code": "688235.SH",
-            "name": "百济神州-U",
-            "weight": 0.017155
-          },
-          {
-            "ts_code": "688581.SH",
-            "name": "安杰思",
-            "weight": 0.016619
-          },
-          {
-            "ts_code": "002233.SZ",
-            "name": "塔牌集团",
-            "weight": 0.016309
-          },
-          {
-            "ts_code": "002032.SZ",
-            "name": "苏泊尔",
-            "weight": 0.016111
-          },
-          {
-            "ts_code": "688617.SH",
-            "name": "惠泰医疗",
-            "weight": 0.009543
-          },
-          {
-            "ts_code": "600809.SH",
-            "name": "山西汾酒",
-            "weight": 0.009275
-          },
-          {
-            "ts_code": "603198.SH",
-            "name": "迎驾贡酒",
-            "weight": 0.008991
-          },
-          {
-            "ts_code": "600428.SH",
-            "name": "中远海特",
-            "weight": 0.008746
-          },
-          {
-            "ts_code": "002262.SZ",
-            "name": "恩华药业",
-            "weight": 0.008731
-          },
-          {
-            "ts_code": "600018.SH",
-            "name": "上港集团",
-            "weight": 0.00831
-          },
-          {
-            "ts_code": "688293.SH",
-            "name": "奥浦迈",
-            "weight": 0.008264
-          },
-          {
-            "ts_code": "600398.SH",
-            "name": "海澜之家",
-            "weight": 0.008149
-          },
-          {
-            "ts_code": "603658.SH",
-            "name": "安图生物",
-            "weight": 0.008124
-          },
-          {
-            "ts_code": "600377.SH",
-            "name": "宁沪高速",
-            "weight": 0.008088
-          },
-          {
-            "ts_code": "600674.SH",
-            "name": "川投能源",
-            "weight": 0.007973
-          }
-        ]
-      }
+      "month_end_preview": {}
     },
     "since_2026_01": {
       "sample_tag": "since_2026_01",
       "sample_tag_label": "2026观察窗",
       "summary_meta": {
         "sample_start": "2026-01-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2026-01 起",
         "sample_short_label": "2026-01",
@@ -16715,55 +16563,60 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.8818,
+      "target_total_exposure": 0.9312,
       "latest_weights": [
         {
           "ts_code": "300765.SZ",
           "name": "新诺威",
-          "weight": 0.749951
+          "weight": 0.830204
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.118231
-        },
-        {
-          "ts_code": "601998.SH",
-          "name": "中信银行",
-          "weight": 0.024027
+          "weight": 0.068817
         },
         {
           "ts_code": "600887.SH",
           "name": "伊利股份",
-          "weight": 0.023183
+          "weight": 0.022172
         },
         {
-          "ts_code": "688029.SH",
-          "name": "南微医学",
-          "weight": 0.022728
+          "ts_code": "603939.SH",
+          "name": "益丰药房",
+          "weight": 0.015357
         },
         {
-          "ts_code": "600079.SH",
-          "name": "ST人福",
-          "weight": 0.021661
+          "ts_code": "601728.SH",
+          "name": "中国电信",
+          "weight": 0.01425
         },
         {
-          "ts_code": "002818.SZ",
-          "name": "富森美",
-          "weight": 0.02041
+          "ts_code": "601088.SH",
+          "name": "中国神华",
+          "weight": 0.014231
         },
         {
-          "ts_code": "688505.SH",
-          "name": "复旦张江",
-          "weight": 0.019809
+          "ts_code": "601658.SH",
+          "name": "邮储银行",
+          "weight": 0.014226
+        },
+        {
+          "ts_code": "603198.SH",
+          "name": "迎驾贡酒",
+          "weight": 0.01344
+        },
+        {
+          "ts_code": "601998.SH",
+          "name": "中信银行",
+          "weight": 0.007303
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -16813,6 +16666,10 @@
         {
           "date": "2026-11-30",
           "nav": 0.408083
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 0.387796
         }
       ],
       "snapshots": [
@@ -17360,108 +17217,61 @@
               "weight": 0.019809
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "300765.SZ",
+              "name": "新诺威",
+              "weight": 0.830204
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.068817
+            },
+            {
+              "ts_code": "600887.SH",
+              "name": "伊利股份",
+              "weight": 0.022172
+            },
+            {
+              "ts_code": "603939.SH",
+              "name": "益丰药房",
+              "weight": 0.015357
+            },
+            {
+              "ts_code": "601728.SH",
+              "name": "中国电信",
+              "weight": 0.01425
+            },
+            {
+              "ts_code": "601088.SH",
+              "name": "中国神华",
+              "weight": 0.014231
+            },
+            {
+              "ts_code": "601658.SH",
+              "name": "邮储银行",
+              "weight": 0.014226
+            },
+            {
+              "ts_code": "603198.SH",
+              "name": "迎驾贡酒",
+              "weight": 0.01344
+            },
+            {
+              "ts_code": "601998.SH",
+              "name": "中信银行",
+              "weight": 0.007303
+            }
+          ]
         }
       ],
       "split_view": {},
-      "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
-        "risk_state": "risk_off",
-        "target_total_exposure": 1.0,
-        "market_momentum": -0.1195,
-        "holdings": [
-          {
-            "ts_code": "603658.SH",
-            "name": "安图生物",
-            "weight": 0.806102
-          },
-          {
-            "ts_code": "300357.SZ",
-            "name": "我武生物",
-            "weight": 0.017638
-          },
-          {
-            "ts_code": "603129.SH",
-            "name": "春风动力",
-            "weight": 0.017442
-          },
-          {
-            "ts_code": "688235.SH",
-            "name": "百济神州-U",
-            "weight": 0.017022
-          },
-          {
-            "ts_code": "688581.SH",
-            "name": "安杰思",
-            "weight": 0.01649
-          },
-          {
-            "ts_code": "002233.SZ",
-            "name": "塔牌集团",
-            "weight": 0.016183
-          },
-          {
-            "ts_code": "002032.SZ",
-            "name": "苏泊尔",
-            "weight": 0.015987
-          },
-          {
-            "ts_code": "688617.SH",
-            "name": "惠泰医疗",
-            "weight": 0.009459
-          },
-          {
-            "ts_code": "600809.SH",
-            "name": "山西汾酒",
-            "weight": 0.009197
-          },
-          {
-            "ts_code": "603198.SH",
-            "name": "迎驾贡酒",
-            "weight": 0.008911
-          },
-          {
-            "ts_code": "600428.SH",
-            "name": "中远海特",
-            "weight": 0.008678
-          },
-          {
-            "ts_code": "002262.SZ",
-            "name": "恩华药业",
-            "weight": 0.008663
-          },
-          {
-            "ts_code": "600018.SH",
-            "name": "上港集团",
-            "weight": 0.008243
-          },
-          {
-            "ts_code": "688293.SH",
-            "name": "奥浦迈",
-            "weight": 0.008205
-          },
-          {
-            "ts_code": "600398.SH",
-            "name": "海澜之家",
-            "weight": 0.008093
-          },
-          {
-            "ts_code": "600377.SH",
-            "name": "宁沪高速",
-            "weight": 0.008025
-          },
-          {
-            "ts_code": "600674.SH",
-            "name": "川投能源",
-            "weight": 0.007913
-          },
-          {
-            "ts_code": "300363.SZ",
-            "name": "博腾股份",
-            "weight": 0.007747
-          }
-        ]
-      }
+      "month_end_preview": {}
     }
   }
 }

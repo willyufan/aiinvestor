@@ -3,7 +3,7 @@
   "display_name": "沪港通Path1 月度等权缓冲(周度低波轻风控32)",
   "market_scope": "hkconnect",
   "path": "path1",
-  "winner_type": "2020-window winner",
+  "winner_type": "2017-window winner",
   "experimental": false,
   "tracked_only": false,
   "frequency": "monthly",
@@ -13,9 +13,9 @@
       "sample_tag_label": "2017窗口",
       "summary_meta": {
         "sample_start": "2017-02-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2017-01 起",
         "sample_short_label": "2017-01",
@@ -28,90 +28,90 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9815,
+      "target_total_exposure": 0.9772,
       "latest_weights": [
         {
-          "ts_code": "01398.HK",
-          "name": "工商银行",
-          "weight": 0.078078
-        },
-        {
-          "ts_code": "02388.HK",
-          "name": "中银香港",
-          "weight": 0.076728
+          "ts_code": "00669.HK",
+          "name": "创科实业",
+          "weight": 0.079901
         },
         {
           "ts_code": "03988.HK",
           "name": "中国银行",
-          "weight": 0.076651
+          "weight": 0.076713
         },
         {
-          "ts_code": "01288.HK",
-          "name": "农业银行",
-          "weight": 0.075465
-        },
-        {
-          "ts_code": "00001.HK",
-          "name": "长和",
-          "weight": 0.074901
+          "ts_code": "01398.HK",
+          "name": "工商银行",
+          "weight": 0.076687
         },
         {
           "ts_code": "00939.HK",
           "name": "建设银行",
-          "weight": 0.074622
+          "weight": 0.074634
         },
         {
           "ts_code": "03328.HK",
           "name": "交通银行",
-          "weight": 0.07205
+          "weight": 0.073798
         },
         {
-          "ts_code": "00002.HK",
-          "name": "中电控股",
-          "weight": 0.069481
+          "ts_code": "01288.HK",
+          "name": "农业银行",
+          "weight": 0.072085
+        },
+        {
+          "ts_code": "02388.HK",
+          "name": "中银香港",
+          "weight": 0.070459
+        },
+        {
+          "ts_code": "03968.HK",
+          "name": "招商银行",
+          "weight": 0.069447
         },
         {
           "ts_code": "00019.HK",
           "name": "太古股份公司A",
-          "weight": 0.066537
+          "weight": 0.067325
         },
         {
           "ts_code": "00005.HK",
           "name": "汇丰控股",
-          "weight": 0.065923
+          "weight": 0.066638
         },
         {
-          "ts_code": "02888.HK",
-          "name": "渣打集团",
-          "weight": 0.065876
-        },
-        {
-          "ts_code": "00293.HK",
-          "name": "国泰航空",
-          "weight": 0.064978
-        },
-        {
-          "ts_code": "00998.HK",
-          "name": "中信银行",
-          "weight": 0.060766
+          "ts_code": "00001.HK",
+          "name": "长和",
+          "weight": 0.064457
         },
         {
           "ts_code": "02359.HK",
           "name": "药明康德",
-          "weight": 0.059454
+          "weight": 0.063905
+        },
+        {
+          "ts_code": "01038.HK",
+          "name": "长江基建集团",
+          "weight": 0.062288
+        },
+        {
+          "ts_code": "00002.HK",
+          "name": "中电控股",
+          "weight": 0.05887
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.018488
+          "weight": 0.022793
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -589,6 +589,10 @@
         {
           "date": "2026-11-30",
           "nav": 5.972477
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 6.014103
         }
       ],
       "snapshots": [
@@ -10073,85 +10077,166 @@
               "weight": 0.018488
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "00669.HK",
+              "name": "创科实业",
+              "weight": 0.079901
+            },
+            {
+              "ts_code": "03988.HK",
+              "name": "中国银行",
+              "weight": 0.076713
+            },
+            {
+              "ts_code": "01398.HK",
+              "name": "工商银行",
+              "weight": 0.076687
+            },
+            {
+              "ts_code": "00939.HK",
+              "name": "建设银行",
+              "weight": 0.074634
+            },
+            {
+              "ts_code": "03328.HK",
+              "name": "交通银行",
+              "weight": 0.073798
+            },
+            {
+              "ts_code": "01288.HK",
+              "name": "农业银行",
+              "weight": 0.072085
+            },
+            {
+              "ts_code": "02388.HK",
+              "name": "中银香港",
+              "weight": 0.070459
+            },
+            {
+              "ts_code": "03968.HK",
+              "name": "招商银行",
+              "weight": 0.069447
+            },
+            {
+              "ts_code": "00019.HK",
+              "name": "太古股份公司A",
+              "weight": 0.067325
+            },
+            {
+              "ts_code": "00005.HK",
+              "name": "汇丰控股",
+              "weight": 0.066638
+            },
+            {
+              "ts_code": "00001.HK",
+              "name": "长和",
+              "weight": 0.064457
+            },
+            {
+              "ts_code": "02359.HK",
+              "name": "药明康德",
+              "weight": 0.063905
+            },
+            {
+              "ts_code": "01038.HK",
+              "name": "长江基建集团",
+              "weight": 0.062288
+            },
+            {
+              "ts_code": "00002.HK",
+              "name": "中电控股",
+              "weight": 0.05887
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.022793
+            }
+          ]
         }
       ],
       "split_view": {},
       "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
+        "preview_as_of": "2026-12-01",
+        "formal_signal_date": "2026-11-30",
         "risk_state": "risk_on",
         "target_total_exposure": 1.0,
-        "market_momentum": 1.4952,
+        "market_momentum": 1.4876,
         "holdings": [
           {
             "ts_code": "00939.HK",
             "name": "建设银行",
-            "weight": 0.078948
-          },
-          {
-            "ts_code": "03988.HK",
-            "name": "中国银行",
-            "weight": 0.077752
+            "weight": 0.076828
           },
           {
             "ts_code": "00300.HK",
             "name": "美的集团",
-            "weight": 0.074347
-          },
-          {
-            "ts_code": "01398.HK",
-            "name": "工商银行",
-            "weight": 0.074255
+            "weight": 0.074681
           },
           {
             "ts_code": "03328.HK",
             "name": "交通银行",
-            "weight": 0.073887
+            "weight": 0.074533
           },
           {
-            "ts_code": "03968.HK",
-            "name": "招商银行",
-            "weight": 0.071494
-          },
-          {
-            "ts_code": "00002.HK",
-            "name": "中电控股",
-            "weight": 0.070482
-          },
-          {
-            "ts_code": "01288.HK",
-            "name": "农业银行",
-            "weight": 0.070298
-          },
-          {
-            "ts_code": "01038.HK",
-            "name": "长江基建集团",
-            "weight": 0.06993
-          },
-          {
-            "ts_code": "00019.HK",
-            "name": "太古股份公司A",
-            "weight": 0.068458
-          },
-          {
-            "ts_code": "00006.HK",
-            "name": "电能实业",
-            "weight": 0.068366
-          },
-          {
-            "ts_code": "01997.HK",
-            "name": "九龙仓置业",
-            "weight": 0.067537
+            "ts_code": "03988.HK",
+            "name": "中国银行",
+            "weight": 0.073792
           },
           {
             "ts_code": "00669.HK",
             "name": "创科实业",
-            "weight": 0.067353
+            "weight": 0.073718
           },
           {
-            "ts_code": "02388.HK",
-            "name": "中银香港",
-            "weight": 0.066893
+            "ts_code": "01113.HK",
+            "name": "长实集团",
+            "weight": 0.073644
+          },
+          {
+            "ts_code": "01398.HK",
+            "name": "工商银行",
+            "weight": 0.072016
+          },
+          {
+            "ts_code": "01816.HK",
+            "name": "中广核电力",
+            "weight": 0.071645
+          },
+          {
+            "ts_code": "00006.HK",
+            "name": "电能实业",
+            "weight": 0.068832
+          },
+          {
+            "ts_code": "00002.HK",
+            "name": "中电控股",
+            "weight": 0.068684
+          },
+          {
+            "ts_code": "09987.HK",
+            "name": "百胜中国",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01288.HK",
+            "name": "农业银行",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01038.HK",
+            "name": "长江基建集团",
+            "weight": 0.06787
+          },
+          {
+            "ts_code": "03968.HK",
+            "name": "招商银行",
+            "weight": 0.067722
           }
         ]
       }
@@ -10161,9 +10246,9 @@
       "sample_tag_label": "2020窗口",
       "summary_meta": {
         "sample_start": "2020-02-03",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2020-01 起",
         "sample_short_label": "2020-01",
@@ -10176,90 +10261,90 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9815,
+      "target_total_exposure": 0.9772,
       "latest_weights": [
         {
-          "ts_code": "01398.HK",
-          "name": "工商银行",
-          "weight": 0.078078
-        },
-        {
-          "ts_code": "02388.HK",
-          "name": "中银香港",
-          "weight": 0.076728
+          "ts_code": "00669.HK",
+          "name": "创科实业",
+          "weight": 0.079901
         },
         {
           "ts_code": "03988.HK",
           "name": "中国银行",
-          "weight": 0.076651
+          "weight": 0.076713
         },
         {
-          "ts_code": "01288.HK",
-          "name": "农业银行",
-          "weight": 0.075465
-        },
-        {
-          "ts_code": "00001.HK",
-          "name": "长和",
-          "weight": 0.074901
+          "ts_code": "01398.HK",
+          "name": "工商银行",
+          "weight": 0.076687
         },
         {
           "ts_code": "00939.HK",
           "name": "建设银行",
-          "weight": 0.074622
+          "weight": 0.074634
         },
         {
           "ts_code": "03328.HK",
           "name": "交通银行",
-          "weight": 0.07205
+          "weight": 0.073798
         },
         {
-          "ts_code": "00002.HK",
-          "name": "中电控股",
-          "weight": 0.069481
+          "ts_code": "01288.HK",
+          "name": "农业银行",
+          "weight": 0.072085
+        },
+        {
+          "ts_code": "02388.HK",
+          "name": "中银香港",
+          "weight": 0.070459
+        },
+        {
+          "ts_code": "03968.HK",
+          "name": "招商银行",
+          "weight": 0.069447
         },
         {
           "ts_code": "00019.HK",
           "name": "太古股份公司A",
-          "weight": 0.066537
+          "weight": 0.067325
         },
         {
           "ts_code": "00005.HK",
           "name": "汇丰控股",
-          "weight": 0.065923
+          "weight": 0.066638
         },
         {
-          "ts_code": "02888.HK",
-          "name": "渣打集团",
-          "weight": 0.065876
-        },
-        {
-          "ts_code": "00293.HK",
-          "name": "国泰航空",
-          "weight": 0.064978
-        },
-        {
-          "ts_code": "00998.HK",
-          "name": "中信银行",
-          "weight": 0.060766
+          "ts_code": "00001.HK",
+          "name": "长和",
+          "weight": 0.064457
         },
         {
           "ts_code": "02359.HK",
           "name": "药明康德",
-          "weight": 0.059454
+          "weight": 0.063905
+        },
+        {
+          "ts_code": "01038.HK",
+          "name": "长江基建集团",
+          "weight": 0.062288
+        },
+        {
+          "ts_code": "00002.HK",
+          "name": "中电控股",
+          "weight": 0.05887
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.018488
+          "weight": 0.022793
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -10593,6 +10678,10 @@
         {
           "date": "2026-11-30",
           "nav": 4.590802
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 4.622798
         }
       ],
       "snapshots": [
@@ -17161,85 +17250,166 @@
               "weight": 0.018488
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "00669.HK",
+              "name": "创科实业",
+              "weight": 0.079901
+            },
+            {
+              "ts_code": "03988.HK",
+              "name": "中国银行",
+              "weight": 0.076713
+            },
+            {
+              "ts_code": "01398.HK",
+              "name": "工商银行",
+              "weight": 0.076687
+            },
+            {
+              "ts_code": "00939.HK",
+              "name": "建设银行",
+              "weight": 0.074634
+            },
+            {
+              "ts_code": "03328.HK",
+              "name": "交通银行",
+              "weight": 0.073798
+            },
+            {
+              "ts_code": "01288.HK",
+              "name": "农业银行",
+              "weight": 0.072085
+            },
+            {
+              "ts_code": "02388.HK",
+              "name": "中银香港",
+              "weight": 0.070459
+            },
+            {
+              "ts_code": "03968.HK",
+              "name": "招商银行",
+              "weight": 0.069447
+            },
+            {
+              "ts_code": "00019.HK",
+              "name": "太古股份公司A",
+              "weight": 0.067325
+            },
+            {
+              "ts_code": "00005.HK",
+              "name": "汇丰控股",
+              "weight": 0.066638
+            },
+            {
+              "ts_code": "00001.HK",
+              "name": "长和",
+              "weight": 0.064457
+            },
+            {
+              "ts_code": "02359.HK",
+              "name": "药明康德",
+              "weight": 0.063905
+            },
+            {
+              "ts_code": "01038.HK",
+              "name": "长江基建集团",
+              "weight": 0.062288
+            },
+            {
+              "ts_code": "00002.HK",
+              "name": "中电控股",
+              "weight": 0.05887
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.022793
+            }
+          ]
         }
       ],
       "split_view": {},
       "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
+        "preview_as_of": "2026-12-01",
+        "formal_signal_date": "2026-11-30",
         "risk_state": "risk_on",
         "target_total_exposure": 1.0,
-        "market_momentum": 1.4952,
+        "market_momentum": 1.4876,
         "holdings": [
           {
             "ts_code": "00939.HK",
             "name": "建设银行",
-            "weight": 0.078948
-          },
-          {
-            "ts_code": "03988.HK",
-            "name": "中国银行",
-            "weight": 0.077752
+            "weight": 0.076828
           },
           {
             "ts_code": "00300.HK",
             "name": "美的集团",
-            "weight": 0.074347
-          },
-          {
-            "ts_code": "01398.HK",
-            "name": "工商银行",
-            "weight": 0.074255
+            "weight": 0.074681
           },
           {
             "ts_code": "03328.HK",
             "name": "交通银行",
-            "weight": 0.073887
+            "weight": 0.074533
           },
           {
-            "ts_code": "03968.HK",
-            "name": "招商银行",
-            "weight": 0.071494
-          },
-          {
-            "ts_code": "00002.HK",
-            "name": "中电控股",
-            "weight": 0.070482
-          },
-          {
-            "ts_code": "01288.HK",
-            "name": "农业银行",
-            "weight": 0.070298
-          },
-          {
-            "ts_code": "01038.HK",
-            "name": "长江基建集团",
-            "weight": 0.06993
-          },
-          {
-            "ts_code": "00019.HK",
-            "name": "太古股份公司A",
-            "weight": 0.068458
-          },
-          {
-            "ts_code": "00006.HK",
-            "name": "电能实业",
-            "weight": 0.068366
-          },
-          {
-            "ts_code": "01997.HK",
-            "name": "九龙仓置业",
-            "weight": 0.067537
+            "ts_code": "03988.HK",
+            "name": "中国银行",
+            "weight": 0.073792
           },
           {
             "ts_code": "00669.HK",
             "name": "创科实业",
-            "weight": 0.067353
+            "weight": 0.073718
           },
           {
-            "ts_code": "02388.HK",
-            "name": "中银香港",
-            "weight": 0.066893
+            "ts_code": "01113.HK",
+            "name": "长实集团",
+            "weight": 0.073644
+          },
+          {
+            "ts_code": "01398.HK",
+            "name": "工商银行",
+            "weight": 0.072016
+          },
+          {
+            "ts_code": "01816.HK",
+            "name": "中广核电力",
+            "weight": 0.071645
+          },
+          {
+            "ts_code": "00006.HK",
+            "name": "电能实业",
+            "weight": 0.068832
+          },
+          {
+            "ts_code": "00002.HK",
+            "name": "中电控股",
+            "weight": 0.068684
+          },
+          {
+            "ts_code": "09987.HK",
+            "name": "百胜中国",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01288.HK",
+            "name": "农业银行",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01038.HK",
+            "name": "长江基建集团",
+            "weight": 0.06787
+          },
+          {
+            "ts_code": "03968.HK",
+            "name": "招商银行",
+            "weight": 0.067722
           }
         ]
       }
@@ -17249,9 +17419,9 @@
       "sample_tag_label": "2023窗口",
       "summary_meta": {
         "sample_start": "2023-02-01",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2023-01 起",
         "sample_short_label": "2023-01",
@@ -17264,90 +17434,90 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9815,
+      "target_total_exposure": 0.9772,
       "latest_weights": [
         {
-          "ts_code": "01398.HK",
-          "name": "工商银行",
-          "weight": 0.078078
-        },
-        {
-          "ts_code": "02388.HK",
-          "name": "中银香港",
-          "weight": 0.076728
+          "ts_code": "00669.HK",
+          "name": "创科实业",
+          "weight": 0.079901
         },
         {
           "ts_code": "03988.HK",
           "name": "中国银行",
-          "weight": 0.076651
+          "weight": 0.076713
         },
         {
-          "ts_code": "01288.HK",
-          "name": "农业银行",
-          "weight": 0.075465
-        },
-        {
-          "ts_code": "00001.HK",
-          "name": "长和",
-          "weight": 0.074901
+          "ts_code": "01398.HK",
+          "name": "工商银行",
+          "weight": 0.076687
         },
         {
           "ts_code": "00939.HK",
           "name": "建设银行",
-          "weight": 0.074622
+          "weight": 0.074634
         },
         {
           "ts_code": "03328.HK",
           "name": "交通银行",
-          "weight": 0.07205
+          "weight": 0.073798
         },
         {
-          "ts_code": "00002.HK",
-          "name": "中电控股",
-          "weight": 0.069481
+          "ts_code": "01288.HK",
+          "name": "农业银行",
+          "weight": 0.072085
+        },
+        {
+          "ts_code": "02388.HK",
+          "name": "中银香港",
+          "weight": 0.070459
+        },
+        {
+          "ts_code": "03968.HK",
+          "name": "招商银行",
+          "weight": 0.069447
         },
         {
           "ts_code": "00019.HK",
           "name": "太古股份公司A",
-          "weight": 0.066537
+          "weight": 0.067325
         },
         {
           "ts_code": "00005.HK",
           "name": "汇丰控股",
-          "weight": 0.065923
+          "weight": 0.066638
         },
         {
-          "ts_code": "02888.HK",
-          "name": "渣打集团",
-          "weight": 0.065876
-        },
-        {
-          "ts_code": "00293.HK",
-          "name": "国泰航空",
-          "weight": 0.064978
-        },
-        {
-          "ts_code": "00998.HK",
-          "name": "中信银行",
-          "weight": 0.060766
+          "ts_code": "00001.HK",
+          "name": "长和",
+          "weight": 0.064457
         },
         {
           "ts_code": "02359.HK",
           "name": "药明康德",
-          "weight": 0.059454
+          "weight": 0.063905
+        },
+        {
+          "ts_code": "01038.HK",
+          "name": "长江基建集团",
+          "weight": 0.062288
+        },
+        {
+          "ts_code": "00002.HK",
+          "name": "中电控股",
+          "weight": 0.05887
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.018488
+          "weight": 0.022793
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -17537,6 +17707,10 @@
         {
           "date": "2026-11-30",
           "nav": 2.666095
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 2.684676
         }
       ],
       "snapshots": [
@@ -21239,85 +21413,166 @@
               "weight": 0.018488
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "00669.HK",
+              "name": "创科实业",
+              "weight": 0.079901
+            },
+            {
+              "ts_code": "03988.HK",
+              "name": "中国银行",
+              "weight": 0.076713
+            },
+            {
+              "ts_code": "01398.HK",
+              "name": "工商银行",
+              "weight": 0.076687
+            },
+            {
+              "ts_code": "00939.HK",
+              "name": "建设银行",
+              "weight": 0.074634
+            },
+            {
+              "ts_code": "03328.HK",
+              "name": "交通银行",
+              "weight": 0.073798
+            },
+            {
+              "ts_code": "01288.HK",
+              "name": "农业银行",
+              "weight": 0.072085
+            },
+            {
+              "ts_code": "02388.HK",
+              "name": "中银香港",
+              "weight": 0.070459
+            },
+            {
+              "ts_code": "03968.HK",
+              "name": "招商银行",
+              "weight": 0.069447
+            },
+            {
+              "ts_code": "00019.HK",
+              "name": "太古股份公司A",
+              "weight": 0.067325
+            },
+            {
+              "ts_code": "00005.HK",
+              "name": "汇丰控股",
+              "weight": 0.066638
+            },
+            {
+              "ts_code": "00001.HK",
+              "name": "长和",
+              "weight": 0.064457
+            },
+            {
+              "ts_code": "02359.HK",
+              "name": "药明康德",
+              "weight": 0.063905
+            },
+            {
+              "ts_code": "01038.HK",
+              "name": "长江基建集团",
+              "weight": 0.062288
+            },
+            {
+              "ts_code": "00002.HK",
+              "name": "中电控股",
+              "weight": 0.05887
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.022793
+            }
+          ]
         }
       ],
       "split_view": {},
       "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
+        "preview_as_of": "2026-12-01",
+        "formal_signal_date": "2026-11-30",
         "risk_state": "risk_on",
         "target_total_exposure": 1.0,
-        "market_momentum": 1.4952,
+        "market_momentum": 1.4876,
         "holdings": [
           {
             "ts_code": "00939.HK",
             "name": "建设银行",
-            "weight": 0.078948
-          },
-          {
-            "ts_code": "03988.HK",
-            "name": "中国银行",
-            "weight": 0.077752
+            "weight": 0.076828
           },
           {
             "ts_code": "00300.HK",
             "name": "美的集团",
-            "weight": 0.074347
-          },
-          {
-            "ts_code": "01398.HK",
-            "name": "工商银行",
-            "weight": 0.074255
+            "weight": 0.074681
           },
           {
             "ts_code": "03328.HK",
             "name": "交通银行",
-            "weight": 0.073887
+            "weight": 0.074533
           },
           {
-            "ts_code": "03968.HK",
-            "name": "招商银行",
-            "weight": 0.071494
-          },
-          {
-            "ts_code": "00002.HK",
-            "name": "中电控股",
-            "weight": 0.070482
-          },
-          {
-            "ts_code": "01288.HK",
-            "name": "农业银行",
-            "weight": 0.070298
-          },
-          {
-            "ts_code": "01038.HK",
-            "name": "长江基建集团",
-            "weight": 0.06993
-          },
-          {
-            "ts_code": "00019.HK",
-            "name": "太古股份公司A",
-            "weight": 0.068458
-          },
-          {
-            "ts_code": "00006.HK",
-            "name": "电能实业",
-            "weight": 0.068366
-          },
-          {
-            "ts_code": "01997.HK",
-            "name": "九龙仓置业",
-            "weight": 0.067537
+            "ts_code": "03988.HK",
+            "name": "中国银行",
+            "weight": 0.073792
           },
           {
             "ts_code": "00669.HK",
             "name": "创科实业",
-            "weight": 0.067353
+            "weight": 0.073718
           },
           {
-            "ts_code": "02388.HK",
-            "name": "中银香港",
-            "weight": 0.066893
+            "ts_code": "01113.HK",
+            "name": "长实集团",
+            "weight": 0.073644
+          },
+          {
+            "ts_code": "01398.HK",
+            "name": "工商银行",
+            "weight": 0.072016
+          },
+          {
+            "ts_code": "01816.HK",
+            "name": "中广核电力",
+            "weight": 0.071645
+          },
+          {
+            "ts_code": "00006.HK",
+            "name": "电能实业",
+            "weight": 0.068832
+          },
+          {
+            "ts_code": "00002.HK",
+            "name": "中电控股",
+            "weight": 0.068684
+          },
+          {
+            "ts_code": "09987.HK",
+            "name": "百胜中国",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01288.HK",
+            "name": "农业银行",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01038.HK",
+            "name": "长江基建集团",
+            "weight": 0.06787
+          },
+          {
+            "ts_code": "03968.HK",
+            "name": "招商银行",
+            "weight": 0.067722
           }
         ]
       }
@@ -21327,9 +21582,9 @@
       "sample_tag_label": "2025窗口",
       "summary_meta": {
         "sample_start": "2025-02-03",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2025-01 起",
         "sample_short_label": "2025-01",
@@ -21341,86 +21596,91 @@
         "core_source_mode": null,
         "rebalance_frequency": "monthly"
       },
-      "risk_state": "risk_on",
-      "target_total_exposure": 1.0,
+      "risk_state": "caution",
+      "target_total_exposure": 0.9774,
       "latest_weights": [
-        {
-          "ts_code": "03988.HK",
-          "name": "中国银行",
-          "weight": 0.085424
-        },
         {
           "ts_code": "00939.HK",
           "name": "建设银行",
-          "weight": 0.083703
+          "weight": 0.083769
         },
         {
           "ts_code": "01398.HK",
           "name": "工商银行",
-          "weight": 0.077939
+          "weight": 0.076599
         },
         {
-          "ts_code": "02388.HK",
-          "name": "中银香港",
-          "weight": 0.076641
-        },
-        {
-          "ts_code": "01288.HK",
-          "name": "农业银行",
-          "weight": 0.075992
-        },
-        {
-          "ts_code": "00001.HK",
-          "name": "长和",
-          "weight": 0.074768
+          "ts_code": "00669.HK",
+          "name": "创科实业",
+          "weight": 0.075029
         },
         {
           "ts_code": "03328.HK",
           "name": "交通银行",
-          "weight": 0.072553
+          "weight": 0.07436
         },
         {
-          "ts_code": "02888.HK",
-          "name": "渣打集团",
-          "weight": 0.069092
+          "ts_code": "03988.HK",
+          "name": "中国银行",
+          "weight": 0.073066
+        },
+        {
+          "ts_code": "01288.HK",
+          "name": "农业银行",
+          "weight": 0.072634
+        },
+        {
+          "ts_code": "02388.HK",
+          "name": "中银香港",
+          "weight": 0.070424
         },
         {
           "ts_code": "00019.HK",
           "name": "太古股份公司A",
-          "weight": 0.067001
+          "weight": 0.067838
         },
         {
           "ts_code": "00002.HK",
           "name": "中电控股",
-          "weight": 0.066138
+          "weight": 0.067768
         },
         {
-          "ts_code": "00005.HK",
-          "name": "汇丰控股",
-          "weight": 0.065719
+          "ts_code": "03968.HK",
+          "name": "招商银行",
+          "weight": 0.065213
         },
         {
-          "ts_code": "00293.HK",
-          "name": "国泰航空",
-          "weight": 0.064918
-        },
-        {
-          "ts_code": "00998.HK",
-          "name": "中信银行",
-          "weight": 0.060711
+          "ts_code": "00001.HK",
+          "name": "长和",
+          "weight": 0.06448
         },
         {
           "ts_code": "02359.HK",
           "name": "药明康德",
-          "weight": 0.0594
+          "weight": 0.063887
+        },
+        {
+          "ts_code": "00005.HK",
+          "name": "汇丰控股",
+          "weight": 0.06381
+        },
+        {
+          "ts_code": "01038.HK",
+          "name": "长江基建集团",
+          "weight": 0.05849
+        },
+        {
+          "ts_code": "CASH",
+          "name": "现金",
+          "weight": 0.022636
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -21514,6 +21774,10 @@
         {
           "date": "2026-11-30",
           "nav": 1.345364
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 1.354701
         }
       ],
       "snapshots": [
@@ -23182,85 +23446,166 @@
               "weight": 0.0594
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "00939.HK",
+              "name": "建设银行",
+              "weight": 0.083769
+            },
+            {
+              "ts_code": "01398.HK",
+              "name": "工商银行",
+              "weight": 0.076599
+            },
+            {
+              "ts_code": "00669.HK",
+              "name": "创科实业",
+              "weight": 0.075029
+            },
+            {
+              "ts_code": "03328.HK",
+              "name": "交通银行",
+              "weight": 0.07436
+            },
+            {
+              "ts_code": "03988.HK",
+              "name": "中国银行",
+              "weight": 0.073066
+            },
+            {
+              "ts_code": "01288.HK",
+              "name": "农业银行",
+              "weight": 0.072634
+            },
+            {
+              "ts_code": "02388.HK",
+              "name": "中银香港",
+              "weight": 0.070424
+            },
+            {
+              "ts_code": "00019.HK",
+              "name": "太古股份公司A",
+              "weight": 0.067838
+            },
+            {
+              "ts_code": "00002.HK",
+              "name": "中电控股",
+              "weight": 0.067768
+            },
+            {
+              "ts_code": "03968.HK",
+              "name": "招商银行",
+              "weight": 0.065213
+            },
+            {
+              "ts_code": "00001.HK",
+              "name": "长和",
+              "weight": 0.06448
+            },
+            {
+              "ts_code": "02359.HK",
+              "name": "药明康德",
+              "weight": 0.063887
+            },
+            {
+              "ts_code": "00005.HK",
+              "name": "汇丰控股",
+              "weight": 0.06381
+            },
+            {
+              "ts_code": "01038.HK",
+              "name": "长江基建集团",
+              "weight": 0.05849
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.022636
+            }
+          ]
         }
       ],
       "split_view": {},
       "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
+        "preview_as_of": "2026-12-01",
+        "formal_signal_date": "2026-11-30",
         "risk_state": "risk_on",
         "target_total_exposure": 1.0,
-        "market_momentum": 1.4952,
+        "market_momentum": 1.4876,
         "holdings": [
           {
             "ts_code": "00939.HK",
             "name": "建设银行",
-            "weight": 0.078948
-          },
-          {
-            "ts_code": "03988.HK",
-            "name": "中国银行",
-            "weight": 0.077752
+            "weight": 0.076828
           },
           {
             "ts_code": "00300.HK",
             "name": "美的集团",
-            "weight": 0.074347
-          },
-          {
-            "ts_code": "01398.HK",
-            "name": "工商银行",
-            "weight": 0.074255
+            "weight": 0.074681
           },
           {
             "ts_code": "03328.HK",
             "name": "交通银行",
-            "weight": 0.073887
+            "weight": 0.074533
           },
           {
-            "ts_code": "03968.HK",
-            "name": "招商银行",
-            "weight": 0.071494
-          },
-          {
-            "ts_code": "00002.HK",
-            "name": "中电控股",
-            "weight": 0.070482
-          },
-          {
-            "ts_code": "01288.HK",
-            "name": "农业银行",
-            "weight": 0.070298
-          },
-          {
-            "ts_code": "01038.HK",
-            "name": "长江基建集团",
-            "weight": 0.06993
-          },
-          {
-            "ts_code": "00019.HK",
-            "name": "太古股份公司A",
-            "weight": 0.068458
-          },
-          {
-            "ts_code": "00006.HK",
-            "name": "电能实业",
-            "weight": 0.068366
-          },
-          {
-            "ts_code": "01997.HK",
-            "name": "九龙仓置业",
-            "weight": 0.067537
+            "ts_code": "03988.HK",
+            "name": "中国银行",
+            "weight": 0.073792
           },
           {
             "ts_code": "00669.HK",
             "name": "创科实业",
-            "weight": 0.067353
+            "weight": 0.073718
           },
           {
-            "ts_code": "02388.HK",
-            "name": "中银香港",
-            "weight": 0.066893
+            "ts_code": "01113.HK",
+            "name": "长实集团",
+            "weight": 0.073644
+          },
+          {
+            "ts_code": "01398.HK",
+            "name": "工商银行",
+            "weight": 0.072016
+          },
+          {
+            "ts_code": "01816.HK",
+            "name": "中广核电力",
+            "weight": 0.071645
+          },
+          {
+            "ts_code": "00006.HK",
+            "name": "电能实业",
+            "weight": 0.068832
+          },
+          {
+            "ts_code": "00002.HK",
+            "name": "中电控股",
+            "weight": 0.068684
+          },
+          {
+            "ts_code": "09987.HK",
+            "name": "百胜中国",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01288.HK",
+            "name": "农业银行",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01038.HK",
+            "name": "长江基建集团",
+            "weight": 0.06787
+          },
+          {
+            "ts_code": "03968.HK",
+            "name": "招商银行",
+            "weight": 0.067722
           }
         ]
       }
@@ -23270,9 +23615,9 @@
       "sample_tag_label": "2026观察窗",
       "summary_meta": {
         "sample_start": "2026-02-02",
-        "sample_end": "2026-11-30",
-        "latest_valuation_date": "2026-11-30",
-        "latest_formal_signal_date": "2026-10-30",
+        "sample_end": "2026-12-01",
+        "latest_valuation_date": "2026-12-01",
+        "latest_formal_signal_date": "2026-11-30",
         "is_provisional_period_end": true,
         "sample_label": "2026-01 起（观察窗）",
         "sample_short_label": "2026-01",
@@ -23285,90 +23630,90 @@
         "rebalance_frequency": "monthly"
       },
       "risk_state": "caution",
-      "target_total_exposure": 0.9847,
+      "target_total_exposure": 0.9761,
       "latest_weights": [
         {
-          "ts_code": "02388.HK",
-          "name": "中银香港",
-          "weight": 0.08157
-        },
-        {
-          "ts_code": "01398.HK",
-          "name": "工商银行",
-          "weight": 0.078165
+          "ts_code": "00669.HK",
+          "name": "创科实业",
+          "weight": 0.079841
         },
         {
           "ts_code": "03988.HK",
           "name": "中国银行",
-          "weight": 0.077695
+          "weight": 0.077721
         },
         {
-          "ts_code": "00001.HK",
-          "name": "长和",
-          "weight": 0.074984
+          "ts_code": "01398.HK",
+          "name": "工商银行",
+          "weight": 0.076736
         },
         {
           "ts_code": "00939.HK",
           "name": "建设银行",
-          "weight": 0.074613
-        },
-        {
-          "ts_code": "01288.HK",
-          "name": "农业银行",
-          "weight": 0.073769
-        },
-        {
-          "ts_code": "03328.HK",
-          "name": "交通银行",
-          "weight": 0.070431
-        },
-        {
-          "ts_code": "00002.HK",
-          "name": "中电控股",
-          "weight": 0.070427
-        },
-        {
-          "ts_code": "02888.HK",
-          "name": "渣打集团",
-          "weight": 0.066773
+          "weight": 0.07459
         },
         {
           "ts_code": "00005.HK",
           "name": "汇丰控股",
-          "weight": 0.065955
+          "weight": 0.074171
+        },
+        {
+          "ts_code": "03328.HK",
+          "name": "交通银行",
+          "weight": 0.072105
+        },
+        {
+          "ts_code": "01288.HK",
+          "name": "农业银行",
+          "weight": 0.070431
+        },
+        {
+          "ts_code": "03968.HK",
+          "name": "招商银行",
+          "weight": 0.069394
         },
         {
           "ts_code": "00019.HK",
           "name": "太古股份公司A",
-          "weight": 0.065041
+          "weight": 0.065781
         },
         {
-          "ts_code": "00293.HK",
-          "name": "国泰航空",
-          "weight": 0.064995
+          "ts_code": "02388.HK",
+          "name": "中银香港",
+          "weight": 0.065227
         },
         {
-          "ts_code": "00998.HK",
-          "name": "中信银行",
-          "weight": 0.060782
+          "ts_code": "00001.HK",
+          "name": "长和",
+          "weight": 0.065076
         },
         {
           "ts_code": "02359.HK",
           "name": "药明康德",
-          "weight": 0.05947
+          "weight": 0.063892
+        },
+        {
+          "ts_code": "01038.HK",
+          "name": "长江基建集团",
+          "weight": 0.06224
+        },
+        {
+          "ts_code": "00002.HK",
+          "name": "中电控股",
+          "weight": 0.058862
         },
         {
           "ts_code": "CASH",
           "name": "现金",
-          "weight": 0.01533
+          "weight": 0.023934
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "schedule_kind": "monthly",
-        "suggestion_effective_date": "2026-10-30",
-        "basket_effective_date": "2026-10-30",
-        "exposure_effective_date": "2026-10-30"
+        "suggestion_effective_date": "2026-11-30",
+        "basket_effective_date": "2026-11-30",
+        "exposure_effective_date": "2026-11-30"
       },
       "equity_curve_points": [
         {
@@ -23414,6 +23759,10 @@
         {
           "date": "2026-11-30",
           "nav": 0.938568
+        },
+        {
+          "date": "2026-12-01",
+          "nav": 0.944889
         }
       ],
       "snapshots": [
@@ -24130,85 +24479,166 @@
               "weight": 0.01533
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "00669.HK",
+              "name": "创科实业",
+              "weight": 0.079841
+            },
+            {
+              "ts_code": "03988.HK",
+              "name": "中国银行",
+              "weight": 0.077721
+            },
+            {
+              "ts_code": "01398.HK",
+              "name": "工商银行",
+              "weight": 0.076736
+            },
+            {
+              "ts_code": "00939.HK",
+              "name": "建设银行",
+              "weight": 0.07459
+            },
+            {
+              "ts_code": "00005.HK",
+              "name": "汇丰控股",
+              "weight": 0.074171
+            },
+            {
+              "ts_code": "03328.HK",
+              "name": "交通银行",
+              "weight": 0.072105
+            },
+            {
+              "ts_code": "01288.HK",
+              "name": "农业银行",
+              "weight": 0.070431
+            },
+            {
+              "ts_code": "03968.HK",
+              "name": "招商银行",
+              "weight": 0.069394
+            },
+            {
+              "ts_code": "00019.HK",
+              "name": "太古股份公司A",
+              "weight": 0.065781
+            },
+            {
+              "ts_code": "02388.HK",
+              "name": "中银香港",
+              "weight": 0.065227
+            },
+            {
+              "ts_code": "00001.HK",
+              "name": "长和",
+              "weight": 0.065076
+            },
+            {
+              "ts_code": "02359.HK",
+              "name": "药明康德",
+              "weight": 0.063892
+            },
+            {
+              "ts_code": "01038.HK",
+              "name": "长江基建集团",
+              "weight": 0.06224
+            },
+            {
+              "ts_code": "00002.HK",
+              "name": "中电控股",
+              "weight": 0.058862
+            },
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.023934
+            }
+          ]
         }
       ],
       "split_view": {},
       "month_end_preview": {
-        "preview_as_of": "2026-11-30",
-        "formal_signal_date": "2026-10-30",
+        "preview_as_of": "2026-12-01",
+        "formal_signal_date": "2026-11-30",
         "risk_state": "risk_on",
         "target_total_exposure": 1.0,
-        "market_momentum": 1.4952,
+        "market_momentum": 1.4876,
         "holdings": [
           {
             "ts_code": "00939.HK",
             "name": "建设银行",
-            "weight": 0.078948
-          },
-          {
-            "ts_code": "03988.HK",
-            "name": "中国银行",
-            "weight": 0.077752
+            "weight": 0.076828
           },
           {
             "ts_code": "00300.HK",
             "name": "美的集团",
-            "weight": 0.074347
-          },
-          {
-            "ts_code": "01398.HK",
-            "name": "工商银行",
-            "weight": 0.074255
+            "weight": 0.074681
           },
           {
             "ts_code": "03328.HK",
             "name": "交通银行",
-            "weight": 0.073887
+            "weight": 0.074533
           },
           {
-            "ts_code": "03968.HK",
-            "name": "招商银行",
-            "weight": 0.071494
-          },
-          {
-            "ts_code": "00002.HK",
-            "name": "中电控股",
-            "weight": 0.070482
-          },
-          {
-            "ts_code": "01288.HK",
-            "name": "农业银行",
-            "weight": 0.070298
-          },
-          {
-            "ts_code": "01038.HK",
-            "name": "长江基建集团",
-            "weight": 0.06993
-          },
-          {
-            "ts_code": "00019.HK",
-            "name": "太古股份公司A",
-            "weight": 0.068458
-          },
-          {
-            "ts_code": "00006.HK",
-            "name": "电能实业",
-            "weight": 0.068366
-          },
-          {
-            "ts_code": "01997.HK",
-            "name": "九龙仓置业",
-            "weight": 0.067537
+            "ts_code": "03988.HK",
+            "name": "中国银行",
+            "weight": 0.073792
           },
           {
             "ts_code": "00669.HK",
             "name": "创科实业",
-            "weight": 0.067353
+            "weight": 0.073718
           },
           {
-            "ts_code": "02388.HK",
-            "name": "中银香港",
-            "weight": 0.066893
+            "ts_code": "01113.HK",
+            "name": "长实集团",
+            "weight": 0.073644
+          },
+          {
+            "ts_code": "01398.HK",
+            "name": "工商银行",
+            "weight": 0.072016
+          },
+          {
+            "ts_code": "01816.HK",
+            "name": "中广核电力",
+            "weight": 0.071645
+          },
+          {
+            "ts_code": "00006.HK",
+            "name": "电能实业",
+            "weight": 0.068832
+          },
+          {
+            "ts_code": "00002.HK",
+            "name": "中电控股",
+            "weight": 0.068684
+          },
+          {
+            "ts_code": "09987.HK",
+            "name": "百胜中国",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01288.HK",
+            "name": "农业银行",
+            "weight": 0.068018
+          },
+          {
+            "ts_code": "01038.HK",
+            "name": "长江基建集团",
+            "weight": 0.06787
+          },
+          {
+            "ts_code": "03968.HK",
+            "name": "招商银行",
+            "weight": 0.067722
           }
         ]
       }
