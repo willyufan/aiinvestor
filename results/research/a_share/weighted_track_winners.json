@@ -396,13 +396,13 @@
         },
         {
           "rank": 5,
-          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk16_reconfirm",
-          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险16成本再确认)",
+          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6__sat_three_stage_buffered_cost_guard_cashguard",
+          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻8/92 晋升6只__卫星周频三档风控(现金成本防守)",
           "metrics": {
-            "weighted_cagr": 0.1541897,
-            "weighted_sharpe": 0.58820672,
-            "weighted_max_drawdown": -0.39985329,
-            "weighted_turnover": 3.44503942
+            "weighted_cagr": 0.17199289,
+            "weighted_sharpe": 0.60009296,
+            "weighted_max_drawdown": -0.43313866,
+            "weighted_turnover": 3.59846679
           },
           "is_official_winner": false,
           "is_raw_winner": false,
@@ -410,25 +410,25 @@
             "passed": true,
             "validation_window": "since_2025_01",
             "required_cagr": 0.168977892,
-            "candidate_cagr": 0.38675017,
+            "candidate_cagr": 0.37648947,
             "incumbent_id": "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6_satellite_cost_guard",
             "reason": "threshold_check"
           },
-          "promotion_score": -0.11282271383999999,
+          "promotion_score": -0.10919991918,
           "score_detail": {
             "policy": "promotion_score_v1",
-            "score": -0.11282271383999999,
-            "base_score": 0.03618270896,
-            "ytd_penalty": 0.12023255999999999,
-            "concentration_penalty": 0.02877286280000001,
+            "score": -0.10919991918,
+            "base_score": 0.04353804132,
+            "ytd_penalty": 0.1197047845,
+            "concentration_penalty": 0.033033176000000004,
             "concentration": {
               "sample_tag": "since_2026_01",
-              "avg_top1_weight": 0.3569332391666667,
-              "avg_top3_weight": 0.5915961241666667,
-              "max_top1_weight": 0.56441883,
-              "max_top3_weight": 0.83740361,
-              "latest_top1_weight": 0.48078574,
-              "latest_top3_weight": 0.6411972800000001,
+              "avg_top1_weight": 0.29995876,
+              "avg_top3_weight": 0.59947826,
+              "max_top1_weight": 0.51896527,
+              "max_top3_weight": 0.8123042800000001,
+              "latest_top1_weight": 0.5001508,
+              "latest_top3_weight": 0.66160726,
               "observations": 12
             }
           }
@@ -868,7 +868,7 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 14,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6_satellite_cost_guard",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻8/92 晋升6只(卫星成本防守)",
           "metrics": {
@@ -1096,6 +1096,56 @@
         },
         {
           "rank": 4,
+          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6__sat_three_stage_buffered_cost_guard_cashguard",
+          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻8/92 晋升6只__卫星周频三档风控(现金成本防守)",
+          "metrics": {
+            "cagr_mean": 0.22416757499999998,
+            "cagr_min": 0.16536683,
+            "sharpe_mean": 0.7119075625,
+            "max_drawdown_worst": -0.47591421,
+            "turnover_mean": 3.7092183575,
+            "promotion_score": 0.022324124725,
+            "score_detail": {
+              "policy": "robust_score_v1",
+              "score": 0.022324124725,
+              "base_score": 0.175062085225,
+              "ytd_penalty": 0.1197047845,
+              "concentration_penalty": 0.033033176000000004,
+              "concentration": {
+                "sample_tag": "since_2026_01",
+                "avg_top1_weight": 0.29995876,
+                "avg_top3_weight": 0.59947826,
+                "max_top1_weight": 0.51896527,
+                "max_top3_weight": 0.8123042800000001,
+                "latest_top1_weight": 0.5001508,
+                "latest_top3_weight": 0.66160726,
+                "observations": 12
+              }
+            }
+          },
+          "is_official_winner": false,
+          "is_raw_winner": false,
+          "promotion_score": 0.022324124725,
+          "score_detail": {
+            "policy": "robust_score_v1",
+            "score": 0.022324124725,
+            "base_score": 0.175062085225,
+            "ytd_penalty": 0.1197047845,
+            "concentration_penalty": 0.033033176000000004,
+            "concentration": {
+              "sample_tag": "since_2026_01",
+              "avg_top1_weight": 0.29995876,
+              "avg_top3_weight": 0.59947826,
+              "max_top1_weight": 0.51896527,
+              "max_top3_weight": 0.8123042800000001,
+              "latest_top1_weight": 0.5001508,
+              "latest_top3_weight": 0.66160726,
+              "observations": 12
+            }
+          }
+        },
+        {
+          "rank": 5,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_10_90_prom6__sat_three_stage_buffered_cost_guard_cashguard",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻10/90 晋升6只__卫星周频三档风控(现金成本防守)",
           "metrics": {
@@ -1140,56 +1190,6 @@
               "max_top3_weight": 0.8123042800000001,
               "latest_top1_weight": 0.50027756,
               "latest_top3_weight": 0.65830694,
-              "observations": 12
-            }
-          }
-        },
-        {
-          "rank": 5,
-          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk16_reconfirm",
-          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险16成本再确认)",
-          "metrics": {
-            "cagr_mean": 0.228702805,
-            "cagr_min": 0.1541897,
-            "sharpe_mean": 0.7387610625000001,
-            "max_drawdown_worst": -0.47525453,
-            "turnover_mean": 3.6438143299999997,
-            "promotion_score": 0.017614830800000075,
-            "score_detail": {
-              "policy": "robust_score_v1",
-              "score": 0.017614830800000075,
-              "base_score": 0.16662025360000007,
-              "ytd_penalty": 0.12023255999999999,
-              "concentration_penalty": 0.02877286280000001,
-              "concentration": {
-                "sample_tag": "since_2026_01",
-                "avg_top1_weight": 0.3569332391666667,
-                "avg_top3_weight": 0.5915961241666667,
-                "max_top1_weight": 0.56441883,
-                "max_top3_weight": 0.83740361,
-                "latest_top1_weight": 0.48078574,
-                "latest_top3_weight": 0.6411972800000001,
-                "observations": 12
-              }
-            }
-          },
-          "is_official_winner": false,
-          "is_raw_winner": false,
-          "promotion_score": 0.017614830800000075,
-          "score_detail": {
-            "policy": "robust_score_v1",
-            "score": 0.017614830800000075,
-            "base_score": 0.16662025360000007,
-            "ytd_penalty": 0.12023255999999999,
-            "concentration_penalty": 0.02877286280000001,
-            "concentration": {
-              "sample_tag": "since_2026_01",
-              "avg_top1_weight": 0.3569332391666667,
-              "avg_top3_weight": 0.5915961241666667,
-              "max_top1_weight": 0.56441883,
-              "max_top3_weight": 0.83740361,
-              "latest_top1_weight": 0.48078574,
-              "latest_top3_weight": 0.6411972800000001,
               "observations": 12
             }
           }
