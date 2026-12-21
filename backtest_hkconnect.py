@@ -11036,7 +11036,7 @@ def main() -> None:
         if not selected_strategy_ids:
             raise SystemExit("[HK] No live_active strategy IDs found; refusing to fall back to a full HK run.")
     elif not selected_strategy_ids and args.family_scope in {"tracked_active", "active"}:
-        selected_strategy_ids = collect_hkconnect_refresh_active_ids()
+        selected_strategy_ids = collect_hkconnect_refresh_active_ids(include_top_n=1)
         if not selected_strategy_ids:
             raise SystemExit("[HK] No tracked_active strategy IDs found; refusing to fall back to a full HK run.")
 

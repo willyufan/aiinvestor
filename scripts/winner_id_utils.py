@@ -70,10 +70,13 @@ def collect_csv_topn(
     id_col: str,
     target: set[str],
     top_n: int = 5,
+    eligible_ids: set[str] | None = None,
 ) -> None:
     """Read a comparison CSV and add the top ``top_n`` ``id_col`` values
     per (path / strategy_kind / pool_id when present) + sample_tag group
     into ``target``.
+
+    If supplied, eligible_ids filters rows before they are ranked.
 
     Sort order is descending on (cagr, sharpe_ratio, max_drawdown). All
     three benefit from descending — higher CAGR / Sharpe is better, and
@@ -99,6 +102,8 @@ def collect_csv_topn(
     sort_cols = [col for col in ("cagr", "sharpe_ratio", "max_drawdown") if col in frame.columns]
     if not sort_cols:
         return
+    if eligible_ids is not None:
+        frame = frame.loc[frame[id_col].isin(eligible_ids)]
     working = frame.copy()
     for col in sort_cols:
         working[col] = pd.to_numeric(working[col], errors="coerce")

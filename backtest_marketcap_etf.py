@@ -23623,10 +23623,7 @@ def get_core_active_strategy_base_ids() -> Set[str]:
 
 
 def get_refresh_active_strategy_base_ids() -> Set[str]:
-    refresh_ids = collect_ashare_refresh_active_ids()
-    if refresh_ids:
-        return refresh_ids
-    return get_core_active_strategy_base_ids() | _load_weighted_tracked_winner_ids()
+    return collect_ashare_refresh_active_ids()
 
 
 def get_live_active_strategy_base_ids() -> Set[str]:
@@ -23653,6 +23650,30 @@ def get_archive_strategy_base_ids() -> Set[str]:
         if not _matches_family_prefix(base_id, ACTIVE_FAMILY_BASE_PREFIXES)
     }
     return archive_ids
+
+
+def get_refresh_eligible_strategy_base_ids() -> Set[str]:
+    base_ids = get_all_generated_strategy_base_ids()
+    archived_ids = (
+        get_archive_strategy_base_ids()
+        | set(PATH2_ARCHIVED_STRATEGY_BASE_IDS)
+        | set(PATH3_ARCHIVED_WEEKLY_STRATEGY_IDS)
+    )
+    eligible_ids = base_ids - archived_ids
+    for base_id in base_ids:
+        if not base_id.endswith("_winner_core"):
+            continue
+        configs = {base_id: {}}
+        configs.update({f"{base_id}__{variant['variant_id']}": variant for variant in WINNER_CORE_VARIANTS})
+        for strategy_id, variant in configs.items():
+            if strategy_id in archived_ids:
+                continue
+            eligible_ids.add(strategy_id)
+            if base_id.endswith("_total_mv_winner_core"):
+                config = {"core_source_mode": "winner_core", "base_weight_method": "total_mv", **variant}
+                overlays = build_satellite_overlay_variants(strategy_id, "", config)
+                eligible_ids.update(str(item["strategy_base_id"]) for item in overlays)
+    return eligible_ids - archived_ids
 
 
 def build_satellite_overlay_variants(base_id: str, base_name: str, base_config: Dict[str, object]) -> List[Dict[str, object]]:
@@ -23840,6 +23861,8 @@ def main(argv: list[str] | None = None) -> None:
             raise SystemExit("[A] No live_active strategy IDs found; refusing to fall back to a full A-share run.")
     elif not selected_base_ids and args.family_scope == "refresh_active":
         selected_base_ids = get_refresh_active_strategy_base_ids()
+        if not selected_base_ids:
+            raise SystemExit("[A] No refresh_active strategy IDs found; refusing to fall back to a full A-share run.")
     elif not selected_base_ids and args.family_scope == "core_active":
         selected_base_ids = get_core_active_strategy_base_ids()
     elif not selected_base_ids and args.family_scope in {"research_active", "active"}:
