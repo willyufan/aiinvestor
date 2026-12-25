@@ -3,7 +3,7 @@
   "display_name": "沪港通Path3 单周等权高弹性(熊市空仓)",
   "market_scope": "hkconnect",
   "path": "path3",
-  "winner_type": "2025-window winner",
+  "winner_type": "leaderboard candidate",
   "experimental": false,
   "tracked_only": false,
   "frequency": "weekly",
@@ -13,9 +13,9 @@
       "sample_tag_label": "2017窗口",
       "summary_meta": {
         "sample_start": "2017-01-09",
-        "sample_end": "2026-12-17",
-        "latest_valuation_date": "2026-12-17",
-        "latest_formal_signal_date": "2026-12-11",
+        "sample_end": "2026-12-24",
+        "latest_valuation_date": "2026-12-24",
+        "latest_formal_signal_date": "2026-12-18",
         "is_provisional_period_end": true,
         "sample_label": "2017-01 起",
         "sample_short_label": "2017-01",
@@ -31,52 +31,52 @@
       "target_total_exposure": 1.0,
       "latest_weights": [
         {
-          "ts_code": "00004.HK",
-          "name": "九龙仓集团",
-          "weight": 0.102246
+          "ts_code": "00144.HK",
+          "name": "招商局港口",
+          "weight": 0.110168
         },
         {
-          "ts_code": "01579.HK",
-          "name": "颐海国际",
-          "weight": 0.099387
+          "ts_code": "06160.HK",
+          "name": "百济神州",
+          "weight": 0.103516
         },
         {
-          "ts_code": "01766.HK",
-          "name": "中国中车",
-          "weight": 0.099209
-        },
-        {
-          "ts_code": "01099.HK",
-          "name": "国药控股",
-          "weight": 0.098256
-        },
-        {
-          "ts_code": "06690.HK",
-          "name": "海尔智家",
-          "weight": 0.095859
-        },
-        {
-          "ts_code": "00220.HK",
-          "name": "统一企业中国",
-          "weight": 0.094767
-        },
-        {
-          "ts_code": "02423.HK",
-          "name": "贝壳-W",
-          "weight": 0.09399
+          "ts_code": "03759.HK",
+          "name": "康龙化成",
+          "weight": 0.096171
         },
         {
           "ts_code": "02162.HK",
           "name": "康诺亚-B",
-          "weight": 0.093159
+          "weight": 0.09604
+        },
+        {
+          "ts_code": "02386.HK",
+          "name": "中石化炼化工程",
+          "weight": 0.094786
+        },
+        {
+          "ts_code": "01177.HK",
+          "name": "中国生物制药",
+          "weight": 0.094532
+        },
+        {
+          "ts_code": "06198.HK",
+          "name": "青岛港",
+          "weight": 0.094026
+        },
+        {
+          "ts_code": "00291.HK",
+          "name": "华润啤酒",
+          "weight": 0.093859
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-12-17",
+        "data_as_of": "2026-12-24",
         "schedule_kind": "weekly",
-        "suggestion_effective_date": "2026-12-11",
-        "basket_effective_date": "2026-12-11",
-        "exposure_effective_date": "2026-12-11"
+        "suggestion_effective_date": "2026-12-18",
+        "basket_effective_date": "2026-12-18",
+        "exposure_effective_date": "2026-12-18"
       },
       "equity_curve_points": [
         {
@@ -2156,8 +2156,12 @@
           "nav": 2.850919
         },
         {
-          "date": "2026-12-17",
-          "nav": 2.805905
+          "date": "2026-12-18",
+          "nav": 2.818589
+        },
+        {
+          "date": "2026-12-24",
+          "nav": 2.819793
         }
       ],
       "snapshots": [
@@ -25120,53 +25124,104 @@
           ]
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "event_type": "holding_snapshot",
           "holdings": [
             {
               "ts_code": "CASH",
               "name": "现金",
-              "weight": 0.223128
+              "weight": 0.222124
             },
             {
               "ts_code": "00004.HK",
               "name": "九龙仓集团",
-              "weight": 0.102246
-            },
-            {
-              "ts_code": "01579.HK",
-              "name": "颐海国际",
-              "weight": 0.099387
+              "weight": 0.101283
             },
             {
               "ts_code": "01766.HK",
               "name": "中国中车",
-              "weight": 0.099209
+              "weight": 0.099441
+            },
+            {
+              "ts_code": "01579.HK",
+              "name": "颐海国际",
+              "weight": 0.099274
             },
             {
               "ts_code": "01099.HK",
               "name": "国药控股",
-              "weight": 0.098256
-            },
-            {
-              "ts_code": "06690.HK",
-              "name": "海尔智家",
-              "weight": 0.095859
-            },
-            {
-              "ts_code": "00220.HK",
-              "name": "统一企业中国",
-              "weight": 0.094767
-            },
-            {
-              "ts_code": "02423.HK",
-              "name": "贝壳-W",
-              "weight": 0.09399
+              "weight": 0.098206
             },
             {
               "ts_code": "02162.HK",
               "name": "康诺亚-B",
-              "weight": 0.093159
+              "weight": 0.096823
+            },
+            {
+              "ts_code": "06690.HK",
+              "name": "海尔智家",
+              "weight": 0.09586
+            },
+            {
+              "ts_code": "00220.HK",
+              "name": "统一企业中国",
+              "weight": 0.095704
+            },
+            {
+              "ts_code": "02423.HK",
+              "name": "贝壳-W",
+              "weight": 0.091284
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.216902
+            },
+            {
+              "ts_code": "00144.HK",
+              "name": "招商局港口",
+              "weight": 0.110168
+            },
+            {
+              "ts_code": "06160.HK",
+              "name": "百济神州",
+              "weight": 0.103516
+            },
+            {
+              "ts_code": "03759.HK",
+              "name": "康龙化成",
+              "weight": 0.096171
+            },
+            {
+              "ts_code": "02162.HK",
+              "name": "康诺亚-B",
+              "weight": 0.09604
+            },
+            {
+              "ts_code": "02386.HK",
+              "name": "中石化炼化工程",
+              "weight": 0.094786
+            },
+            {
+              "ts_code": "01177.HK",
+              "name": "中国生物制药",
+              "weight": 0.094532
+            },
+            {
+              "ts_code": "06198.HK",
+              "name": "青岛港",
+              "weight": 0.094026
+            },
+            {
+              "ts_code": "00291.HK",
+              "name": "华润啤酒",
+              "weight": 0.093859
             }
           ]
         }
@@ -25179,9 +25234,9 @@
       "sample_tag_label": "2020窗口",
       "summary_meta": {
         "sample_start": "2020-01-06",
-        "sample_end": "2026-12-17",
-        "latest_valuation_date": "2026-12-17",
-        "latest_formal_signal_date": "2026-12-11",
+        "sample_end": "2026-12-24",
+        "latest_valuation_date": "2026-12-24",
+        "latest_formal_signal_date": "2026-12-18",
         "is_provisional_period_end": true,
         "sample_label": "2020-01 起",
         "sample_short_label": "2020-01",
@@ -25197,52 +25252,52 @@
       "target_total_exposure": 1.0,
       "latest_weights": [
         {
-          "ts_code": "00004.HK",
-          "name": "九龙仓集团",
-          "weight": 0.102246
+          "ts_code": "00144.HK",
+          "name": "招商局港口",
+          "weight": 0.110168
         },
         {
-          "ts_code": "01579.HK",
-          "name": "颐海国际",
-          "weight": 0.099387
+          "ts_code": "06160.HK",
+          "name": "百济神州",
+          "weight": 0.103516
         },
         {
-          "ts_code": "01766.HK",
-          "name": "中国中车",
-          "weight": 0.099209
-        },
-        {
-          "ts_code": "01099.HK",
-          "name": "国药控股",
-          "weight": 0.098256
-        },
-        {
-          "ts_code": "06690.HK",
-          "name": "海尔智家",
-          "weight": 0.095859
-        },
-        {
-          "ts_code": "00220.HK",
-          "name": "统一企业中国",
-          "weight": 0.094767
-        },
-        {
-          "ts_code": "02423.HK",
-          "name": "贝壳-W",
-          "weight": 0.09399
+          "ts_code": "03759.HK",
+          "name": "康龙化成",
+          "weight": 0.096171
         },
         {
           "ts_code": "02162.HK",
           "name": "康诺亚-B",
-          "weight": 0.093159
+          "weight": 0.09604
+        },
+        {
+          "ts_code": "02386.HK",
+          "name": "中石化炼化工程",
+          "weight": 0.094786
+        },
+        {
+          "ts_code": "01177.HK",
+          "name": "中国生物制药",
+          "weight": 0.094532
+        },
+        {
+          "ts_code": "06198.HK",
+          "name": "青岛港",
+          "weight": 0.094026
+        },
+        {
+          "ts_code": "00291.HK",
+          "name": "华润啤酒",
+          "weight": 0.093859
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-12-17",
+        "data_as_of": "2026-12-24",
         "schedule_kind": "weekly",
-        "suggestion_effective_date": "2026-12-11",
-        "basket_effective_date": "2026-12-11",
-        "exposure_effective_date": "2026-12-11"
+        "suggestion_effective_date": "2026-12-18",
+        "basket_effective_date": "2026-12-18",
+        "exposure_effective_date": "2026-12-18"
       },
       "equity_curve_points": [
         {
@@ -26698,8 +26753,12 @@
           "nav": 2.511417
         },
         {
-          "date": "2026-12-17",
-          "nav": 2.471763
+          "date": "2026-12-18",
+          "nav": 2.482937
+        },
+        {
+          "date": "2026-12-24",
+          "nav": 2.483997
         }
       ],
       "snapshots": [
@@ -42681,53 +42740,104 @@
           ]
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "event_type": "holding_snapshot",
           "holdings": [
             {
               "ts_code": "CASH",
               "name": "现金",
-              "weight": 0.223128
+              "weight": 0.222124
             },
             {
               "ts_code": "00004.HK",
               "name": "九龙仓集团",
-              "weight": 0.102246
-            },
-            {
-              "ts_code": "01579.HK",
-              "name": "颐海国际",
-              "weight": 0.099387
+              "weight": 0.101283
             },
             {
               "ts_code": "01766.HK",
               "name": "中国中车",
-              "weight": 0.099209
+              "weight": 0.099441
+            },
+            {
+              "ts_code": "01579.HK",
+              "name": "颐海国际",
+              "weight": 0.099274
             },
             {
               "ts_code": "01099.HK",
               "name": "国药控股",
-              "weight": 0.098256
-            },
-            {
-              "ts_code": "06690.HK",
-              "name": "海尔智家",
-              "weight": 0.095859
-            },
-            {
-              "ts_code": "00220.HK",
-              "name": "统一企业中国",
-              "weight": 0.094767
-            },
-            {
-              "ts_code": "02423.HK",
-              "name": "贝壳-W",
-              "weight": 0.09399
+              "weight": 0.098206
             },
             {
               "ts_code": "02162.HK",
               "name": "康诺亚-B",
-              "weight": 0.093159
+              "weight": 0.096823
+            },
+            {
+              "ts_code": "06690.HK",
+              "name": "海尔智家",
+              "weight": 0.09586
+            },
+            {
+              "ts_code": "00220.HK",
+              "name": "统一企业中国",
+              "weight": 0.095704
+            },
+            {
+              "ts_code": "02423.HK",
+              "name": "贝壳-W",
+              "weight": 0.091284
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.216902
+            },
+            {
+              "ts_code": "00144.HK",
+              "name": "招商局港口",
+              "weight": 0.110168
+            },
+            {
+              "ts_code": "06160.HK",
+              "name": "百济神州",
+              "weight": 0.103516
+            },
+            {
+              "ts_code": "03759.HK",
+              "name": "康龙化成",
+              "weight": 0.096171
+            },
+            {
+              "ts_code": "02162.HK",
+              "name": "康诺亚-B",
+              "weight": 0.09604
+            },
+            {
+              "ts_code": "02386.HK",
+              "name": "中石化炼化工程",
+              "weight": 0.094786
+            },
+            {
+              "ts_code": "01177.HK",
+              "name": "中国生物制药",
+              "weight": 0.094532
+            },
+            {
+              "ts_code": "06198.HK",
+              "name": "青岛港",
+              "weight": 0.094026
+            },
+            {
+              "ts_code": "00291.HK",
+              "name": "华润啤酒",
+              "weight": 0.093859
             }
           ]
         }
@@ -42740,9 +42850,9 @@
       "sample_tag_label": "2023窗口",
       "summary_meta": {
         "sample_start": "2023-01-09",
-        "sample_end": "2026-12-17",
-        "latest_valuation_date": "2026-12-17",
-        "latest_formal_signal_date": "2026-12-11",
+        "sample_end": "2026-12-24",
+        "latest_valuation_date": "2026-12-24",
+        "latest_formal_signal_date": "2026-12-18",
         "is_provisional_period_end": true,
         "sample_label": "2023-01 起",
         "sample_short_label": "2023-01",
@@ -42758,52 +42868,52 @@
       "target_total_exposure": 1.0,
       "latest_weights": [
         {
-          "ts_code": "00004.HK",
-          "name": "九龙仓集团",
-          "weight": 0.102246
+          "ts_code": "00144.HK",
+          "name": "招商局港口",
+          "weight": 0.110168
         },
         {
-          "ts_code": "01579.HK",
-          "name": "颐海国际",
-          "weight": 0.099387
+          "ts_code": "06160.HK",
+          "name": "百济神州",
+          "weight": 0.103516
         },
         {
-          "ts_code": "01766.HK",
-          "name": "中国中车",
-          "weight": 0.099209
-        },
-        {
-          "ts_code": "01099.HK",
-          "name": "国药控股",
-          "weight": 0.098256
-        },
-        {
-          "ts_code": "06690.HK",
-          "name": "海尔智家",
-          "weight": 0.095859
-        },
-        {
-          "ts_code": "00220.HK",
-          "name": "统一企业中国",
-          "weight": 0.094767
-        },
-        {
-          "ts_code": "02423.HK",
-          "name": "贝壳-W",
-          "weight": 0.09399
+          "ts_code": "03759.HK",
+          "name": "康龙化成",
+          "weight": 0.096171
         },
         {
           "ts_code": "02162.HK",
           "name": "康诺亚-B",
-          "weight": 0.093159
+          "weight": 0.09604
+        },
+        {
+          "ts_code": "02386.HK",
+          "name": "中石化炼化工程",
+          "weight": 0.094786
+        },
+        {
+          "ts_code": "01177.HK",
+          "name": "中国生物制药",
+          "weight": 0.094532
+        },
+        {
+          "ts_code": "06198.HK",
+          "name": "青岛港",
+          "weight": 0.094026
+        },
+        {
+          "ts_code": "00291.HK",
+          "name": "华润啤酒",
+          "weight": 0.093859
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-12-17",
+        "data_as_of": "2026-12-24",
         "schedule_kind": "weekly",
-        "suggestion_effective_date": "2026-12-11",
-        "basket_effective_date": "2026-12-11",
-        "exposure_effective_date": "2026-12-11"
+        "suggestion_effective_date": "2026-12-18",
+        "basket_effective_date": "2026-12-18",
+        "exposure_effective_date": "2026-12-18"
       },
       "equity_curve_points": [
         {
@@ -43631,8 +43741,12 @@
           "nav": 1.760828
         },
         {
-          "date": "2026-12-17",
-          "nav": 1.733026
+          "date": "2026-12-18",
+          "nav": 1.74086
+        },
+        {
+          "date": "2026-12-24",
+          "nav": 1.741603
         }
       ],
       "snapshots": [
@@ -53347,53 +53461,104 @@
           ]
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "event_type": "holding_snapshot",
           "holdings": [
             {
               "ts_code": "CASH",
               "name": "现金",
-              "weight": 0.223128
+              "weight": 0.222124
             },
             {
               "ts_code": "00004.HK",
               "name": "九龙仓集团",
-              "weight": 0.102246
-            },
-            {
-              "ts_code": "01579.HK",
-              "name": "颐海国际",
-              "weight": 0.099387
+              "weight": 0.101283
             },
             {
               "ts_code": "01766.HK",
               "name": "中国中车",
-              "weight": 0.099209
+              "weight": 0.099441
+            },
+            {
+              "ts_code": "01579.HK",
+              "name": "颐海国际",
+              "weight": 0.099274
             },
             {
               "ts_code": "01099.HK",
               "name": "国药控股",
-              "weight": 0.098256
-            },
-            {
-              "ts_code": "06690.HK",
-              "name": "海尔智家",
-              "weight": 0.095859
-            },
-            {
-              "ts_code": "00220.HK",
-              "name": "统一企业中国",
-              "weight": 0.094767
-            },
-            {
-              "ts_code": "02423.HK",
-              "name": "贝壳-W",
-              "weight": 0.09399
+              "weight": 0.098206
             },
             {
               "ts_code": "02162.HK",
               "name": "康诺亚-B",
-              "weight": 0.093159
+              "weight": 0.096823
+            },
+            {
+              "ts_code": "06690.HK",
+              "name": "海尔智家",
+              "weight": 0.09586
+            },
+            {
+              "ts_code": "00220.HK",
+              "name": "统一企业中国",
+              "weight": 0.095704
+            },
+            {
+              "ts_code": "02423.HK",
+              "name": "贝壳-W",
+              "weight": 0.091284
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.216902
+            },
+            {
+              "ts_code": "00144.HK",
+              "name": "招商局港口",
+              "weight": 0.110168
+            },
+            {
+              "ts_code": "06160.HK",
+              "name": "百济神州",
+              "weight": 0.103516
+            },
+            {
+              "ts_code": "03759.HK",
+              "name": "康龙化成",
+              "weight": 0.096171
+            },
+            {
+              "ts_code": "02162.HK",
+              "name": "康诺亚-B",
+              "weight": 0.09604
+            },
+            {
+              "ts_code": "02386.HK",
+              "name": "中石化炼化工程",
+              "weight": 0.094786
+            },
+            {
+              "ts_code": "01177.HK",
+              "name": "中国生物制药",
+              "weight": 0.094532
+            },
+            {
+              "ts_code": "06198.HK",
+              "name": "青岛港",
+              "weight": 0.094026
+            },
+            {
+              "ts_code": "00291.HK",
+              "name": "华润啤酒",
+              "weight": 0.093859
             }
           ]
         }
@@ -53406,9 +53571,9 @@
       "sample_tag_label": "2025窗口",
       "summary_meta": {
         "sample_start": "2025-01-06",
-        "sample_end": "2026-12-17",
-        "latest_valuation_date": "2026-12-17",
-        "latest_formal_signal_date": "2026-12-11",
+        "sample_end": "2026-12-24",
+        "latest_valuation_date": "2026-12-24",
+        "latest_formal_signal_date": "2026-12-18",
         "is_provisional_period_end": true,
         "sample_label": "2025-01 起",
         "sample_short_label": "2025-01",
@@ -53424,52 +53589,52 @@
       "target_total_exposure": 1.0,
       "latest_weights": [
         {
-          "ts_code": "00004.HK",
-          "name": "九龙仓集团",
-          "weight": 0.102246
+          "ts_code": "00144.HK",
+          "name": "招商局港口",
+          "weight": 0.110168
         },
         {
-          "ts_code": "01579.HK",
-          "name": "颐海国际",
-          "weight": 0.099387
+          "ts_code": "06160.HK",
+          "name": "百济神州",
+          "weight": 0.103516
         },
         {
-          "ts_code": "01766.HK",
-          "name": "中国中车",
-          "weight": 0.099209
-        },
-        {
-          "ts_code": "01099.HK",
-          "name": "国药控股",
-          "weight": 0.098256
-        },
-        {
-          "ts_code": "06690.HK",
-          "name": "海尔智家",
-          "weight": 0.095859
-        },
-        {
-          "ts_code": "00220.HK",
-          "name": "统一企业中国",
-          "weight": 0.094767
-        },
-        {
-          "ts_code": "02423.HK",
-          "name": "贝壳-W",
-          "weight": 0.09399
+          "ts_code": "03759.HK",
+          "name": "康龙化成",
+          "weight": 0.096171
         },
         {
           "ts_code": "02162.HK",
           "name": "康诺亚-B",
-          "weight": 0.093159
+          "weight": 0.09604
+        },
+        {
+          "ts_code": "02386.HK",
+          "name": "中石化炼化工程",
+          "weight": 0.094786
+        },
+        {
+          "ts_code": "01177.HK",
+          "name": "中国生物制药",
+          "weight": 0.094532
+        },
+        {
+          "ts_code": "06198.HK",
+          "name": "青岛港",
+          "weight": 0.094026
+        },
+        {
+          "ts_code": "00291.HK",
+          "name": "华润啤酒",
+          "weight": 0.093859
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-12-17",
+        "data_as_of": "2026-12-24",
         "schedule_kind": "weekly",
-        "suggestion_effective_date": "2026-12-11",
-        "basket_effective_date": "2026-12-11",
-        "exposure_effective_date": "2026-12-11"
+        "suggestion_effective_date": "2026-12-18",
+        "basket_effective_date": "2026-12-18",
+        "exposure_effective_date": "2026-12-18"
       },
       "equity_curve_points": [
         {
@@ -53881,8 +54046,12 @@
           "nav": 1.744292
         },
         {
-          "date": "2026-12-17",
-          "nav": 1.716751
+          "date": "2026-12-18",
+          "nav": 1.724511
+        },
+        {
+          "date": "2026-12-24",
+          "nav": 1.725248
         }
       ],
       "snapshots": [
@@ -58693,53 +58862,104 @@
           ]
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "event_type": "holding_snapshot",
           "holdings": [
             {
               "ts_code": "CASH",
               "name": "现金",
-              "weight": 0.223128
+              "weight": 0.222124
             },
             {
               "ts_code": "00004.HK",
               "name": "九龙仓集团",
-              "weight": 0.102246
-            },
-            {
-              "ts_code": "01579.HK",
-              "name": "颐海国际",
-              "weight": 0.099387
+              "weight": 0.101283
             },
             {
               "ts_code": "01766.HK",
               "name": "中国中车",
-              "weight": 0.099209
+              "weight": 0.099441
+            },
+            {
+              "ts_code": "01579.HK",
+              "name": "颐海国际",
+              "weight": 0.099274
             },
             {
               "ts_code": "01099.HK",
               "name": "国药控股",
-              "weight": 0.098256
-            },
-            {
-              "ts_code": "06690.HK",
-              "name": "海尔智家",
-              "weight": 0.095859
-            },
-            {
-              "ts_code": "00220.HK",
-              "name": "统一企业中国",
-              "weight": 0.094767
-            },
-            {
-              "ts_code": "02423.HK",
-              "name": "贝壳-W",
-              "weight": 0.09399
+              "weight": 0.098206
             },
             {
               "ts_code": "02162.HK",
               "name": "康诺亚-B",
-              "weight": 0.093159
+              "weight": 0.096823
+            },
+            {
+              "ts_code": "06690.HK",
+              "name": "海尔智家",
+              "weight": 0.09586
+            },
+            {
+              "ts_code": "00220.HK",
+              "name": "统一企业中国",
+              "weight": 0.095704
+            },
+            {
+              "ts_code": "02423.HK",
+              "name": "贝壳-W",
+              "weight": 0.091284
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.216902
+            },
+            {
+              "ts_code": "00144.HK",
+              "name": "招商局港口",
+              "weight": 0.110168
+            },
+            {
+              "ts_code": "06160.HK",
+              "name": "百济神州",
+              "weight": 0.103516
+            },
+            {
+              "ts_code": "03759.HK",
+              "name": "康龙化成",
+              "weight": 0.096171
+            },
+            {
+              "ts_code": "02162.HK",
+              "name": "康诺亚-B",
+              "weight": 0.09604
+            },
+            {
+              "ts_code": "02386.HK",
+              "name": "中石化炼化工程",
+              "weight": 0.094786
+            },
+            {
+              "ts_code": "01177.HK",
+              "name": "中国生物制药",
+              "weight": 0.094532
+            },
+            {
+              "ts_code": "06198.HK",
+              "name": "青岛港",
+              "weight": 0.094026
+            },
+            {
+              "ts_code": "00291.HK",
+              "name": "华润啤酒",
+              "weight": 0.093859
             }
           ]
         }
@@ -58752,9 +58972,9 @@
       "sample_tag_label": "2026观察窗",
       "summary_meta": {
         "sample_start": "2026-01-05",
-        "sample_end": "2026-12-17",
-        "latest_valuation_date": "2026-12-17",
-        "latest_formal_signal_date": "2026-12-11",
+        "sample_end": "2026-12-24",
+        "latest_valuation_date": "2026-12-24",
+        "latest_formal_signal_date": "2026-12-18",
         "is_provisional_period_end": true,
         "sample_label": "2026-01 起（观察窗）",
         "sample_short_label": "2026-01",
@@ -58770,52 +58990,52 @@
       "target_total_exposure": 1.0,
       "latest_weights": [
         {
-          "ts_code": "00004.HK",
-          "name": "九龙仓集团",
-          "weight": 0.102246
+          "ts_code": "00144.HK",
+          "name": "招商局港口",
+          "weight": 0.110168
         },
         {
-          "ts_code": "01579.HK",
-          "name": "颐海国际",
-          "weight": 0.099387
+          "ts_code": "06160.HK",
+          "name": "百济神州",
+          "weight": 0.103516
         },
         {
-          "ts_code": "01766.HK",
-          "name": "中国中车",
-          "weight": 0.099209
-        },
-        {
-          "ts_code": "01099.HK",
-          "name": "国药控股",
-          "weight": 0.098256
-        },
-        {
-          "ts_code": "06690.HK",
-          "name": "海尔智家",
-          "weight": 0.095859
-        },
-        {
-          "ts_code": "00220.HK",
-          "name": "统一企业中国",
-          "weight": 0.094767
-        },
-        {
-          "ts_code": "02423.HK",
-          "name": "贝壳-W",
-          "weight": 0.09399
+          "ts_code": "03759.HK",
+          "name": "康龙化成",
+          "weight": 0.096171
         },
         {
           "ts_code": "02162.HK",
           "name": "康诺亚-B",
-          "weight": 0.093159
+          "weight": 0.09604
+        },
+        {
+          "ts_code": "02386.HK",
+          "name": "中石化炼化工程",
+          "weight": 0.094786
+        },
+        {
+          "ts_code": "01177.HK",
+          "name": "中国生物制药",
+          "weight": 0.094532
+        },
+        {
+          "ts_code": "06198.HK",
+          "name": "青岛港",
+          "weight": 0.094026
+        },
+        {
+          "ts_code": "00291.HK",
+          "name": "华润啤酒",
+          "weight": 0.093859
         }
       ],
       "formal_schedule": {
-        "data_as_of": "2026-12-17",
+        "data_as_of": "2026-12-24",
         "schedule_kind": "weekly",
-        "suggestion_effective_date": "2026-12-11",
-        "basket_effective_date": "2026-12-11",
-        "exposure_effective_date": "2026-12-11"
+        "suggestion_effective_date": "2026-12-18",
+        "basket_effective_date": "2026-12-18",
+        "exposure_effective_date": "2026-12-18"
       },
       "equity_curve_points": [
         {
@@ -59019,8 +59239,12 @@
           "nav": 0.935586
         },
         {
-          "date": "2026-12-17",
-          "nav": 0.920814
+          "date": "2026-12-18",
+          "nav": 0.924976
+        },
+        {
+          "date": "2026-12-24",
+          "nav": 0.925372
         }
       ],
       "snapshots": [
@@ -61384,53 +61608,104 @@
           ]
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "event_type": "holding_snapshot",
           "holdings": [
             {
               "ts_code": "CASH",
               "name": "现金",
-              "weight": 0.223128
+              "weight": 0.222124
             },
             {
               "ts_code": "00004.HK",
               "name": "九龙仓集团",
-              "weight": 0.102246
-            },
-            {
-              "ts_code": "01579.HK",
-              "name": "颐海国际",
-              "weight": 0.099387
+              "weight": 0.101283
             },
             {
               "ts_code": "01766.HK",
               "name": "中国中车",
-              "weight": 0.099209
+              "weight": 0.099441
+            },
+            {
+              "ts_code": "01579.HK",
+              "name": "颐海国际",
+              "weight": 0.099274
             },
             {
               "ts_code": "01099.HK",
               "name": "国药控股",
-              "weight": 0.098256
-            },
-            {
-              "ts_code": "06690.HK",
-              "name": "海尔智家",
-              "weight": 0.095859
-            },
-            {
-              "ts_code": "00220.HK",
-              "name": "统一企业中国",
-              "weight": 0.094767
-            },
-            {
-              "ts_code": "02423.HK",
-              "name": "贝壳-W",
-              "weight": 0.09399
+              "weight": 0.098206
             },
             {
               "ts_code": "02162.HK",
               "name": "康诺亚-B",
-              "weight": 0.093159
+              "weight": 0.096823
+            },
+            {
+              "ts_code": "06690.HK",
+              "name": "海尔智家",
+              "weight": 0.09586
+            },
+            {
+              "ts_code": "00220.HK",
+              "name": "统一企业中国",
+              "weight": 0.095704
+            },
+            {
+              "ts_code": "02423.HK",
+              "name": "贝壳-W",
+              "weight": 0.091284
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "event_type": "holding_snapshot",
+          "holdings": [
+            {
+              "ts_code": "CASH",
+              "name": "现金",
+              "weight": 0.216902
+            },
+            {
+              "ts_code": "00144.HK",
+              "name": "招商局港口",
+              "weight": 0.110168
+            },
+            {
+              "ts_code": "06160.HK",
+              "name": "百济神州",
+              "weight": 0.103516
+            },
+            {
+              "ts_code": "03759.HK",
+              "name": "康龙化成",
+              "weight": 0.096171
+            },
+            {
+              "ts_code": "02162.HK",
+              "name": "康诺亚-B",
+              "weight": 0.09604
+            },
+            {
+              "ts_code": "02386.HK",
+              "name": "中石化炼化工程",
+              "weight": 0.094786
+            },
+            {
+              "ts_code": "01177.HK",
+              "name": "中国生物制药",
+              "weight": 0.094532
+            },
+            {
+              "ts_code": "06198.HK",
+              "name": "青岛港",
+              "weight": 0.094026
+            },
+            {
+              "ts_code": "00291.HK",
+              "name": "华润啤酒",
+              "weight": 0.093859
             }
           ]
         }

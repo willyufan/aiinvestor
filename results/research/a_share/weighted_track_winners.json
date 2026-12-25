@@ -674,6 +674,45 @@
       "leaderboard": [
         {
           "rank": 1,
+          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk12_reconfirm",
+          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险12成本再确认)",
+          "metrics": {
+            "weighted_cagr": 0.39753407,
+            "weighted_sharpe": 0.92207207,
+            "weighted_max_drawdown": -0.47513087,
+            "weighted_turnover": 4.43680853
+          },
+          "is_official_winner": false,
+          "is_raw_winner": true,
+          "validation": {
+            "passed": true,
+            "validation_window": "since_2023_01",
+            "required_cagr": 0.13576228399999998,
+            "candidate_cagr": 0.14646507,
+            "incumbent_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk20_reconfirm",
+            "reason": "threshold_check"
+          },
+          "promotion_score": 0.11580207784000005,
+          "score_detail": {
+            "policy": "promotion_score_v1",
+            "score": 0.11580207784000005,
+            "base_score": 0.26658004824000003,
+            "ytd_penalty": 0.120232462,
+            "concentration_penalty": 0.03054550840000001,
+            "concentration": {
+              "sample_tag": "since_2026_01",
+              "avg_top1_weight": 0.3594051483333333,
+              "avg_top3_weight": 0.5932824358333334,
+              "max_top1_weight": 0.56441883,
+              "max_top3_weight": 0.83740361,
+              "latest_top1_weight": 0.48884322,
+              "latest_top3_weight": 0.6467787100000001,
+              "observations": 12
+            }
+          }
+        },
+        {
+          "rank": 2,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk10_reconfirm",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险10成本再确认)",
           "metrics": {
@@ -683,7 +722,7 @@
             "weighted_turnover": 4.4161446
           },
           "is_official_winner": false,
-          "is_raw_winner": true,
+          "is_raw_winner": false,
           "validation": {
             "passed": true,
             "validation_window": "since_2023_01",
@@ -712,7 +751,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__20260907 相对risk20将晋升持仓7只增至8只，检验集中度下降能否改善2023/2026回撤并保住中窗收益",
           "metrics": {
@@ -751,7 +790,7 @@
           }
         },
         {
-          "rank": 3,
+          "rank": 4,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk25_reconfirm",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险25成本再确认)",
           "metrics": {
@@ -790,7 +829,7 @@
           }
         },
         {
-          "rank": 4,
+          "rank": 5,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk16_reconfirm",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险16成本再确认)",
           "metrics": {
@@ -829,46 +868,7 @@
           }
         },
         {
-          "rank": 5,
-          "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_10_90_prom6__sat_three_stage_buffered_cost_guard_cashguard",
-          "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻10/90 晋升6只__卫星周频三档风控(现金成本防守)",
-          "metrics": {
-            "weighted_cagr": 0.37312536,
-            "weighted_sharpe": 0.88992456,
-            "weighted_max_drawdown": -0.4320789,
-            "weighted_turnover": 4.55522604
-          },
-          "is_official_winner": false,
-          "is_raw_winner": false,
-          "validation": {
-            "passed": true,
-            "validation_window": "since_2023_01",
-            "required_cagr": 0.13576228399999998,
-            "candidate_cagr": 0.17229852,
-            "incumbent_id": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk20_reconfirm",
-            "reason": "threshold_check"
-          },
-          "promotion_score": 0.09921655942000009,
-          "score_detail": {
-            "policy": "promotion_score_v1",
-            "score": 0.09921655942000009,
-            "base_score": 0.25087602912000007,
-            "ytd_penalty": 0.11859840649999999,
-            "concentration_penalty": 0.033061063200000004,
-            "concentration": {
-              "sample_tag": "since_2026_01",
-              "avg_top1_weight": 0.29833467583333334,
-              "avg_top3_weight": 0.5941131533333334,
-              "max_top1_weight": 0.51812878,
-              "max_top3_weight": 0.8123042800000001,
-              "latest_top1_weight": 0.50027756,
-              "latest_top3_weight": 0.65830694,
-              "observations": 12
-            }
-          }
-        },
-        {
-          "rank": 11,
+          "rank": 15,
           "strategy_base_id": "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6_satellite_cost_guard",
           "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻8/92 晋升6只(卫星成本防守)",
           "metrics": {
@@ -907,12 +907,12 @@
           }
         }
       ],
-      "raw_winner": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk10_reconfirm",
+      "raw_winner": "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk12_reconfirm",
       "raw_metrics": {
-        "weighted_cagr": 0.39576407,
-        "weighted_sharpe": 0.92007863,
-        "weighted_max_drawdown": -0.47516641,
-        "weighted_turnover": 4.4161446
+        "weighted_cagr": 0.39753407,
+        "weighted_sharpe": 0.92207207,
+        "weighted_max_drawdown": -0.47513087,
+        "weighted_turnover": 4.43680853
       },
       "raw_displaced": true
     },
@@ -5309,47 +5309,47 @@
         }
       }
     },
-    "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk10_reconfirm": {
-      "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险10成本再确认)",
+    "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk12_reconfirm": {
+      "strategy_base_name": "核心80_探索20_总市值底座_胜出者核心__进攻5/95 晋升7只(卫星三档风险12成本再确认)",
       "windows": {
         "since_2017_01": {
-          "cagr": 0.18462569,
-          "sharpe": 0.75407712,
-          "max_drawdown": -0.40659441,
-          "turnover": 3.15559657,
-          "total_return": 4.42376125,
+          "cagr": 0.16912751,
+          "sharpe": 0.7221467,
+          "max_drawdown": -0.42607351,
+          "turnover": 3.22823607,
+          "total_return": 3.75581904,
           "sample_end": "2026-12-25"
         },
         "since_2020_01": {
-          "cagr": 0.1795851,
-          "sharpe": 0.68051979,
-          "max_drawdown": -0.47354954,
-          "turnover": 3.30174112,
-          "total_return": 2.16795763,
+          "cagr": 0.18012888,
+          "sharpe": 0.68195167,
+          "max_drawdown": -0.47359278,
+          "turnover": 3.30636249,
+          "total_return": 2.17816755,
           "sample_end": "2026-12-25"
         },
         "since_2023_01": {
-          "cagr": 0.1382313,
-          "sharpe": 0.54915119,
-          "max_drawdown": -0.42868078,
-          "turnover": 3.50521019,
-          "total_return": 0.67434304,
+          "cagr": 0.14646507,
+          "sharpe": 0.5703743,
+          "max_drawdown": -0.39985426,
+          "turnover": 3.49214159,
+          "total_return": 0.72308086,
           "sample_end": "2026-12-25"
         },
         "since_2025_01": {
-          "cagr": 0.39576407,
-          "sharpe": 0.92007863,
-          "max_drawdown": -0.47516641,
-          "turnover": 4.4161446,
-          "total_return": 0.93486414,
+          "cagr": 0.39753407,
+          "sharpe": 0.92207207,
+          "max_drawdown": -0.47513087,
+          "turnover": 4.43680853,
+          "total_return": 0.93972406,
           "sample_end": "2026-12-25"
         },
         "since_2026_01": {
-          "cagr": 0.00392225,
-          "sharpe": 0.38331217,
-          "max_drawdown": -0.46352109,
-          "turnover": 5.2125056,
-          "total_return": 0.00384424,
+          "cagr": 0.00419302,
+          "sharpe": 0.38373771,
+          "max_drawdown": -0.46352132,
+          "turnover": 5.21789754,
+          "total_return": 0.00410962,
           "sample_end": "2026-12-25"
         }
       }
