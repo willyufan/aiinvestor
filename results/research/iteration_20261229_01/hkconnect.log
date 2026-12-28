@@ -1,0 +1,28 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[HK Data] 最新港股通名单已剔除存在新代码的旧代码：02963.HK
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-24 (cache target 2026-12-24, exact prices 667/667)
+[HK] Running hkconnect_path2_theme_entry10_20261006 | since_2020_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2020_01 | monthly
+[HK] Running hkconnect_path2_theme_entry10_20261006 | since_2017_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2017_01 | monthly
+[HK] Running hkconnect_path2_theme_entry10_20261006 | since_2023_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2023_01 | monthly
+[HK] Running hkconnect_path2_theme_entry10_20261006 | since_2025_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2025_01 | monthly
+[HK] Running hkconnect_path2_theme_entry10_20261006 | since_2026_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2026_01 | monthly
+
+===== HK Connect Strategy Summary =====
+   sample_tag  path                                                                 strategy_name     cagr  max_drawdown  sharpe_ratio
+since_2017_01 path2                                       相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。 0.099535     -0.402376      0.527707
+since_2017_01 path2 相对正式robust entry09只将买入分位9%扩大至10%；预期提升中窗CAGR，检查回撤、成本、2026和多窗稳定性，任一护栏失守即reject。 0.088458     -0.424257      0.482389
+since_2020_01 path2                                       相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。 0.137130     -0.386286      0.657343
+since_2020_01 path2 相对正式robust entry09只将买入分位9%扩大至10%；预期提升中窗CAGR，检查回撤、成本、2026和多窗稳定性，任一护栏失守即reject。 0.121276     -0.412674      0.595657
+since_2023_01 path2                                       相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。 0.178618     -0.232906      0.789667
+since_2023_01 path2 相对正式robust entry09只将买入分位9%扩大至10%；预期提升中窗CAGR，检查回撤、成本、2026和多窗稳定性，任一护栏失守即reject。 0.162763     -0.233917      0.735941
+since_2025_01 path2                                       相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。 0.387886     -0.182559      1.234678
+since_2025_01 path2 相对正式robust entry09只将买入分位9%扩大至10%；预期提升中窗CAGR，检查回撤、成本、2026和多窗稳定性，任一护栏失守即reject。 0.374149     -0.182489      1.212057
+since_2026_01 path2                                       相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。 0.206470     -0.182559      0.614123
+since_2026_01 path2 相对正式robust entry09只将买入分位9%扩大至10%；预期提升中窗CAGR，检查回撤、成本、2026和多窗稳定性，任一护栏失守即reject。 0.193142     -0.182489      0.589870

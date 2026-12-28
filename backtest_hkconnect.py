@@ -8846,6 +8846,7 @@ HK_PATH2_VARIANTS.append(
 )
 
 HK_ARCHIVED_STRATEGY_IDS = {
+    'hkconnect_path2_theme_entry10_20261006',
     'hkconnect_path2_theme_hybrid_control_20261010',
     'hkconnect_path1_mechanism_20261008_manual',
     'hkconnect_path2_mechanism_20261008_manual',

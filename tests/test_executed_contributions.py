@@ -32,6 +32,49 @@ class ExecutedContributionTests(unittest.TestCase):
         pd.testing.assert_frame_equal(a,b)
 
 class LinkedContributionTests(unittest.TestCase):
+    def test_runner_excludes_gross_shadow_account_trades(self):
+        import json
+        import sys
+        import tempfile
+        from pathlib import Path
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        import backtest_marketcap_etf as engine
+        from scripts import audit_executed_contributions as audit
+
+        dates = pd.to_datetime(['2026-01-02', '2026-01-05'])
+        prices = pd.DataFrame({'A': [10., 10.]}, index=dates)
+
+        def run(prepared, config):
+            positions, cash = pd.Series(dtype=float), 1.
+            gross_positions, gross_cash = pd.Series(dtype=float), 1.
+            for day in dates:
+                positions, cash, *_ = engine.compute_rebalance_trades(
+                    positions, cash, pd.Series({'A': .5}), day, ['A'])
+                gross_positions, gross_cash, *_ = engine.compute_rebalance_trades(
+                    gross_positions, gross_cash, pd.Series({'A': .5}), day, ['A'],
+                    buy_commission=0., sell_commission_rate=0., stamp_rate_override=0.)
+            return (pd.DataFrame({'date': dates, 'nav': [1., positions.sum() + cash]}),)
+
+        def invoke(args):
+            engine.run_backtest(SimpleNamespace(price_ffill=prices),
+                                {'strategy_base_id': 'test', 'sample_tag': 'since_2026_01'})
+
+        with tempfile.TemporaryDirectory(dir=audit.ROOT / 'results/research') as tmp:
+            argv = ['audit', '--market', 'ashare', '--only-base-ids', 'test',
+                    '--sample-tags', 'since_2026_01', '--end-date', '2026-01-05',
+                    '--output-dir', tmp]
+            with patch.object(engine, 'run_backtest', run), \
+                    patch.object(engine, 'main', invoke), \
+                    patch.object(engine, 'compute_rebalance_trades', engine.compute_rebalance_trades), \
+                    patch.object(engine, 'build_output_dir', None, create=True), \
+                    patch.object(engine, 'build_pool_output_dir', engine.build_pool_output_dir), \
+                    patch.object(sys, 'argv', argv):
+                audit.main()
+            result = json.loads((Path(tmp) / 'contribution_audit.json').read_text())
+            self.assertTrue(result['test__since_2026_01']['passed'])
+            self.assertEqual(result['test__since_2026_01']['trade_calls'], 2)
+
     def test_comparison_reconstructs_log_nav_difference(self):
         import tempfile
         from pathlib import Path

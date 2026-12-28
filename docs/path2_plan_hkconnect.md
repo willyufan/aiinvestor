@@ -4300,3 +4300,35 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --sample-tags 
 - 巡检结论：最终 guard 给出 `hkconnect_path2 -> elasticity_cost_control / rotate / stagnation_runs=16`。历史 equal-elastic terminal check 多次显示长中窗回撤过深，但 focus 仍要求再做一次硬成本终端确认；本轮 window winner、robust candidate、tracked payload 未改变。
 - 下一轮 focus：只允许一次更硬成本终端确认，首条命令为 `.venv/bin/python backtest_hkconnect.py --end-date 2026-07-03 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path2_equal_elastic_monthly_cost_guard_v46_elasticity_cost_control_terminal`；若仍弱，停止扩 equal-elastic，回到月频 robust 或低换手双周突破。
 - Final guard 修正：最终 guard 轮换为 `hkconnect_path2 -> high_return_monthly / rotate / stagnation_runs=18`。下一轮第一命令改为月频高收益质量/流动性修复：`.venv/bin/python backtest_hkconnect.py --end-date 2026-07-03 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path2_high_return_monthly_quality_liquidity_v31_ytd_recovery_guard`；若要新增 v52，先注册后替换该已注册相邻候选。
+
+## 2026-12-29 本轮记录 · hkconnect_path2
+
+### 上一轮候选与结果摘要
+
+entry10五窗确认 archive；2020/2023 CAGR落后1.59/1.59pp，2026落后1.33pp；实际NAV误差<1e-15。加入HK_ARCHIVED_STRATEGY_IDS，保留历史与显式诊断，停止entry/base/hybrid扩参。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --only-strategy-ids hkconnect_path2_theme_entry10_20261006,hkconnect_path2_theme_entry11_20261007 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-24 --output-dir results/research/iteration_20261229_01/hkconnect
+```
+
+### 下一轮 focus 提示
+
+`high_return_monthly`：停止entry10刷新。下一实验先实现entry11与当前Path2五窗winner的入口/退出及风险阶段联接；以年度独有持仓贡献解释而非阈值调参，净NAV误差≤1e-6。信号分位联接未实现，不编造可执行候选ID。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path2_theme_entry11_20261007,hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `high_return_monthly`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`。
+- `biweekly_breakout`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`。
+- `elasticity_cost_control`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。

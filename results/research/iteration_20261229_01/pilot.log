@@ -1,0 +1,45 @@
+[Warn] 以下指数成分 ts_code 未在 Tushare stock_basic 中找到，已从动态池剔除：
+300114.SZ
+688820.SH
+[Cache] 已加载 prepared panel cache: data_cache/prepared_panel_cache/v2_20150701_20261228_1716_8fe06227994e1db3.pkl
+[Cache] 已加载月度因子缓存: data_cache/monthly_factor_cache/v3_20150731_20261130_20261225_1716.pkl
+
+===== Backtest Summary =====
+股票池: Path2 高弹性赢家池 (growth_elastic)
+策略名称: 核心60_探索40_等权底座_胜出者核心 (2020-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2020-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 31.95%
+CAGR: 4.05%
+最大回撤: -31.30%
+年化波动率: 23.30%
+夏普比率: 0.3079
+累计交易费用: 0.034207
+年均换手率: 289.81%
+
+最近一期前 20 大持仓:
+  ts_code name   weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+603195.SH 公牛集团 11.3296%             晋升核心    buy_candidate            2.000000            18.000000   185.000000            1650.000000         72.4740%      -6.2878%      -4.2728%          10.9831%     140917.634017            73.8581%         29.8182%       72.7553%                 76.9464%               56.5217%            True          True           True           True              True   risk_off            True        -11.9550%               48.0000%
+600941.SH 中国移动 11.1066%             晋升核心    buy_candidate           100.0000%            18.000000   115.000000            1650.000000         77.1158%       8.1644%       5.8414%           0.4760%    1235337.004733            1.212518         87.8788%       62.9861%                 76.8692%               75.0000%           False          True           True           True              True   risk_off            True        -11.9550%               48.0000%
+301308.SZ  江波龙  4.5671%             晋升核心    buy_candidate            3.000000            18.000000  1613.000000            1650.000000         15.0821%     -61.4378%     -44.4217%           7.2396%    2833191.537207            29.9472%         96.0606%       60.6471%                 19.6535%                1.5385%           False          True           True           True              True   risk_off            True        -11.9550%               48.0000%
+688041.SH 海光信息  4.4174%             晋升核心    buy_candidate            4.000000            18.000000  1435.000000            1650.000000         26.1382%     -42.1065%     -33.0191%          17.4261%    4487217.675633            45.2128%         98.6061%       61.9860%                 19.6535%               27.6923%           False          True           True           True              True   risk_off            True        -11.9550%               48.0000%
+688498.SH 源杰科技  2.5525%             稳定核心    buy_candidate            5.000000            18.000000    33.000000            1650.000000         85.3980%     -39.1418%     -55.0297%          18.3936%    5179977.120233            64.2287%         98.9697%       82.8527%                 19.6535%               43.8462%            True          True           True          False              True   risk_off            True        -11.9550%               48.0000%
+688432.SH  有研硅  1.8157%             稳定核心    buy_candidate            6.000000            18.000000     7.000000            1650.000000         1.304619      51.3878%     -36.2229%          24.8636%    1840924.336600            73.3071%         93.0303%       69.7106%                 19.6535%               92.3077%            True          True           True          False              True   risk_off            True        -11.9550%               48.0000%
+300604.SZ 长川科技  1.5838%             稳定核心    buy_candidate            7.000000            18.000000     9.000000            1650.000000         1.184589     -20.0846%     -39.6574%          41.7658%    4485558.597052            55.8161%         98.5455%       69.8326%                 19.6535%               76.9231%            True          True           True          False              True   risk_off            True        -11.9550%               48.0000%
+688630.SH 芯碁微装  1.5026%             稳定核心    buy_candidate            8.000000            18.000000    20.000000            1650.000000         89.2511%     -36.2925%     -49.0401%          40.3062%    1559488.187383            58.3318%         90.6061%       74.6935%                 17.4450%               47.6923%            True          True           True          False              True   risk_off            True        -11.9550%               48.0000%
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20261229_01/pilot.py", line 10, in <module>
+    e.main(['--end-date','2026-12-28','--sample-tags','since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01','--only-base-ids','core_explore_60_40_equal_weight_winner_core','--comparison-csv',str(out/'baseline_comparison.csv'),'--kb-snapshot',str(snapshot),'--kb-require-tool','query_earnings_revision','--kb-overlay-weight','0.20','--kb-min-coverage','0.10'])
+  File "/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py", line 24305, in main
+    run_and_save_kb_web_experiment(
+  File "/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py", line 22150, in run_and_save_kb_web_experiment
+    ) = run_backtest(prepared, experiment_config)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py", line 23004, in run_backtest
+    overlaid_scores, kb_web_coverage = apply_kb_web_overlay_scores(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py", line 19194, in apply_kb_web_overlay_scores
+    raise RuntimeError(
+RuntimeError: kb-web positive-factor coverage 1.58% is below required 10.00% on 2026-09-30

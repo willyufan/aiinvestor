@@ -139,7 +139,9 @@ def main():
     def trade(*a,**kw):
         bound=signature.bind(*a,**kw);bound.apply_defaults();b=bound.arguments
         result=original_trade(*a,**kw)
-        if context.get('active'):
+        # Overlay 引擎同时回放零费用 gross 影子账户；它不是实际净账户成交。
+        gross_shadow = all(b[key] == 0.0 for key in ('buy_commission', 'sell_commission_rate', 'stamp_rate_override'))
+        if context.get('active') and not gross_shadow:
             context['events'].append({'date':str(b['rebalance_date']),'before':b['current_values'].to_dict(),'cash_before':float(b['current_cash']),'after':result[0].to_dict(),'cash_after':float(result[1]),'fee':float(result[4]['trading_cost'])})
         return result
     def run(prepared,config):

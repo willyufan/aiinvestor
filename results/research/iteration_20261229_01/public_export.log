@@ -1,0 +1,19 @@
+/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py:1443: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  connect = pd.read_csv(connect_list_path)
+✓ Exported 5 path1 + 5 path2 + 5 path3 + 5 path4 + 35 hkconnect entries → /Users/valselee/my-code/aiinvestor/results/research/a_share/public_snapshot.json
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/scripts/generate_public_snapshot.py", line 669, in <module>
+    main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/generate_public_snapshot.py", line 650, in main
+    export_strategy_detail(
+  File "/Users/valselee/my-code/aiinvestor/scripts/generate_public_snapshot.py", line 412, in export_strategy_detail
+    detail = build_strategy_detail_payload(strategy_id, preferred_tag, market_scope=market_scope)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 1026, in build_strategy_detail_payload
+    sample_view = _load_sample_view(base_id, sample_tag, market_scope=market_scope)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 911, in _load_sample_view
+    _validate_strategy_valuation_freshness(
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 796, in _validate_strategy_valuation_freshness
+    raise StaleStrategyValuationError(
+scripts.export_live_platform_data.StaleStrategyValuationError: a_share core_explore_60_40_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn/since_2020_01 valuation_as_of=2026-12-17 早于 raw data_as_of=2026-12-28

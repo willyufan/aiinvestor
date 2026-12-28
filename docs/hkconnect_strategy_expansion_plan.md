@@ -4739,3 +4739,169 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `weekly_concentration`：`hkconnect_path8_short_window_momentum_weekly_top10_risk25_v11`、`hkconnect_path8_short_window_momentum_weekly_top12_risk30_v12`。
 - `biweekly_breakout`：`hkconnect_path8_short_window_momentum_biweekly_top8_breakout_v13`、`hkconnect_path8_short_window_momentum_biweekly_top12_breakout_v14`。
 - `turnover_cost`：`hkconnect_path8_short_window_momentum_monthly_top6_turnover_guard_v10`、`hkconnect_path8_short_window_momentum_monthly_top8_cost_guard_v15`。
+
+## 2026-12-29 本轮记录 · hkconnect_path4
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path4_liquidity_momentum_biweekly_smoke,hkconnect_path4_quality_momentum_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`quality_momentum`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path4_liquidity_momentum_biweekly_smoke,hkconnect_path4_quality_momentum_monthly_smoke
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `quality_momentum`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`。
+- `liquidity_momentum`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`。
+- `ytd_guard`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
+
+## 2026-12-29 本轮记录 · hkconnect_path5
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair,hkconnect_path5_pullback_continuation_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`pullback_definition`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair,hkconnect_path5_pullback_continuation_monthly_smoke
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `pullback_definition`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`。
+- `retest_confirmation`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`。
+- `pause_or_redesign`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
+
+## 2026-12-29 本轮记录 · hkconnect_path6
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path6_lowvol_hold18_20261008,hkconnect_path6_large_liquid_core_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`large_liquid_core`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path6_lowvol_hold18_20261008,hkconnect_path6_large_liquid_core_monthly_smoke
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `large_liquid_core`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`。
+- `lowvol_liquid_core`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`。
+- `capacity_cost`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
+
+## 2026-12-29 本轮记录 · hkconnect_path7
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_monthly_smoke`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`barbell_sleeve_structure`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_monthly_smoke
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `barbell_sleeve_structure`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_monthly_smoke`。
+- `biweekly_barbell`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_monthly_smoke`。
+- `turnover_control`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_monthly_smoke`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
+
+## 2026-12-29 本轮记录 · hkconnect_path8
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1
+```
+
+### 下一轮 focus 提示
+
+`short_window_momentum`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `short_window_momentum`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。
+- `weekly_concentration`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。
+- `biweekly_breakout`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。
+- `turnover_cost`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。

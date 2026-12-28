@@ -4899,3 +4899,37 @@ Path2 partial candidate-pass 口径限制：其robust `core_explore_80_20_total_
 已再查对应since_2020_01 summary：该partial robust实际alpha_pool_profile/pool_id均为core_explore_seed，确认为跨池历史行；下一轮补缺后优先补candidate-pass输入池过滤验收，不把变体名同时存在两个集合当作正确归属证据。
 
 本轮排名口径补充：guard完整50/828仅指同截止行存在；growth_elastic有效排名45个。跨池/缺来源行不进入排名，正式Path2身份冻结。
+
+## 2026-12-29 本轮记录 · ashare_path2
+
+### 上一轮候选与结果摘要
+
+最近可确认研究日期来自历史报告；表内日期为证据下界，非日更同步日期。 NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。
+
+```sh
+NOT RUN；恢复命令（仅在有新证据/新增端点时执行）：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_70_30_equal_weight_winner_core,core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90
+```
+
+### 下一轮 focus 提示
+
+`capacity_and_cost_stress`：停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_70_30_equal_weight_winner_core,core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `medium_cycle_growth`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。
+- `risk_reconfirm_sensitivity`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。
+- `underrepresented_families`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。
+- `capacity_and_cost_stress`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。

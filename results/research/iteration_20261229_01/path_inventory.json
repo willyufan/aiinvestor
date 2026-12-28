@@ -1,0 +1,258 @@
+[
+  {
+    "path": "ashare_path1",
+    "last_confirmed_experiment_date": "2026-12-29",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907"
+    ],
+    "focus": "core_multifactor_coverage",
+    "reason": "",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual,core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907",
+    "next_implementation_or_diagnostic": "停止shape控制的相邻因子权重搜索；先修复overlay实际贡献审计，区分gross影子账户与净账户检查点。实现验收：合成overlay与真实五窗NAV误差≤1e-6；未通过前不新增候选。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path2",
+    "last_confirmed_experiment_date": "2026-10-10",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 80,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_70_30_equal_weight_winner_core",
+      "core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90"
+    ],
+    "focus": "capacity_and_cost_stress",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_70_30_equal_weight_winner_core,core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path3",
+    "last_confirmed_experiment_date": "2026-10-13",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 77,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly",
+      "core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly"
+    ],
+    "focus": "weekly_exit_buffer",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly,core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path4",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn",
+      "core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90"
+    ],
+    "focus": "emergent_theme_coverage",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn,core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path5",
+    "last_confirmed_experiment_date": "2026-10-13",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 77,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "ai_datacenter_power_grid_202607_v0",
+      "ai_power_liquid_cooling_20260528_v0"
+    ],
+    "focus": "event_backtest_entry",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/event_theme_backtest_entry.py --registry-json results/research/a_share/event_theme_registry.json --candidates-jsonl results/research/a_share/event_theme_candidates.jsonl --basket-id ai_datacenter_power_grid_202607_v0 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --horizons 20,40,60 --path4-reference-strategy-id core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn --path4-sample-tag since_2026_01 --output-json results/research/iteration_20261229_01/next_event.json",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path6",
+    "last_confirmed_experiment_date": "2026-12-28",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 1,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly",
+      "core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5"
+    ],
+    "focus": "short_window_breakout",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly,core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "ashare_path7",
+    "last_confirmed_experiment_date": "2026-08-12",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 139,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash50_static_fast_pulse_v3_defbar",
+      "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash70_weekly30_fast_combined_v1_defbar"
+    ],
+    "focus": "defensive_sleeve",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash50_static_fast_pulse_v3_defbar,core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash70_weekly30_fast_combined_v1_defbar",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "domestic_ai_focus",
+    "last_confirmed_experiment_date": "2026-12-29",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "ref_raw_25",
+      "wide_corr_25"
+    ],
+    "focus": "risk_covariance_diagnostic",
+    "reason": "",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domestic_ai/experiments/20261229_01/risk.py ref_raw_25 wide_corr_25",
+    "next_implementation_or_diagnostic": "停止协方差收缩比例扫描和相关配权扩参。下一实验先实现协方差配对样本/缺项/PSD/实际风险日志，冻结ref_raw_25与wide_corr_25，验收每次缩仓可复算且无未来信息；再以新增月份前向观察。当前命令仅可复现，不作为下一轮探索配额。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path1",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path1_biweekly_lowvol",
+      "hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34"
+    ],
+    "focus": "monthly_weekly_overlay",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path1_biweekly_lowvol,hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path2",
+    "last_confirmed_experiment_date": "2026-12-29",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "hkconnect_path2_theme_entry11_20261007",
+      "hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard"
+    ],
+    "focus": "high_return_monthly",
+    "reason": "",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path2_theme_entry11_20261007,hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard",
+    "next_implementation_or_diagnostic": "停止entry10刷新。下一实验先实现entry11与当前Path2五窗winner的入口/退出及风险阶段联接；以年度独有持仓贡献解释而非阈值调参，净NAV误差≤1e-6。信号分位联接未实现，不编造可执行候选ID。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path3",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path3_stable_weekly_lowvol",
+      "hkconnect_path3_theme_fast_weekly_buffered"
+    ],
+    "focus": "weekly_turnover_reduction",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path3_stable_weekly_lowvol,hkconnect_path3_theme_fast_weekly_buffered",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path4",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path4_liquidity_momentum_biweekly_smoke",
+      "hkconnect_path4_quality_momentum_monthly_smoke"
+    ],
+    "focus": "quality_momentum",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path4_liquidity_momentum_biweekly_smoke,hkconnect_path4_quality_momentum_monthly_smoke",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path5",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair",
+      "hkconnect_path5_pullback_continuation_monthly_smoke"
+    ],
+    "focus": "pullback_definition",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair,hkconnect_path5_pullback_continuation_monthly_smoke",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path6",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path6_lowvol_hold18_20261008",
+      "hkconnect_path6_large_liquid_core_monthly_smoke"
+    ],
+    "focus": "large_liquid_core",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path6_lowvol_hold18_20261008,hkconnect_path6_large_liquid_core_monthly_smoke",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path7",
+    "last_confirmed_experiment_date": "2026-10-08",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 82,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7",
+      "hkconnect_path7_barbell_quality_growth_monthly_smoke"
+    ],
+    "focus": "barbell_sleeve_structure",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_monthly_smoke",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  },
+  {
+    "path": "hkconnect_path8",
+    "last_confirmed_experiment_date": "2026-12-28",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 1,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2",
+      "hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1"
+    ],
+    "focus": "short_window_momentum",
+    "reason": "NOT RUN：本轮优先完成三线预登记机制验证；未分配本路径回测预算。同步/覆盖完整不算实跑。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1",
+    "next_implementation_or_diagnostic": "停止新增相邻参数，改为固定候选的风险阶段、持仓、费用或容量诊断；无新结构证据不重复回测。",
+    "no_promotion": true
+  }
+]

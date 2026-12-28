@@ -4808,3 +4808,36 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-t
 - 结论与归档：`scripts/update_weighted_winners.py` 后 Path 1 window winner、robust candidate 与 tracked payload 未改变；本轮没有 Path 1 evict。下一轮 focus 为 `satellite_risk_cost`，不要继续只扩 core_multifactor。
 - 下一轮 focus：第一候选建议确认 satellite 成本/风险线 `core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk06_exit50_reconfirm`；首条命令为 `.venv/bin/python backtest_marketcap_etf.py --end-date 2026-07-03 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk06_exit50_reconfirm`。
 - Final guard 修正：最终 guard 轮换为 `ashare_path1 -> holding_shape / rotate / stagnation_runs=9`。下一轮先映射到 holding_shape 池，注册/确认 `core_explore_80_20_total_mv_winner_core__share_24_76_hold_2_8_ramp62_cost_guard`；首条命令改为 `.venv/bin/python backtest_marketcap_etf.py --end-date 2026-07-03 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_total_mv_winner_core__share_24_76_hold_2_8_ramp62_cost_guard`。若该 id 未注册，先按 existing holding_shape helper 只增加这一条。
+
+## 2026-12-29 本轮记录 · ashare_path1
+
+### 上一轮候选与结果摘要
+
+shape_control五窗确认 reject：2020 CAGR落后12.01pp，2023高4.41pp；DD改善9.85/10.53pp但不能补偿长窗破坏。core_multifactor实际64个方向变体，本轮仅1条确认，无新增overlay；实际贡献审计仍失败。
+评分卡：`results/research/iteration_20261229_01/scorecard.json`；逐线记录：`path_inventory.json`。未运行路径不得复用其他路径结果。
+
+### 本轮候选 ID 与命令
+
+冻结诊断候选：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20261229_01/replay.py
+```
+
+### 下一轮 focus 提示
+
+`core_multifactor_coverage`：停止shape控制的相邻因子权重搜索；先修复overlay实际贡献审计，区分gross影子账户与净账户检查点。实现验收：合成overlay与真实五窗NAV误差≤1e-6；未通过前不新增候选。 预期只在同截止、同窗口、同成本下产生新解释；若优势仅单股/单阶段或仍触发3pp/5pp/0.3护栏，停止该机制。未实现项先实现并验收，不将回放当新增实验。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-28 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual,core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907
+```
+
+### Focus 候选池
+
+以下是已有ID的诊断对照池，不是允许复活reject或相邻扩参；各focus在固定股票/权重/阶段/成本维度取相应审计，新增结构先写假设。
+- `core_multifactor_coverage`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。
+- `signal_quality`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。
+- `satellite_risk_cost`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。
+- `holding_shape`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。
+
+explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
