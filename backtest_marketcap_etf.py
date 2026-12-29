@@ -21383,18 +21383,9 @@ def apply_weekly_satellite_risk_overlay(
 
     trading_dates = prepared.price_ffill.index
     overlay_dates = [date for date in prepared.week_end_dates if rebalance_date < date < holding_month_end]
-    if not overlay_dates:
-        return positions, cash_value, gross_positions, gross_cash_value, [], {
-            "weekly_overlay_trade_count": 0,
-            "weekly_overlay_trading_cost": 0.0,
-            "weekly_overlay_avg_one_way_turnover": 0.0,
-        }, overlay_state
     if overlay_scope == "satellite_only" and not satellite_codes:
-        return positions, cash_value, gross_positions, gross_cash_value, [], {
-            "weekly_overlay_trade_count": 0,
-            "weekly_overlay_trading_cost": 0.0,
-            "weekly_overlay_avg_one_way_turnover": 0.0,
-        }, overlay_state
+        # 没有卫星仓只跳过交易，核心净/毛账户仍须估值到本期末。
+        overlay_dates = []
 
     explore_ratio = float(strategy_config.get("explore_ratio", 0.0))
     core_ratio = float(strategy_config.get("core_ratio", 0.0))

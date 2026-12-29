@@ -26,6 +26,11 @@ def reconstruct(prices, events, equity, end_date):
     cash, previous_nav = 1., 1.
     previous_prices = None
     rows, contributions, errors = [], [], []
+    failures = []
+    def check(date, kind, error):
+        errors.append(error)
+        if error > 1e-6:
+            failures.append({'date':str(date),'kind':kind,'error':error})
     checkpoints = equity.copy()
     checkpoints['date'] = pd.to_datetime(checkpoints.date)
     # 引擎初始1.0是成交前锚点，首日成交后NAV不能拿它作期末验收。
@@ -40,10 +45,11 @@ def reconstruct(prices, events, equity, end_date):
             incoming = pd.Series(e['before'], dtype=float)
             union = expected.index.union(incoming.index)
             position_error = float((expected.reindex(union, fill_value=0.) - incoming.reindex(union, fill_value=0.)).abs().max()) if len(union) else 0.
-            errors.extend([position_error, abs(cash-e['cash_before'])])
+            check(date,'positions',position_error)
+            check(date,'cash',abs(cash-e['cash_before']))
             after = pd.Series(e['after'], dtype=float)
             delta_nav = float(incoming.sum()+e['cash_before']-after.sum()-e['cash_after'])
-            errors.append(abs(delta_nav-e['fee']))
+            check(date,'trade_fee',abs(delta_nav-e['fee']))
             if e['fee'] < -1e-12 or e['cash_after'] < -1e-8:
                 raise ValueError('资金或费用违规')
             units = after / price.reindex(after.index)
@@ -53,16 +59,16 @@ def reconstruct(prices, events, equity, end_date):
             cost += e['fee']
         nav = float((units*price.reindex(units.index)).sum()+cash)
         residual = nav-previous_nav-float(pnl.sum())+cost
-        errors.append(abs(residual))
+        check(date,'daily_pnl',abs(residual))
         if date in checkpoints.index:
-            errors.append(abs(nav-float(checkpoints.loc[date])))
+            check(date,'engine_checkpoint',abs(nav-float(checkpoints.loc[date])))
         for code, value in pnl.items():
             contributions.append({'date':date,'ts_code':code,'pnl':float(value), 'return_contribution':float(value)/previous_nav})
         rows.append({'date':date,'nav':nav,'stock_pnl':float(pnl.sum()),'fee':cost,'cash':cash,'stock_exposure':(nav-cash)/nav,'residual':residual})
         previous_nav, previous_prices = nav, price
     maximum = max(errors, default=0.)
     if maximum > 1e-6:
-        raise ValueError(f'净NAV或实际持仓验收失败：最大误差{maximum}')
+        raise ValueError(f'净NAV或实际持仓验收失败：最大误差{maximum}；首批差异{failures[:3]}')
     return pd.DataFrame(rows), pd.DataFrame(contributions), {'max_absolute_error':maximum,'trade_calls':len(events),'days':len(rows),'checkpoint_count':len(checkpoints),'passed':True}
 
 
@@ -119,6 +125,7 @@ def main():
     parser.add_argument('--sample-tags',required=True)
     parser.add_argument('--end-date',required=True)
     parser.add_argument('--output-dir',type=Path,required=True)
+    parser.add_argument('--capture-selection',action='store_true',help='HK记录信号时点和实际入口/退出联接')
     args=parser.parse_args()
     output=args.output_dir.resolve()
     if not output.is_relative_to(ROOT/'results/research'):
@@ -136,6 +143,20 @@ def main():
     original_trade=engine.compute_rebalance_trades
     signature=inspect.signature(original_trade)
     context={}; audits={}
+    if args.capture_selection:
+        if args.market!='hkconnect':
+            raise ValueError('信号联接目前仅支持HK')
+        original_scores=engine.build_hk_signal_scores
+        original_diagnostics=engine.build_stock_selection_diagnostics
+        def scores(prepared,signal_date,signal_family):
+            context['signal_date']=str(signal_date)
+            return original_scores(prepared,signal_date,signal_family)
+        def diagnostics(*a,**kw):
+            result=original_diagnostics(*a,**kw)
+            context['diagnostics']=result
+            return result
+        engine.build_hk_signal_scores=scores
+        engine.build_stock_selection_diagnostics=diagnostics
     def trade(*a,**kw):
         bound=signature.bind(*a,**kw);bound.apply_defaults();b=bound.arguments
         result=original_trade(*a,**kw)
@@ -143,18 +164,44 @@ def main():
         gross_shadow = all(b[key] == 0.0 for key in ('buy_commission', 'sell_commission_rate', 'stamp_rate_override'))
         if context.get('active') and not gross_shadow:
             context['events'].append({'date':str(b['rebalance_date']),'before':b['current_values'].to_dict(),'cash_before':float(b['current_cash']),'after':result[0].to_dict(),'cash_after':float(result[1]),'fee':float(result[4]['trading_cost'])})
+            if args.capture_selection:
+                before={str(c) for c,v in b['current_values'].items() if abs(v)>1e-12}
+                after={str(c) for c,v in result[0].items() if abs(v)>1e-12}
+                signal=context.get('signal_date')
+                if signal is None or pd.Timestamp(signal)>=pd.Timestamp(b['rebalance_date']):
+                    raise ValueError('信号/执行日期不能验证PIT')
+                nav=float(result[0].sum()+result[1])
+                for code in sorted(before|after):
+                    context['selection_events'].append({**context.get('diagnostics',{}).get(code,{}),
+                        'signal_date':signal,'trade_date':str(b['rebalance_date']),'ts_code':code,
+                        'execution_state':'entry' if code not in before else 'exit' if code not in after else 'retained',
+                        'actual_weight_after':float(result[0].get(code,0.))/nav})
         return result
     def run(prepared,config):
         sid=str(config.get('strategy_base_id') or config.get('strategy_id'))
         tag=str(config.get('sample_tag'))
-        context.update(active=True,events=[])
+        context.update(active=True,events=[],selection_events=[],diagnostics={},signal_date=None)
         try:
             result=original_run(prepared,config)
         finally:
             context['active']=False
         directory=output/(sid+'__'+tag);directory.mkdir(parents=True,exist_ok=True)
-        daily, stocks, audit=reconstruct(prepared.price_ffill,context['events'],result[0],args.end_date)
         (directory/'executed_trades.json').write_text(json.dumps(context['events'],ensure_ascii=False,allow_nan=False)+'\n')
+        result[0].to_csv(directory/'engine_equity_checkpoints.csv',index=False)
+        if args.capture_selection:
+            pd.DataFrame(context['selection_events']).to_csv(directory/'executed_selection_events.csv',index=False)
+        try:
+            daily, stocks, audit=reconstruct(prepared.price_ffill,context['events'],result[0],args.end_date)
+        except ValueError as exc:
+            (directory/'contribution_failure.json').write_text(json.dumps(
+                {'passed':False,'error':str(exc),'trade_calls':len(context['events']),
+                 'risk_evaluation_frequency':config.get('risk_evaluation_frequency'),
+                 'risk_overlay_scope':config.get('risk_overlay_scope'),
+                 'week_end_dates':[str(d) for d in getattr(prepared,'week_end_dates',[])],
+                 'price_start':str(prepared.price_ffill.index[0]),
+                 'price_end':str(prepared.price_ffill.index[-1])},
+                ensure_ascii=False,indent=2)+'\n')
+            raise
         daily.to_csv(directory/'executed_daily_nav.csv',index=False)
         stocks.to_csv(directory/'executed_stock_contributions.csv',index=False)
         audits[sid+'__'+tag]=audit

@@ -1,0 +1,19 @@
+[Warn] 以下指数成分 ts_code 未在 Tushare stock_basic 中找到，已从动态池剔除：
+300114.SZ
+688820.SH
+[Cache] 已加载 prepared panel cache: data_cache/prepared_panel_cache/v2_20150701_20261228_1716_8fe06227994e1db3.pkl
+[Cache] 已加载月度因子缓存: data_cache/monthly_factor_cache/v3_20150731_20261130_20261225_1716.pkl
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 198, in <module>
+    main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 187, in main
+    engine.main(['--end-date',args.end_date,'--sample-tags',args.sample_tags,flag,ids,'--comparison-csv',str(output/'comparison.csv')])
+  File "/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py", line 24375, in main
+    equity_curve, monthly_returns, annual_returns, latest_weights, weights_history, turnover, summary = run_backtest(prepared, variant_config)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 165, in run
+    daily, stocks, audit=reconstruct(prepared.price_ffill,context['events'],result[0],args.end_date)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 71, in reconstruct
+    raise ValueError(f'净NAV或实际持仓验收失败：最大误差{maximum}；首批差异{failures[:3]}')
+ValueError: 净NAV或实际持仓验收失败：最大误差0.1445049162276972；首批差异[{'date': '2026-10-30 00:00:00', 'kind': 'engine_checkpoint', 'error': 0.13894840765829009}, {'date': '2026-11-02 00:00:00', 'kind': 'positions', 'error': 0.03548392386263277}, {'date': '2026-11-02 00:00:00', 'kind': 'daily_pnl', 'error': 0.1445049162276972}]

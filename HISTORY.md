@@ -1320,3 +1320,8 @@ A3持有保护消融与HK2 entry10/entry11五窗口同截止10/12确认，真实
 - Path 4：月频强主题涌现（观察） · 2023 窗口 · `core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal29_leader78_coverage_penalty_risk04_cap05_exit70_lowturn` | 核心90_探索10_等权底座_胜出者核心__进攻13/87 晋升22只(强主题涌现, 覆盖惩罚, 信号29%, 龙头78%, 熊市4%, 单票5%, 出场70%, 低换手) |  | 10.74% | 2.59% | -16.91% | 0.2856 | 1.91
 - Path 4：月频强主题涌现（观察） · 2025 窗口 · `core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal29_leader78_coverage_penalty_risk04_cap05_exit70_lowturn` | 核心90_探索10_等权底座_胜出者核心__进攻13/87 晋升22只(强主题涌现, 覆盖惩罚, 信号29%, 龙头78%, 熊市4%, 单票5%, 出场70%, 低换手) |  | 17.87% | 8.61% | -16.44% | 0.6261 | 3.18
 - Path 4：月频强主题涌现（观察） · 鲁棒候选 · `core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn` | 核心90_探索10_等权底座_胜出者核心__进攻13/87 晋升22只(强主题涌现, 覆盖惩罚, 信号30%, 龙头78%, 熊市8%, 单票5%, 出场66%, 低换手) | 10.18% | 1.40% | -22.08% | 0.1814 | 2.34
+
+
+### 2026-12-30 研究与估值修复
+
+修复周频卫星overlay在无卫星/无评估日时漏期末估值；两策略五窗净NAV审计通过。旧引擎结果与新结果需分版本，正式活跃cohort尚未全量重验。国产AI全组合CNY预算候选虽改善回撤，仍因冻结持仓实际风险超26%判reject；无研究晋级或交易配置替换。详见 [本轮反思与证据](docs/research_iteration_20261230.md)。

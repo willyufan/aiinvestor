@@ -1,0 +1,374 @@
+[Warn] 以下指数成分 ts_code 未在 Tushare stock_basic 中找到，已从动态池剔除：
+300114.SZ
+688820.SH
+[Cache] 已加载 prepared panel cache: data_cache/prepared_panel_cache/v2_20150701_20261228_1716_8fe06227994e1db3.pkl
+[Cache] 已加载月度因子缓存: data_cache/monthly_factor_cache/v3_20150731_20261130_20261225_1716.pkl
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__进攻8/92 晋升6只(成本压力熊市16%, 单票54%, 持有5周, 换手5%, 出场98%, 单周) (2020-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2020-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 138.95%
+CAGR: 13.27%
+最大回撤: -39.35%
+年化波动率: 25.81%
+夏普比率: 0.6169
+累计交易费用: 0.026402
+年均换手率: 150.27%
+
+最近一期前 20 大持仓:
+  ts_code     name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+603256.SH     宏和科技 3.3727%             晋升核心   keep_candidate           100.0000%             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+603565.SH     中谷物流 2.2860%             晋升核心    buy_candidate            5.000000             8.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+688617.SH     惠泰医疗 2.2387%             晋升核心    buy_candidate            4.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+603893.SH      瑞芯微 2.1943%             稳定核心    buy_candidate            6.000000             8.000000   409.000000            1648.000000         61.6356%      22.0516%       9.5477%          19.2153%    3703154.554333            96.9778%         98.1796%       77.2722%                 18.5047%               99.2308%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+688025.SH      杰普特 2.1895%             晋升核心   keep_candidate            3.000000             8.000000   250.000000            1648.000000         68.8363%     -37.5401%     -39.1449%         -26.3058%    1317201.934100            92.7572%         89.1383%       66.3756%                 18.9137%               47.6923%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688710.SH      益诺思 1.8924%             晋升核心   keep_candidate            2.000000             8.000000   160.000000            1648.000000         74.4196%      29.1357%      -9.2451%         -16.1768%     274976.560117            83.1723%         54.0655%       61.4417%                 50.7134%               86.6667%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688498.SH     源杰科技 0.3937%             稳定核心   keep_candidate            7.000000             8.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True          False              True   risk_off            True        -11.0572%               16.0000%
+600811.SH *ST东方(退) 0.1115%              NaN     not_selected                 NaN                  NaN          NaN            1648.000000              NaN           NaN           NaN               NaN               NaN                 NaN              NaN            NaN                      NaN                    NaN             NaN         False          False          False             False   risk_off            True        -11.0572%               16.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(70%现金/30%周频进攻v1) (2020-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2020-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 6.48%
+CAGR: 0.90%
+最大回撤: -9.79%
+年化波动率: 4.52%
+夏普比率: 0.2153
+累计交易费用: 0.010509
+年均换手率: 103.76%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 2.3102%             晋升核心    buy_candidate           100.0000%             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+300394.SZ 天孚通信 1.7871%             晋升核心   keep_candidate            6.000000             8.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+603256.SH 宏和科技 1.7292%             晋升核心   keep_candidate            2.000000             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+688617.SH 惠泰医疗 1.3863%             晋升核心    buy_candidate            3.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+603565.SH 中谷物流 1.3402%             晋升核心    buy_candidate            4.000000             8.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+603893.SH  瑞芯微 1.1798%             稳定核心    buy_candidate            5.000000             8.000000   409.000000            1648.000000         61.6356%      22.0516%       9.5477%          19.2153%    3703154.554333            96.9778%         98.1796%       77.2722%                 18.5047%               99.2308%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688498.SH 源杰科技 0.9999%             稳定核心   keep_candidate            7.000000             8.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True          False              True   risk_off            True        -11.0572%               10.0000%
+300782.SZ  卓胜微 0.0069%              NaN     not_selected                 NaN                  NaN  1593.000000            1648.000000         12.8358%     -58.3558%     -43.0015%         -10.1448%     474837.780546            45.1756%         71.4199%       35.3018%                 18.5047%                8.4615%           False         False          False          False             False   risk_off            True        -11.0572%               10.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(常态50%周频进攻/快跌15%脉冲v3) (2020-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2020-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 18.43%
+CAGR: 2.45%
+最大回撤: -12.54%
+年化波动率: 6.82%
+夏普比率: 0.3761
+累计交易费用: 0.018062
+年均换手率: 173.80%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+300604.SZ 长川科技 2.9834%             晋升核心    buy_candidate           100.0000%             8.000000     7.000000            1648.000000         1.297045     -15.9708%     -36.5511%           5.1477%    4563274.808479            67.5226%         98.7257%       69.8200%                 18.5047%               69.2308%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688046.SH 药康生物 2.9309%             晋升核心    buy_candidate            2.000000             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603256.SH 宏和科技 2.4051%             晋升核心   keep_candidate            3.000000             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+688617.SH 惠泰医疗 2.1423%             晋升核心    buy_candidate            4.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603565.SH 中谷物流 1.7356%             晋升核心    buy_candidate            5.000000             8.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+300394.SZ 天孚通信 1.6166%             晋升核心   keep_candidate            6.000000             8.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__进攻8/92 晋升6只(成本压力熊市16%, 单票54%, 持有5周, 换手5%, 出场98%, 单周) (2017-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2017-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 115.84%
+CAGR: 8.01%
+最大回撤: -36.96%
+年化波动率: 21.18%
+夏普比率: 0.4747
+累计交易费用: 0.046943
+年均换手率: 199.80%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+300604.SZ 长川科技 3.1999%             晋升核心    buy_candidate           100.0000%             9.000000     7.000000            1648.000000         1.297045     -15.9708%     -36.5511%           5.1477%    4563274.808479            67.5226%         98.7257%       69.8200%                 18.5047%               69.2308%           False          True           True           True              True   risk_off            True        -11.0572%               17.9718%
+603256.SH 宏和科技 2.6971%             晋升核心   keep_candidate            2.000000             9.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               17.9718%
+688617.SH 惠泰医疗 2.5314%             晋升核心    buy_candidate            3.000000             9.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               17.9718%
+300394.SZ 天孚通信 2.3687%             晋升核心   keep_candidate            4.000000             9.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               17.9718%
+603565.SH 中谷物流 2.2430%             晋升核心    buy_candidate            5.000000             9.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               17.9718%
+603893.SH  瑞芯微 2.2255%             稳定核心    buy_candidate            6.000000             9.000000   409.000000            1648.000000         61.6356%      22.0516%       9.5477%          19.2153%    3703154.554333            96.9778%         98.1796%       77.2722%                 18.5047%               99.2308%           False          True           True           True              True   risk_off            True        -11.0572%               17.9718%
+600276.SH 恒瑞医药 1.4387%             晋升核心   keep_candidate            7.000000             9.000000   508.000000            1648.000000         57.7367%     -13.8878%      -6.1868%         -10.8136%    2484626.260117            56.6678%         95.7524%       81.7412%                 62.7813%               53.8462%           False         False           True           True              True   risk_off            True        -11.0572%               17.9718%
+688498.SH 源杰科技 0.3957%             稳定核心   keep_candidate            8.000000             9.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True          False              True   risk_off            True        -11.0572%               17.9718%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(70%现金/30%周频进攻v1) (2017-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2017-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 10.07%
+CAGR: 0.97%
+最大回撤: -12.92%
+年化波动率: 4.00%
+夏普比率: 0.2566
+累计交易费用: 0.017601
+年均换手率: 111.22%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688025.SH  杰普特 1.8780%             晋升核心   keep_candidate            4.000000             8.000000   250.000000            1648.000000         68.8363%     -37.5401%     -39.1449%         -26.3058%    1317201.934100            92.7572%         89.1383%       66.3756%                 18.9137%               47.6923%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+603256.SH 宏和科技 1.7778%             晋升核心   keep_candidate            2.000000             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+688617.SH 惠泰医疗 1.5978%             晋升核心    buy_candidate            5.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688046.SH 药康生物 1.5445%             晋升核心    buy_candidate           100.0000%             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688710.SH  益诺思 1.3161%             晋升核心   keep_candidate            3.000000             8.000000   160.000000            1648.000000         74.4196%      29.1357%      -9.2451%         -16.1768%     274976.560117            83.1723%         54.0655%       61.4417%                 50.7134%               86.6667%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+603565.SH 中谷物流 1.0806%             晋升核心    buy_candidate            6.000000             8.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688498.SH 源杰科技 0.9421%             稳定核心   keep_candidate            7.000000             8.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True          False              True   risk_off            True        -11.0572%               10.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(常态50%周频进攻/快跌15%脉冲v3) (2017-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2017-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 25.82%
+CAGR: 2.33%
+最大回撤: -14.05%
+年化波动率: 5.87%
+夏普比率: 0.4125
+累计交易费用: 0.029725
+年均换手率: 181.82%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+300604.SZ 长川科技 2.9834%             晋升核心    buy_candidate           100.0000%             8.000000     7.000000            1648.000000         1.297045     -15.9708%     -36.5511%           5.1477%    4563274.808479            67.5226%         98.7257%       69.8200%                 18.5047%               69.2308%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688046.SH 药康生物 2.9309%             晋升核心    buy_candidate            2.000000             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603256.SH 宏和科技 2.4051%             晋升核心   keep_candidate            3.000000             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+688617.SH 惠泰医疗 2.1423%             晋升核心    buy_candidate            4.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603565.SH 中谷物流 1.7560%             晋升核心    buy_candidate            5.000000             8.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+300394.SZ 天孚通信 1.6166%             晋升核心   keep_candidate            6.000000             8.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__进攻8/92 晋升6只(成本压力熊市16%, 单票54%, 持有5周, 换手5%, 出场98%, 单周) (2023-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2023-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 21.16%
+CAGR: 4.93%
+最大回撤: -39.53%
+年化波动率: 24.90%
+夏普比率: 0.3173
+累计交易费用: 0.008159
+年均换手率: 150.03%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 3.7785%             晋升核心    buy_candidate           100.0000%             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+603256.SH 宏和科技 3.0153%             晋升核心   keep_candidate            2.000000             8.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688025.SH  杰普特 2.1087%             晋升核心   keep_candidate            4.000000             8.000000   250.000000            1648.000000         68.8363%     -37.5401%     -39.1449%         -26.3058%    1317201.934100            92.7572%         89.1383%       66.3756%                 18.9137%               47.6923%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688617.SH 惠泰医疗 2.0983%             晋升核心    buy_candidate            3.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+300394.SZ 天孚通信 2.0732%             晋升核心   keep_candidate            5.000000             8.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688028.SH  沃尔德 1.3280%             晋升核心   keep_candidate            6.000000             8.000000  1387.000000            1648.000000         25.1155%     -47.5815%     -35.8000%         -24.4160%     650401.052300            77.0434%         77.4272%       68.3272%                 15.8879%               50.0000%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688498.SH 源杰科技 0.3950%             稳定核心   keep_candidate            7.000000             8.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True          False              True   risk_off            True        -11.0572%               16.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(70%现金/30%周频进攻v1) (2023-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2023-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 1.17%
+CAGR: 0.29%
+最大回撤: -10.35%
+年化波动率: 5.04%
+夏普比率: 0.0716
+累计交易费用: 0.005606
+年均换手率: 120.13%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688617.SH 惠泰医疗 2.8888%             晋升核心    buy_candidate           100.0000%             7.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               11.2116%
+688046.SH 药康生物 2.2801%             晋升核心    buy_candidate            2.000000             7.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               11.2116%
+300394.SZ 天孚通信 2.1528%             晋升核心   keep_candidate            3.000000             7.000000  1585.000000            1648.000000         13.2898%     -61.3401%     -52.2864%         -15.3692%    7758407.816208            69.2801%         99.6359%       81.2181%                 12.5977%               18.1818%           False         False           True           True              True   risk_off            True        -11.0572%               11.2116%
+603565.SH 中谷物流 1.2413%              探索仓    buy_candidate            5.000000             7.000000   111.000000            1648.000000         77.7207%      24.6154%       1.1710%           3.2669%     268331.607150            1.111958         53.3981%       64.8653%                 77.8660%               77.7778%           False          True           True          False              True   risk_off            True        -11.0572%               11.2116%
+002653.SZ  海思科 0.9293%             晋升核心    buy_candidate            4.000000             7.000000   334.000000            1648.000000         64.2107%      12.3792%     -13.2556%           4.8940%     251083.187362            37.9287%         50.8495%       77.0190%                 62.7813%               61.5385%           False          True           True           True              True   risk_off            True        -11.0572%               11.2116%
+300308.SZ 中际旭创 0.0342%              NaN     not_selected                 NaN                  NaN  1625.000000            1648.000000          9.2444%     -68.8009%     -57.4749%         -34.5908%   19946953.163127            61.9983%        100.0000%       72.9830%                 12.5977%               11.3636%           False         False          False          False             False   risk_off            True        -11.0572%               11.2116%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(常态50%周频进攻/快跌15%脉冲v3) (2023-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2023-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 5.82%
+CAGR: 1.43%
+最大回撤: -10.19%
+年化波动率: 6.65%
+夏普比率: 0.2178
+累计交易费用: 0.009465
+年均换手率: 185.99%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 3.9808%             晋升核心    buy_candidate           100.0000%             6.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+600938.SH 中国海油 3.6295%             稳定核心   keep_candidate            4.000000             6.000000   223.000000            1648.000000         69.9818%      -6.6973%      -9.0973%         -14.3216%    1462145.163983            85.1039%         90.5947%       77.7394%                 72.9065%               60.0000%            True         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+688200.SH 华峰测控 3.5562%             晋升核心    buy_candidate            2.000000             6.000000    20.000000            1648.000000         92.2272%     -17.7563%     -44.2822%           9.3106%    1656244.376183            76.8999%         92.2937%       75.3307%                 18.5047%               63.0769%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688617.SH 惠泰医疗 3.4500%             晋升核心    buy_candidate            3.000000             6.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__进攻8/92 晋升6只(成本压力熊市16%, 单票54%, 持有5周, 换手5%, 出场98%, 单周) (2025-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2025-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 41.91%
+CAGR: 19.25%
+最大回撤: -22.74%
+年化波动率: 29.35%
+夏普比率: 0.7418
+累计交易费用: 0.004121
+年均换手率: 139.21%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 4.0463%             晋升核心    buy_candidate           100.0000%             9.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               17.6822%
+603256.SH 宏和科技 2.8840%             晋升核心   keep_candidate            3.000000             9.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               17.6822%
+688617.SH 惠泰医疗 2.7508%             晋升核心    buy_candidate            2.000000             9.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               17.6822%
+000423.SZ 东阿阿胶 2.6169%             晋升核心    buy_candidate            4.000000             9.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               17.6822%
+688293.SH  奥浦迈 1.5639%              NaN         selected            5.000000             9.000000    66.000000            1648.000000         82.9666%      78.9603%      46.3007%          26.9094%     279523.890750            86.4961%         54.5510%       65.1546%                 50.7134%              100.0000%            True         False          False          False              True   risk_off            True        -11.0572%               17.6822%
+688028.SH  沃尔德 1.2099%             晋升核心   keep_candidate            6.000000             9.000000  1387.000000            1648.000000         25.1155%     -47.5815%     -35.8000%         -24.4160%     650401.052300            77.0434%         77.4272%       68.3272%                 15.8879%               50.0000%           False         False           True           True              True   risk_off            True        -11.0572%               17.6822%
+688608.SH 恒玄科技 1.0359%             晋升核心    buy_candidate            7.000000             9.000000   360.000000            1648.000000         63.2447%       4.2152%      16.1887%          21.2011%     984629.973183            1.411037         85.0728%       65.5349%                 18.5047%               98.4615%           False          True           True           True              True   risk_off            True        -11.0572%               17.6822%
+688498.SH 源杰科技 0.6608%             稳定核心   keep_candidate            8.000000             9.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               17.6822%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(70%现金/30%周频进攻v1) (2025-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2025-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 3.04%
+CAGR: 1.52%
+最大回撤: -9.69%
+年化波动率: 6.64%
+夏普比率: 0.2537
+累计交易费用: 0.003555
+年均换手率: 159.52%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket            selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 2.5081%             晋升核心               buy_candidate           100.0000%             8.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688200.SH 华峰测控 2.0721%             晋升核心               buy_candidate            2.000000             8.000000    20.000000            1648.000000         92.2272%     -17.7563%     -44.2822%           9.3106%    1656244.376183            76.8999%         92.2937%       75.3307%                 18.5047%               63.0769%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+603893.SH  瑞芯微 1.6890%             稳定核心               buy_candidate            5.000000             8.000000   409.000000            1648.000000         61.6356%      22.0516%       9.5477%          19.2153%    3703154.554333            96.9778%         98.1796%       77.2722%                 18.5047%               99.2308%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688617.SH 惠泰医疗 1.4372%             晋升核心               buy_candidate            3.000000             8.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+000423.SZ 东阿阿胶 1.4311%             晋升核心               buy_candidate            4.000000             8.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688498.SH 源杰科技 0.4120%             稳定核心              keep_candidate            7.000000             8.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+600350.SH 山东高速 0.0412%              探索仓 keep_candidate_not_selected                 NaN                  NaN   377.000000            1648.000000         62.6136%      -9.4598%       3.6925%          -5.2322%     171560.705033            1.150128         37.6820%       53.7817%                 86.7523%               25.0000%           False         False           True          False             False   risk_off            True        -11.0572%               10.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(常态50%周频进攻/快跌15%脉冲v3) (2025-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2025-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 11.53%
+CAGR: 5.64%
+最大回撤: -8.91%
+年化波动率: 8.72%
+夏普比率: 0.6256
+累计交易费用: 0.004136
+年均换手率: 180.24%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 3.8996%             晋升核心    buy_candidate           100.0000%             7.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688617.SH 惠泰医疗 3.1161%             晋升核心    buy_candidate            2.000000             7.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603256.SH 宏和科技 2.9737%             晋升核心   keep_candidate            3.000000             7.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+000423.SZ 东阿阿胶 2.5463%             晋升核心    buy_candidate            4.000000             7.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688028.SH  沃尔德 1.2643%             晋升核心   keep_candidate            5.000000             7.000000  1387.000000            1648.000000         25.1155%     -47.5815%     -35.8000%         -24.4160%     650401.052300            77.0434%         77.4272%       68.3272%                 15.8879%               50.0000%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+688498.SH 源杰科技 0.6195%             稳定核心   keep_candidate            6.000000             7.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__进攻8/92 晋升6只(成本压力熊市16%, 单票54%, 持有5周, 换手5%, 出场98%, 单周) (2026-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2026-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: 5.66%
+CAGR: 5.73%
+最大回撤: -26.45%
+年化波动率: 31.97%
+夏普比率: 0.3203
+累计交易费用: 0.001918
+年均换手率: 164.65%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 4.9255%             晋升核心    buy_candidate           100.0000%             6.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+603256.SH 宏和科技 3.2063%             晋升核心   keep_candidate            3.000000             6.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+688617.SH 惠泰医疗 2.7116%             晋升核心    buy_candidate            2.000000             6.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+000423.SZ 东阿阿胶 2.6609%             晋升核心    buy_candidate            4.000000             6.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               16.0000%
+688498.SH 源杰科技 0.6608%             稳定核心   keep_candidate            5.000000             6.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               16.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(70%现金/30%周频进攻v1) (2026-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2026-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: -3.96%
+CAGR: -4.01%
+最大回撤: -9.57%
+年化波动率: 7.76%
+夏普比率: -0.5115
+累计交易费用: 0.002382
+年均换手率: 221.39%
+
+最近一期前 20 大持仓:
+  ts_code   name  weight selection_bucket            selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH   药康生物 2.9010%             晋升核心               buy_candidate           100.0000%             7.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+603127.SH   昭衍新药 1.8705%             晋升核心              keep_candidate            3.000000             7.000000   413.000000            1648.000000         61.4984%      11.4226%     -15.9275%         -13.2775%    1389358.872017            63.6472%         90.1699%       72.0109%                 55.6075%               64.7887%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+688617.SH   惠泰医疗 1.7422%             晋升核心               buy_candidate            2.000000             7.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+000423.SZ   东阿阿胶 1.6975%             晋升核心               buy_candidate            4.000000             7.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               10.0000%
+688498.SH   源杰科技 0.4130%             稳定核心              keep_candidate            6.000000             7.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               10.0000%
+002603.SZ   以岭药业 0.0380%              探索仓 keep_candidate_not_selected                 NaN                  NaN   299.000000            1648.000000         65.9604%      -0.8936%      -2.2577%           0.5837%     240548.349022            57.9544%         49.6359%       76.5061%                 71.5271%               56.0000%           False         False           True          False             False   risk_off            True        -11.0572%               10.0000%
+688235.SH 百济神州-U 0.0326%              探索仓  buy_candidate_not_selected                 NaN                  NaN   257.000000            1648.000000         68.4178%      11.5211%       0.7930%           9.1318%     874873.605350            61.1653%         82.8277%       74.8025%                 50.7134%               88.8889%           False          True           True          False             False   risk_off            True        -11.0572%               10.0000%
+
+===== Backtest Summary =====
+股票池: Path1/3 核心-探索-种子共用池 (core_explore_seed)
+策略名称: 核心80_探索20_等权底座_胜出者核心__Path7防守杠铃(常态50%周频进攻/快跌15%脉冲v3) (2026-01 起)
+底座权重: 等权底座
+核心来源: 胜出者核心
+样本区间: 2026-01-01 -> 2026-12-28
+股票数量: 1716
+最终累计收益率: -0.44%
+CAGR: -0.45%
+最大回撤: -9.56%
+年化波动率: 9.70%
+夏普比率: -0.0734
+累计交易费用: 0.003272
+年均换手率: 301.83%
+
+最近一期前 20 大持仓:
+  ts_code name  weight selection_bucket selection_status  target_weight_rank  target_weight_count  signal_rank  signal_universe_count  selection_score  momentum_6_1  momentum_3_1  recent_1m_return  avg_daily_amount  amount_surge_ratio  liquidity_score  quality_score  industry_strength_score  industry_leader_score breakout_signal buy_candidate keep_candidate protected_keep selected_by_model risk_stage market_risk_off  market_momentum  target_total_exposure
+688046.SH 药康生物 3.8996%             晋升核心    buy_candidate           100.0000%             7.000000    14.000000            1648.000000         99.5739%      76.2097%       5.9086%          14.9127%     233434.286250            50.4895%         48.9078%       74.5145%                 50.7134%               93.3333%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603256.SH 宏和科技 2.7600%             晋升核心   keep_candidate            2.000000             7.000000    51.000000            1648.000000         85.4786%     -70.5198%     -59.6263%         -21.5865%    1397688.497567            44.0139%         90.2913%       71.4581%                 13.5514%               11.1111%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+688617.SH 惠泰医疗 2.6175%             晋升核心    buy_candidate            3.000000             7.000000   128.000000            1648.000000         76.2901%      45.3159%      21.8612%           9.8364%     405630.618217            1.029620         66.8083%       84.3610%                 55.6075%               98.5915%           False          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+603127.SH 昭衍新药 2.4751%             晋升核心   keep_candidate            4.000000             7.000000   413.000000            1648.000000         61.4984%      11.4226%     -15.9275%         -13.2775%    1389358.872017            63.6472%         90.1699%       72.0109%                 55.6075%               64.7887%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%
+000423.SZ 东阿阿胶 2.0477%             晋升核心    buy_candidate            5.000000             7.000000    48.000000            1648.000000         86.1293%      12.4896%      14.9392%          14.1238%     345430.744730            1.155304         61.5898%       73.1414%                 71.5271%               92.0000%            True          True           True           True              True   risk_off            True        -11.0572%               15.0000%
+688498.SH 源杰科技 0.6195%             稳定核心   keep_candidate            6.000000             7.000000   139.000000            1648.000000         75.9223%     -42.2523%     -57.3281%          -5.1110%    5402219.928133            78.4683%         99.2112%       82.8561%                 18.5047%               33.8462%           False         False           True           True              True   risk_off            True        -11.0572%               15.0000%

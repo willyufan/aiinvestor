@@ -3640,3 +3640,35 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `cost_stress`：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`。
 
 explore universe保留定义与历史；本轮不扩active池。HK entry10归档1条，其它无新evict；Path7旧计划中的未实现质量防御腿需先实现与验收，不能当作已注册命令。
+
+## 2026-12-30 本轮记录 · hkconnect_path3
+
+### 上一轮候选与结果摘要
+
+NOT RUN：三线新假设、A1估值缺陷修复与最久未跑Path7/HK7优先，未分配本路径新增订单实验；禁止以覆盖/同步充数。 上轮承诺落实及相对上轮变化：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`。
+
+```sh
+# NOT RUN；以下只作精确恢复/补缺，不计新增实验。
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path3_stable_weekly_lowvol,hkconnect_path3_theme_fast_weekly_buffered
+```
+
+### 下一轮 focus 提示
+
+`weekly_turnover_reduction`：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。 相同截止/窗口/成本比较；涉及未实现结构先写实现与验收，不把当前恢复命令冒充新实验。支持/否定：中窗CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即不得晋级；若仅个股/单阶段贡献支持，保留观察，重复无改善停止。下一步诊断输入的恢复命令：
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-24 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path3_stable_weekly_lowvol,hkconnect_path3_theme_fast_weekly_buffered
+```
+
+### Focus 候选池
+
+本轮不扩active；以下既有候选按focus执行对应信号/风险/成本诊断。规划中的质量防守腿/冻结订单约束尚未实现，不能直接调用不存在ID。
+- `weekly_turnover_reduction`：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`；验证任务：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。
+- `weekly_defensive_overlay`：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`；验证任务：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。
+- `cost_stress`：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`；验证任务：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。
+
+没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。

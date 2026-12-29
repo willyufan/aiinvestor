@@ -1,0 +1,28 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[HK Data] 最新港股通名单已剔除存在新代码的旧代码：02963.HK
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-24 (cache target 2026-12-24, exact prices 667/667)
+[HK] Running hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard | since_2020_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2020_01 | monthly
+[HK] Running hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard | since_2017_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2017_01 | monthly
+[HK] Running hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard | since_2023_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2023_01 | monthly
+[HK] Running hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard | since_2025_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2025_01 | monthly
+[HK] Running hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard | since_2026_01 | monthly
+[HK] Running hkconnect_path2_theme_entry11_20261007 | since_2026_01 | monthly
+
+===== HK Connect Strategy Summary =====
+   sample_tag  path                           strategy_name      cagr  max_drawdown  sharpe_ratio
+since_2017_01 path2            沪港通Path2 月度高收益质量流动性(成本守门v27)  0.108963     -0.286431      0.736163
+since_2017_01 path2 相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。  0.099535     -0.402376      0.527707
+since_2020_01 path2 相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。  0.137130     -0.386286      0.657343
+since_2020_01 path2            沪港通Path2 月度高收益质量流动性(成本守门v27)  0.135271     -0.168762      0.855280
+since_2023_01 path2 相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。  0.178618     -0.232906      0.789667
+since_2023_01 path2            沪港通Path2 月度高收益质量流动性(成本守门v27)  0.171201     -0.168762      0.987125
+since_2025_01 path2 相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。  0.387886     -0.182559      1.234678
+since_2025_01 path2            沪港通Path2 月度高收益质量流动性(成本守门v27)  0.228006     -0.168445      1.090792
+since_2026_01 path2 相对当前robust只改买入分位10→11%，检验入口广度而非继续cap扩参。  0.206470     -0.182559      0.614123
+since_2026_01 path2            沪港通Path2 月度高收益质量流动性(成本守门v27) -0.048136     -0.155765     -0.170787
