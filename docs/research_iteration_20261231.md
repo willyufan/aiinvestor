@@ -73,3 +73,15 @@ kb-web已读集成说明并查本地快照，只有既有盈利修订快照；�
 weighted和HK artifact隔离重建，JSON均与正式原件完全一致，不需要覆盖。live/public隔离导出实际执行但被80/20与70/30等权base的2017窗12/28估值<12/30行情阻断；原发布产物完整保留，未发布部分产物。精确恢复应只补这两ID对应窗口后重新检查，不照工具建议运行全量。最终guard Path2 808/828、warning0，其它scope通过。29项unittest、3组合成投影、四张卡、45组实际账户窗口验收、十二plan四段与所有focus双候选、十六路径巡检均留痕。cohort审计不计新增策略实验。
 
 [完整评分卡](/Users/valselee/my-code/aiinvestor/results/research/iteration_20261231_01/scorecard.json) · [十六路径与恢复命令](/Users/valselee/my-code/aiinvestor/results/research/iteration_20261231_01/path_inventory.json) · [执行贡献](/Users/valselee/my-code/aiinvestor/results/research/iteration_20261231_01/attribution.json) · [公司剔除敏感性](/Users/valselee/my-code/aiinvestor/results/research/iteration_20261231_01/path8_company_sensitivity.csv) · [估值cohort](/Users/valselee/my-code/aiinvestor/results/research/iteration_20261231_01/engine_cohort.json)。大型inputs.pkl/逐单/股票贡献与原始日志留本机，净值/摘要/哈希随提交。提交和保护性校验结果在收尾追加。
+
+### 提交与保护性校验
+
+主提交 `6689cbe7ce9444d13ced8c9a1ea315a10e249b90` 已推送main，回读HEAD与origin/main为0/0、暂存区为空。只暂存本轮453个目标文件；开局12,875个已有dirty/untracked文件中，仅允许更新的guard report/state和实验账本3项变化，其余12,872项逐字节保持。未执行reset/checkout/clean，未创建或切换worktree。用户原README/HISTORY、源码改动、HK图表、正式研究角色与发布原件均保留。
+
+live/public下一条精确恢复命令（发布依赖修复，不算新增实验；完成后重新检查下一过期scope）：
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-30 --sample-tags since_2017_01 --only-base-ids core_explore_80_20_equal_weight_winner_core,core_explore_70_30_equal_weight_winner_core
+```
+
+不得据此自动发布独立实验或将研究候选写入交易配置。
