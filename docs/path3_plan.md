@@ -3969,3 +3969,30 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date
 - `cost_stress`：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`；验证任务：本轮仅作为Path7的全风险周频进攻参照，不计Path3新增实验。下一轮先实现冻结hold6与真实周频强参照的退出/保护事件联接；旧hold0维持archive，取消邻hold搜索。加入本轮修复的无卫星/无评估日期负例，确认NAV再做事件归因。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · ashare_path3
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：本轮仅作为Path7的全风险周频进攻参照，不计Path3新增实验。下一轮先实现冻结hold6与真实周频强参照的退出/保护事件联接；旧hold0维持archive，取消邻hold搜索。加入本轮修复的无卫星/无评估日期负例，确认NAV再做事件归因。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-30 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly,core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly
+```
+
+### 下一轮 focus 提示
+
+`risk_downshift`：本轮仅作为Path7的全风险周频进攻参照，不计Path3新增实验。下一轮先实现冻结hold6与真实周频强参照的退出/保护事件联接；旧hold0维持archive，取消邻hold搜索。加入本轮修复的无卫星/无评估日期负例，确认NAV再做事件归因。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `turnover_reduction`：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `weekly_exit_buffer`：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `risk_downshift`：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `cost_stress`：`core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly`、`core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

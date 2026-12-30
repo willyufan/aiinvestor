@@ -5065,3 +5065,134 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `turnover_cost`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；验证任务：只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · hkconnect_path4
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：下一轮质量月频对流动性双周，做相同股票集合下信号/流动性贡献拆分并剔除最大贡献股完整重选，不把弱路径内部排序称强winner。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-30 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path4_liquidity_momentum_biweekly_smoke,hkconnect_path4_quality_momentum_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`quality_momentum`：下一轮质量月频对流动性双周，做相同股票集合下信号/流动性贡献拆分并剔除最大贡献股完整重选，不把弱路径内部排序称强winner。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `quality_momentum`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `liquidity_momentum`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `ytd_guard`：`hkconnect_path4_liquidity_momentum_biweekly_smoke`、`hkconnect_path4_quality_momentum_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2026-12-31 本轮记录 · hkconnect_path5
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：下一轮回踩确认对原smoke冻结池，先按入场日期联接失败突破与实际退出，验证确认条件是否仅延迟收益；不继续retest邻值。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-30 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair,hkconnect_path5_pullback_continuation_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`pullback_definition`：下一轮回踩确认对原smoke冻结池，先按入场日期联接失败突破与实际退出，验证确认条件是否仅延迟收益；不继续retest邻值。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `pullback_definition`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `retest_confirmation`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `pause_or_redesign`：`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`、`hkconnect_path5_pullback_continuation_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2026-12-31 本轮记录 · hkconnect_path6
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：下一轮低波hold18对large_liquid_core冻结参照，做低波/大市值各自独立贡献及容量诊断，区分持有期与股票选择，不调hold邻值。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-30 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path6_lowvol_hold18_20261008,hkconnect_path6_large_liquid_core_monthly_smoke
+```
+
+### 下一轮 focus 提示
+
+`large_liquid_core`：下一轮低波hold18对large_liquid_core冻结参照，做低波/大市值各自独立贡献及容量诊断，区分持有期与股票选择，不调hold邻值。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `large_liquid_core`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `lowvol_liquid_core`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `capacity_cost`：`hkconnect_path6_lowvol_hold18_20261008`、`hkconnect_path6_large_liquid_core_monthly_smoke`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2026-12-31 本轮记录 · hkconnect_path7
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：v7/v2五窗及净NAV确认完成，v7中窗收益代价-0.17/-1.46pp，2023 DD反而恶化0.84pp、2026改善3.74pp。keep_watch，不能泛化为各阶段均占优。下一轮先按年度/风险状态联接实际股票贡献，判断近窗低回撤是否仅特定资产驱动，不扫core比例。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-30 --output-dir results/research/iteration_20261230_01/hk7_reproduction
+```
+
+### 下一轮 focus 提示
+
+`barbell_sleeve_structure`：v7/v2五窗及净NAV确认完成，v7中窗收益代价-0.17/-1.46pp，2023 DD反而恶化0.84pp、2026改善3.74pp。keep_watch，不能泛化为各阶段均占优。下一轮先按年度/风险状态联接实际股票贡献，判断近窗低回撤是否仅特定资产驱动，不扫core比例。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `barbell_sleeve_structure`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `biweekly_barbell`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `turnover_control`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2026-12-31 本轮记录 · hkconnect_path8
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-30 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1
+```
+
+### 下一轮 focus 提示
+
+`short_window_momentum`：只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `short_window_momentum`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `weekly_concentration`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `biweekly_breakout`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `turnover_cost`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

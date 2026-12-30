@@ -117,6 +117,17 @@ def compare_contributions(candidate_dir, reference_dir):
             'interpretation':'共有/独有是实际执行持仓集合；描述性分解不能识别入口或退出的因果效应'}
 
 
+def validate_run_scope(ids, windows, audits, parent_id=lambda sid: sid):
+    """Overlay 可回放自己的父策略；只接受显式候选及其父策略。"""
+    required = {sid+'__'+w for sid in ids for w in windows}
+    allowed = required | {parent_id(sid)+'__'+w for sid in ids for w in windows}
+    missing = required-set(audits)
+    unexpected = set(audits)-allowed
+    if missing or unexpected:
+        raise ValueError(f'实跑范围不符：missing={sorted(missing)}, unexpected={sorted(unexpected)}')
+    return {'requested_windows':len(required), 'parent_windows':len(set(audits)-required)}
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--market', choices=['ashare','hkconnect'],required=True)
@@ -219,9 +230,9 @@ def main():
         engine.research_file=lambda name,**kw: output/name if name=='strategy_comparison_hkconnect.csv' else original_file(name,**kw)
         sys.argv=[sys.argv[0],'--end-date',args.end_date,'--sample-tags',args.sample_tags,flag,ids]
         engine.main()
-    expected=len(ids.split(','))*len(args.sample_tags.split(','))
-    if len(audits)!=expected:
-        raise ValueError(f'实跑窗口不足：{len(audits)}/{expected}')
+    scope = validate_run_scope(ids.split(','), args.sample_tags.split(','), audits,
+                               engine.strip_weekly_overlay_suffix if args.market=='ashare' else lambda sid:sid)
+    (output/'run_scope_audit.json').write_text(json.dumps(scope,ensure_ascii=False,indent=2)+'\n')
 
 if __name__=='__main__':
     main()

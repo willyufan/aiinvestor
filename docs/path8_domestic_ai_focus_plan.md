@@ -200,3 +200,27 @@ PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domest
 - `fixed_budget_comparison`：`wide_corr_25_totalcny25`、`wide_corr_25`；验证任务：由已选矩阵缺项/PSD诊断转实际冻结订单约束。总风险候选收益/回撤改善，但7/1有1只不可交易持仓使实际风险26.19%、剔除300502后26.57%，触发预登记26%上限，reject。下一轮先实现冻结持仓与可交易部分的风险合成，验证不可行时明确记录而非虚称硬上限；不扫描预算邻值。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · domestic_ai_focus
+
+### 上一轮候选与结果摘要
+
+`wide_corr_25_frozenexec25` **keep_watch**；同窗口scorecard含CAGR/Sharpe/MaxDD/turnover及差值。 本轮兑现/调整：冻结实现与参数，先建立12/31之后新数据的研究前向观察；仅在有新完整月份时做同端点重选及实际风险核验。历史四窗不能充作独立OOS。 无新增月份不反复刷新以凑实验；连续三次观察无实质改善archive。不改预算邻值。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`。以下为真实隔离实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domestic_ai/experiments/20261231_01/risk_total.py wide_corr_25_frozenexec25 wide_corr_25_totalcny25
+```
+
+### 下一轮 focus 提示
+
+`frozen_execution_oos`：冻结实现与参数，先建立12/31之后新数据的研究前向观察；仅在有新完整月份时做同端点重选及实际风险核验。历史四窗不能充作独立OOS。 无新增月份不反复刷新以凑实验；连续三次观察无实质改善archive。不改预算邻值。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `frozen_execution_oos`：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

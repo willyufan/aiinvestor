@@ -4873,3 +4873,30 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions
 - `holding_shape`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`；验证任务：审计承诺已兑现：两策略五窗10组NAV误差≤3.5e-15，修复无卫星/无评估日漏期末估值。shape仍触发2020收益护栏。下一轮先识别并精确刷新受影响的周频overlay正式cohort，统一引擎版本后才比较策略；无版本一致性不得晋级，不复活shape权重扩参。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · ashare_path1
+
+### 上一轮候选与结果摘要
+
+**NOT RUN**；本轮保留三线探索与最久未跑Path4/HK1/3，未为本路径分配新增机制订单；A1 cohort/Path2补缺不计探索。 本轮兑现/调整：已圈定60个refresh active中21条修复分支可达（17卫星/4组合）；本轮2请求×5窗及1父策略×5窗通过，剩19条分批审计；不能把父策略当新增实验。core_multifactor64/64仅窗口存在，本轮无新增多因子。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`。以下为恢复/诊断命令，不计新增实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top10_cash_off_and_cap95__port_weekly_exposure,core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top15_cash_off_and_risk50_cap95__sat_three_stage_buffered --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-30 --output-dir results/research/iteration_20261231_01/cohort_batch2
+```
+
+### 下一轮 focus 提示
+
+`core_multifactor_coverage`：已圈定60个refresh active中21条修复分支可达（17卫星/4组合）；本轮2请求×5窗及1父策略×5窗通过，剩19条分批审计；不能把父策略当新增实验。core_multifactor64/64仅窗口存在，本轮无新增多因子。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `core_multifactor_coverage`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `signal_quality`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `satellite_risk_cost`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `holding_shape`：`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual`、`core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

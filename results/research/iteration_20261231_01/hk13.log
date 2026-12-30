@@ -1,0 +1,47 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-30 (cache target 2026-12-30, exact prices 667/667)
+[HK] Running hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34 | since_2020_01 | monthly
+[HK] Running hkconnect_path1_biweekly_lowvol | since_2020_01 | biweekly
+[HK] Running hkconnect_path3_stable_weekly_lowvol | since_2020_01 | weekly
+[HK] Running hkconnect_path3_theme_fast_weekly_buffered | since_2020_01 | weekly
+[HK] Running hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34 | since_2017_01 | monthly
+[HK] Running hkconnect_path1_biweekly_lowvol | since_2017_01 | biweekly
+[HK] Running hkconnect_path3_stable_weekly_lowvol | since_2017_01 | weekly
+[HK] Running hkconnect_path3_theme_fast_weekly_buffered | since_2017_01 | weekly
+[HK] Running hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34 | since_2023_01 | monthly
+[HK] Running hkconnect_path1_biweekly_lowvol | since_2023_01 | biweekly
+[HK] Running hkconnect_path3_stable_weekly_lowvol | since_2023_01 | weekly
+[HK] Running hkconnect_path3_theme_fast_weekly_buffered | since_2023_01 | weekly
+[HK] Running hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34 | since_2025_01 | monthly
+[HK] Running hkconnect_path1_biweekly_lowvol | since_2025_01 | biweekly
+[HK] Running hkconnect_path3_stable_weekly_lowvol | since_2025_01 | weekly
+[HK] Running hkconnect_path3_theme_fast_weekly_buffered | since_2025_01 | weekly
+[HK] Running hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34 | since_2026_01 | monthly
+[HK] Running hkconnect_path1_biweekly_lowvol | since_2026_01 | biweekly
+[HK] Running hkconnect_path3_stable_weekly_lowvol | since_2026_01 | weekly
+[HK] Running hkconnect_path3_theme_fast_weekly_buffered | since_2026_01 | weekly
+
+===== HK Connect Strategy Summary =====
+   sample_tag  path            strategy_name      cagr  max_drawdown  sharpe_ratio
+since_2017_01 path1          沪港通Path1 双周低波偏稳  0.117372     -0.288113      0.731949
+since_2017_01 path3        沪港通Path3 单周稳健低波偏稳  0.127899     -0.289565      0.783515
+since_2017_01 path3     沪港通Path3 单周快速主线(宽出场)  0.033867     -0.623354      0.258573
+since_2017_01 path1 沪港通Path1 月度等权缓冲(周度轻风控34)  0.126024     -0.281946      0.795474
+since_2020_01 path1          沪港通Path1 双周低波偏稳  0.129939     -0.229266      0.777908
+since_2020_01 path3        沪港通Path3 单周稳健低波偏稳  0.131063     -0.228799      0.806838
+since_2020_01 path3     沪港通Path3 单周快速主线(宽出场)  0.100735     -0.584235      0.474186
+since_2020_01 path1 沪港通Path1 月度等权缓冲(周度轻风控34)  0.151545     -0.198731      0.891037
+since_2023_01 path3     沪港通Path3 单周快速主线(宽出场)  0.225620     -0.177663      0.912971
+since_2023_01 path3        沪港通Path3 单周稳健低波偏稳  0.193746     -0.113354      1.177138
+since_2023_01 path1          沪港通Path1 双周低波偏稳  0.180739     -0.113373      1.071100
+since_2023_01 path1 沪港通Path1 月度等权缓冲(周度轻风控34)  0.149138     -0.182157      0.872181
+since_2025_01 path3     沪港通Path3 单周快速主线(宽出场)  0.393861     -0.145057      1.285107
+since_2025_01 path3        沪港通Path3 单周稳健低波偏稳  0.225208     -0.115583      1.277182
+since_2025_01 path1          沪港通Path1 双周低波偏稳  0.242928     -0.094881      1.388222
+since_2025_01 path1 沪港通Path1 月度等权缓冲(周度轻风控34)  0.212444     -0.182098      0.994204
+since_2026_01 path3     沪港通Path3 单周快速主线(宽出场)  0.268792     -0.089446      1.192170
+since_2026_01 path3        沪港通Path3 单周稳健低波偏稳  0.065809     -0.101795      0.493218
+since_2026_01 path1          沪港通Path1 双周低波偏稳  0.104163     -0.083399      0.786080
+since_2026_01 path1 沪港通Path1 月度等权缓冲(周度轻风控34) -0.105061     -0.166148     -0.594176

@@ -4342,3 +4342,29 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `risk_overlay_cost`：`hkconnect_path1_biweekly_lowvol`、`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`；验证任务：下一轮按最久未跑优先：月度周overlay对双周低波，先做真实资金/费用/风险状态联接，固定信号和持仓后判断频率代价，不扫exit邻值。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · hkconnect_path1
+
+### 上一轮候选与结果摘要
+
+`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34` **reject**；同窗口scorecard含CAGR/Sharpe/MaxDD/turnover及差值。 本轮兑现/调整：overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`。以下为真实隔离实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34,hkconnect_path1_biweekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-30 --output-dir results/research/iteration_20261231_01/hkconnect_path1_reproduction
+```
+
+### 下一轮 focus 提示
+
+`monthly_weekly_overlay`：overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `monthly_weekly_overlay`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `biweekly_buffer`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `risk_overlay_cost`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

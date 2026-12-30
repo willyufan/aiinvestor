@@ -3672,3 +3672,29 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `cost_stress`：`hkconnect_path3_stable_weekly_lowvol`、`hkconnect_path3_theme_fast_weekly_buffered`；验证任务：下一轮固定周频lowvol与buffered主题，核验换手是否来自入口替换或风险overlay，先做实际入口/退出联接和双成本订单重跑；无结构证据不调缓冲邻值。
 
 没有新active/evict；reject停止同形扩参并保留历史；HK entry10和A3 hold0仍archive。正式window winner/robust/tracked角色不变。
+
+## 2026-12-31 本轮记录 · hkconnect_path3
+
+### 上一轮候选与结果摘要
+
+`hkconnect_path3_theme_fast_weekly_buffered` **reject**；同窗口scorecard含CAGR/Sharpe/MaxDD/turnover及差值。 本轮兑现/调整：快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`。以下为真实隔离实验；复现前改用新唯一output-dir，保留本轮快照。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path3_theme_fast_weekly_buffered,hkconnect_path3_stable_weekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-30 --output-dir results/research/iteration_20261231_01/hkconnect_path3_reproduction
+```
+
+### 下一轮 focus 提示
+
+`weekly_turnover_reduction`：快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。 先固定截止/窗口/成本/可见性，再验证；CAGR损失>3pp、DD恶化>5pp或Sharpe下降>0.3不得晋级。未实现机制先实现PIT/同目标集合/资金/NAV验收，不创建虚构可执行ID。无独立OOS/成本/容量证据最多keep_watch；连续三轮无信息增量停止邻值扩参。
+
+### Focus 候选池
+
+- `weekly_turnover_reduction`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `weekly_defensive_overlay`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+- `cost_stress`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
+
+完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。

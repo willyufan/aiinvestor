@@ -1,0 +1,41 @@
+{
+  "pool_id": "hkconnect_static_latest",
+  "pool_name": "沪港通静态标的池（最新可得名单）",
+  "sample_start": "2020-01-06",
+  "sample_end": "2026-12-30",
+  "latest_valuation_date": "2026-12-30",
+  "latest_formal_signal_date": "2026-12-24",
+  "is_provisional_period_end": true,
+  "month_end_preview": {},
+  "sample_tag": "since_2020_01",
+  "sample_label": "2020-01 起",
+  "sample_short_label": "2020-01",
+  "stock_count": 667,
+  "strategy_name": "沪港通Path3 单周稳健低波偏稳",
+  "strategy_id": "hkconnect_path3_stable_weekly_lowvol",
+  "path": "path3",
+  "candidate_family": "weekly_lowvol",
+  "rebalance_frequency": "weekly",
+  "risk_evaluation_frequency": "weekly",
+  "risk_overlay_scope": "",
+  "signal_family": "path1_lowvol",
+  "base_weight_method": "total_mv",
+  "selection_overlay": "独立沪港通策略线：仅限最新可得沪港通（SH_HK/SZ_HK）名单内的港股，基于动量、突破、流动性与仓位风控做优胜劣汰。",
+  "universe_note": "当前使用沪深交易所官方发布的最新可得港股通股票名单作为静态回测池，并排除 ETF。",
+  "data_source_note": "港股行情主口径为 Tushare hk_daily_adj；若 warnings 标明 AkShare fallback，则仅对应缺口日使用 Tushare hk_daily + AkShare stock_hk_hist(qfq) 构造前复权价，total_mv/free_mv 沿用上一有效 Tushare hk_daily_adj。",
+  "transaction_cost_note": "当前港股交易成本采用近似双边佣金模型（无印花税建模），仅用于研究比较。",
+  "metrics": {
+    "total_return": 1.3627626382699733,
+    "cagr": 0.1310633682446043,
+    "max_drawdown": -0.22879903537854507,
+    "monthly_win_rate": 0.5714285714285714,
+    "annual_volatility": 0.16845174588412684,
+    "sharpe_ratio": 0.8068382896755922,
+    "average_annual_turnover": 2.7107081229848875,
+    "cumulative_trading_cost": 0.016011484710145588
+  },
+  "warnings": [
+    "沪港通研究使用沪深交易所官方发布的最新可得港股通股票名单作为静态回测池，并以深交所名单做交叉校验；ETF 不纳入股票策略池。",
+    "回测起点被后移：requested=2020-01-01 effective=2020-01-06 (受可用调仓点/数据覆盖影响)"
+  ]
+}
