@@ -4368,3 +4368,29 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions
 - `risk_overlay_cost`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · hkconnect_path1 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态RUN，最后有效实跑2026-12-31。 上轮候选/参照`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34` / `hkconnect_path1_biweekly_lowvol`，判定`reject`；关键证据与原待办：overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。 本轮 **NOT RUN / NOT RUN**。本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`。下列为本轮诊断/补缺或未运行的恢复输入命令，不充作探索。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34,hkconnect_path1_biweekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path1_reproduction
+```
+
+### 下一轮 focus 提示
+
+`biweekly_buffer`：overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `monthly_weekly_overlay`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `biweekly_buffer`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `risk_overlay_cost`：`hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34`、`hkconnect_path1_biweekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

@@ -1,0 +1,19 @@
+{
+  "worst_execution": {
+    "candidate_id": "wide_corr_25_frozenexec25",
+    "trade_date": "2024-09-02",
+    "signal_date": "2024-08-30",
+    "nonoverlap": true,
+    "estimated_variance": 0.06203578926254248,
+    "volatility_variance_delta": 0.1594370845925332,
+    "correlation_variance_delta": 0.19391724487944823,
+    "path_and_drift_variance_delta": 0.040238840418477306,
+    "fixed_weights_future_vol": 0.6445076560713021,
+    "realized_strategy_vol": 0.6750029326995559,
+    "estimate_reconstruction_error": 8.326672684688674e-17
+  },
+  "row_count": 317,
+  "max_estimate_error": 1.1102230246251565e-16,
+  "method": "固定先更新个股波动、再更新相关性；各项为方差变化，可加总但顺序敏感，不是独立因果归因。path_and_drift包含权重漂移、真实再平衡、费用与条件估计差。",
+  "conclusion": "未来风险硬上限失败可在冻结执行权重条件下检查；不把估计风险合规等同未来风险保证。"
+}

@@ -1,0 +1,58 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-31 (cache target 2026-12-31, exact prices 667/667)
+[HK] Running hkconnect_path4_liquidity_momentum_biweekly_smoke | since_2020_01 | biweekly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2020_01 | monthly
+[HK] Running hkconnect_path6_lowvol_hold18_20261008 | since_2020_01 | biweekly
+[HK] Running hkconnect_path4_fixedset_equal_20270101 | since_2020_01 | biweekly
+[HK] Running hkconnect_path5_fixedset_equal_20270101 | since_2020_01 | monthly
+[HK] Running hkconnect_path6_fixedset_equal_20270101 | since_2020_01 | biweekly
+[HK] Running hkconnect_path4_liquidity_momentum_biweekly_smoke | since_2017_01 | biweekly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2017_01 | monthly
+[HK] Running hkconnect_path6_lowvol_hold18_20261008 | since_2017_01 | biweekly
+[HK] Running hkconnect_path4_fixedset_equal_20270101 | since_2017_01 | biweekly
+[HK] Running hkconnect_path5_fixedset_equal_20270101 | since_2017_01 | monthly
+[HK] Running hkconnect_path6_fixedset_equal_20270101 | since_2017_01 | biweekly
+[HK] Running hkconnect_path4_liquidity_momentum_biweekly_smoke | since_2023_01 | biweekly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2023_01 | monthly
+[HK] Running hkconnect_path6_lowvol_hold18_20261008 | since_2023_01 | biweekly
+[HK] Running hkconnect_path4_fixedset_equal_20270101 | since_2023_01 | biweekly
+[HK] Running hkconnect_path5_fixedset_equal_20270101 | since_2023_01 | monthly
+[HK] Running hkconnect_path6_fixedset_equal_20270101 | since_2023_01 | biweekly
+[HK] Running hkconnect_path4_liquidity_momentum_biweekly_smoke | since_2025_01 | biweekly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2025_01 | monthly
+[HK] Running hkconnect_path6_lowvol_hold18_20261008 | since_2025_01 | biweekly
+[HK] Running hkconnect_path4_fixedset_equal_20270101 | since_2025_01 | biweekly
+[HK] Running hkconnect_path5_fixedset_equal_20270101 | since_2025_01 | monthly
+[HK] Running hkconnect_path6_fixedset_equal_20270101 | since_2025_01 | biweekly
+[HK] Running hkconnect_path4_liquidity_momentum_biweekly_smoke | since_2026_01 | biweekly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2026_01 | monthly
+[HK] Running hkconnect_path6_lowvol_hold18_20261008 | since_2026_01 | biweekly
+[HK] Running hkconnect_path4_fixedset_equal_20270101 | since_2026_01 | biweekly
+[HK] Running hkconnect_path5_fixedset_equal_20270101 | since_2026_01 | monthly
+[HK] Running hkconnect_path6_fixedset_equal_20270101 | since_2026_01 | biweekly
+
+===== HK Connect Strategy Summary =====
+   sample_tag  path                                strategy_name     cagr  max_drawdown  sharpe_ratio
+since_2017_01 path4      hkconnect_path4_fixedset_equal_20270101 0.091573     -0.478523      0.486434
+since_2017_01 path4                      沪港通Path4 双周流动性动量(smoke) 0.088987     -0.483125      0.475342
+since_2017_01 path6 相对当前robust只改低波核心持仓20→18只，检验核心集中带来的中窗收益与回撤代价。 0.091502     -0.263493      0.635252
+since_2017_01 path6      hkconnect_path6_fixedset_equal_20270101 0.091421     -0.256766      0.635049
+since_2017_01 path5      hkconnect_path5_fixedset_equal_20270101 0.019914     -0.119413      0.379036
+since_2017_01 path5                     沪港通Path5 月度回踩续涨(年内修复v35) 0.019914     -0.119413      0.379036
+since_2020_01 path4      hkconnect_path4_fixedset_equal_20270101 0.081660     -0.478523      0.431693
+since_2020_01 path4                      沪港通Path4 双周流动性动量(smoke) 0.080240     -0.483125      0.425564
+since_2020_01 path6      hkconnect_path6_fixedset_equal_20270101 0.101194     -0.197191      0.668831
+since_2020_01 path6 相对当前robust只改低波核心持仓20→18只，检验核心集中带来的中窗收益与回撤代价。 0.099563     -0.213685      0.661951
+since_2020_01 path5      hkconnect_path5_fixedset_equal_20270101 0.019161     -0.108681      0.368013
+since_2020_01 path5                     沪港通Path5 月度回踩续涨(年内修复v35) 0.019161     -0.108681      0.368013
+since_2023_01 path4      hkconnect_path4_fixedset_equal_20270101 0.014676     -0.384674      0.170862
+since_2023_01 path4                      沪港通Path4 双周流动性动量(smoke) 0.013377     -0.373964      0.165535
+since_2023_01 path6 相对当前robust只改低波核心持仓20→18只，检验核心集中带来的中窗收益与回撤代价。 0.162723     -0.115916      1.000310
+since_2023_01 path6      hkconnect_path6_fixedset_equal_20270101 0.160762     -0.122444      0.977232
+since_2023_01 path5      hkconnect_path5_fixedset_equal_20270101 0.008737     -0.068307      0.174672
+since_2023_01 path5                     沪港通Path5 月度回踩续涨(年内修复v35) 0.008737     -0.068307      0.174672
+since_2025_01 path4      hkconnect_path4_fixedset_equal_20270101 0.336212     -0.148478      1.252464
+since_2025_01 path4                      沪港通Path4 双周流动性动量(smoke) 0.311907     -0.141413      1.180609
+固定集合/总敞口验收通过 1540

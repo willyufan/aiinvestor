@@ -4993,3 +4993,30 @@ NOT RUN：三线新假设、A1估值缺陷修复与最久未跑Path7/HK7优先�
 - `capacity_and_cost_stress`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · ashare_path2 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态NOT RUN，最后有效实跑2026-10-10。 上轮候选/参照`core_explore_70_30_equal_weight_winner_core` / `core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`，判定`NOT RUN`；关键证据与原待办：仍为coverage block而非信号否定。先按最终guard精确scope增量补缺并核对growth_elastic池来源；新数据假设不存在，不重复1.58%覆盖失败pilot，不降低10%门槛。成本容量实验须在同引擎/同池/完整窗口后执行。 本轮 **COVERAGE_ONLY / COVERAGE_ONLY**。仅增量补缺/candidate-pass，不计探索。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。下列为本轮诊断/补缺或未运行的恢复输入命令，不充作探索。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core --end-date 2026-12-31
+```
+
+### 下一轮 focus 提示
+
+`medium_cycle_growth`：仅首ID四窗补缺，810→809/828；candidate-pass只是诊断。未用coverage代替中周期新机制，下一轮应从独立growth_elastic冻结一个当前强参照做机制确认，仍不得晋级。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `medium_cycle_growth`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `risk_reconfirm_sensitivity`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `underrepresented_families`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `capacity_and_cost_stress`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

@@ -123,3 +123,30 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date
 - `turnover_cost`：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · ashare_path6 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态NOT RUN，最后有效实跑2026-12-28。 上轮候选/参照`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly` / `core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`，判定`NOT RUN`；关键证据与原待办：只竞争2025/2026两窗。下一轮先复核周频回踩与月度两股篮子的实际风险阶段/费用归因；本轮共享估值修复影响未独立验证的结果不进正式跨窗赢家。不新增相邻topN。 本轮 **NOT RUN / NOT RUN**。本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`。下列为本轮诊断/补缺或未运行的恢复输入命令，不充作探索。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly,core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5
+```
+
+### 下一轮 focus 提示
+
+`short_window_breakout`：只竞争2025/2026两窗。下一轮先复核周频回踩与月度两股篮子的实际风险阶段/费用归因；本轮共享估值修复影响未独立验证的结果不进正式跨窗赢家。不新增相邻topN。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `short_window_breakout`：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `short_window_momentum`：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `concentration_risk`：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `turnover_cost`：`core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly`、`core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

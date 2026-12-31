@@ -4389,3 +4389,29 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions
 - `elasticity_cost_control`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · hkconnect_path2 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态NOT RUN，最后有效实跑2026-12-30。 上轮候选/参照`hkconnect_path2_theme_entry11_20261007` / `hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`，判定`NOT RUN`；关键证据与原待办：入口/退出/信号分位及年度风险阶段联接已兑现，entry11较v27的2020/2023 CAGR仅+0.19/+0.74pp但DD恶化21.75/6.41pp，reject其跨窗稳健假设。下一轮实现同目标集合的敞口/选股分离消融，先做冻结2023和2026信号集合检查；不恢复entry10，不调entry阈值。 本轮 **NOT RUN / NOT RUN**。本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`。下列为本轮诊断/补缺或未运行的恢复输入命令，不充作探索。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path2_theme_entry11_20261007,hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk_signal_reproduction
+```
+
+### 下一轮 focus 提示
+
+`biweekly_breakout`：入口/退出/信号分位及年度风险阶段联接已兑现，entry11较v27的2020/2023 CAGR仅+0.19/+0.74pp但DD恶化21.75/6.41pp，reject其跨窗稳健假设。下一轮实现同目标集合的敞口/选股分离消融，先做冻结2023和2026信号集合检查；不恢复entry10，不调entry阈值。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `high_return_monthly`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `biweekly_breakout`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `elasticity_cost_control`：`hkconnect_path2_theme_entry11_20261007`、`hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

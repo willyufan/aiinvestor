@@ -1,0 +1,2642 @@
+{
+  "run_id": "20270101_01",
+  "as_of": "2026-12-31",
+  "scorecards": [
+    {
+      "path": "domestic_ai_focus",
+      "candidate_id": "wide_corr_25_frozenexec25",
+      "current_winner_or_robust_id": "wide_corr_25_totalcny25",
+      "windows": [
+        "since_2020_01",
+        "since_2023_01",
+        "since_2025_01",
+        "since_2026_01"
+      ],
+      "candidate_metrics": {
+        "since_2020_01": {
+          "cagr": 0.3103181480898829,
+          "sharpe_ratio": 1.221795528815819,
+          "max_drawdown": -0.3110993282628154,
+          "average_annual_turnover": 1.870463163537998
+        },
+        "since_2023_01": {
+          "cagr": 0.4719754878424127,
+          "sharpe_ratio": 1.713927156724394,
+          "max_drawdown": -0.2779030949225002,
+          "average_annual_turnover": 1.8023533926859727
+        },
+        "since_2025_01": {
+          "cagr": 0.529001918710359,
+          "sharpe_ratio": 1.866233491004499,
+          "max_drawdown": -0.2779030949225002,
+          "average_annual_turnover": 1.898315241476877
+        },
+        "since_2026_01": {
+          "cagr": 0.16500822821832717,
+          "sharpe_ratio": 0.7137396784641563,
+          "max_drawdown": -0.2779030949225002,
+          "average_annual_turnover": 1.7689854428323597
+        }
+      },
+      "current_winner_or_robust_metrics": {
+        "since_2020_01": {
+          "cagr": 0.30864888412597397,
+          "sharpe_ratio": 1.2152628822894989,
+          "max_drawdown": -0.31236654152463383,
+          "average_annual_turnover": 1.86549135987045
+        },
+        "since_2023_01": {
+          "cagr": 0.4691936389067721,
+          "sharpe_ratio": 1.7029211594430174,
+          "max_drawdown": -0.28335004175794687,
+          "average_annual_turnover": 1.7956515590673745
+        },
+        "since_2025_01": {
+          "cagr": 0.5232202419484329,
+          "sharpe_ratio": 1.8436193293131449,
+          "max_drawdown": -0.28335004175794687,
+          "average_annual_turnover": 1.8848932130516822
+        },
+        "since_2026_01": {
+          "cagr": 0.156214300716943,
+          "sharpe_ratio": 0.6820960666065455,
+          "max_drawdown": -0.28335004175794687,
+          "average_annual_turnover": 1.7421413859819699
+        }
+      },
+      "delta": {
+        "since_2020_01": {
+          "cagr": 0.001669263963908929,
+          "sharpe_ratio": 0.0065326465263202405,
+          "max_drawdown": 0.001267213261818445,
+          "average_annual_turnover": 0.004971803667548125
+        },
+        "since_2023_01": {
+          "cagr": 0.002781848935640596,
+          "sharpe_ratio": 0.011005997281376745,
+          "max_drawdown": 0.005446946835446664,
+          "average_annual_turnover": 0.006701833618598219
+        },
+        "since_2025_01": {
+          "cagr": 0.005781676761926091,
+          "sharpe_ratio": 0.022614161691354218,
+          "max_drawdown": 0.005446946835446664,
+          "average_annual_turnover": 0.013422028425194688
+        },
+        "since_2026_01": {
+          "cagr": 0.008793927501384163,
+          "sharpe_ratio": 0.031643611857610776,
+          "max_drawdown": 0.005446946835446664,
+          "average_annual_turnover": 0.02684405685038982
+        }
+      },
+      "hypothesis": "冻结25/26阈值，检验执行后20日实际波动中位数/P90是否均低于父版；未来26%硬上限命题独立检验，不因执行约束合规而默认未来合规。",
+      "stability_breaches": [],
+      "outcome": "keep_watch",
+      "affects_official_winners": false,
+      "experiment_kind": "new_hypothesis_confirmation",
+      "calibration": {
+        "as_of": "2026-12-31",
+        "horizon": 20,
+        "results": {
+          "wide_corr_25_frozenexec25": {
+            "since_2020_01": {
+              "all_executions": {
+                "count": 83,
+                "median": 0.2210710106893279,
+                "p90": 0.342398604031743,
+                "max": 0.6750029326995559,
+                "above_26_count": 20,
+                "above_26_fraction": 0.24096385542168675,
+                "mean_future_return": 0.022582167795394428
+              },
+              "nonoverlap": {
+                "count": 52,
+                "median": 0.218975905292847,
+                "p90": 0.33247503224679625,
+                "max": 0.6750029326995559,
+                "above_26_count": 14,
+                "above_26_fraction": 0.2692307692307692,
+                "mean_future_return": 0.020657703807473005
+              }
+            },
+            "since_2023_01": {
+              "all_executions": {
+                "count": 48,
+                "median": 0.19901472780444962,
+                "p90": 0.34869840755550335,
+                "max": 0.6750029326995559,
+                "above_26_count": 13,
+                "above_26_fraction": 0.2708333333333333,
+                "mean_future_return": 0.034966520369122144
+              },
+              "nonoverlap": {
+                "count": 31,
+                "median": 0.20091679599145593,
+                "p90": 0.31976152110360884,
+                "max": 0.6750029326995559,
+                "above_26_count": 9,
+                "above_26_fraction": 0.2903225806451613,
+                "mean_future_return": 0.03273338582004877
+              }
+            },
+            "since_2025_01": {
+              "all_executions": {
+                "count": 28,
+                "median": 0.22232685334616276,
+                "p90": 0.36010341826465847,
+                "max": 0.3822962705023142,
+                "above_26_count": 9,
+                "above_26_fraction": 0.32142857142857145,
+                "mean_future_return": 0.041041960603528
+              },
+              "nonoverlap": {
+                "count": 16,
+                "median": 0.22879587017548708,
+                "p90": 0.331885710706487,
+                "max": 0.3822962705023142,
+                "above_26_count": 6,
+                "above_26_fraction": 0.375,
+                "mean_future_return": 0.039233933133381575
+              }
+            },
+            "since_2026_01": {
+              "all_executions": {
+                "count": 12,
+                "median": 0.25914770480652904,
+                "p90": 0.3624220513572132,
+                "max": 0.3822962705023142,
+                "above_26_count": 6,
+                "above_26_fraction": 0.5,
+                "mean_future_return": 0.0076057000340458425
+              },
+              "nonoverlap": {
+                "count": 8,
+                "median": 0.2348141280964852,
+                "p90": 0.33852194592322044,
+                "max": 0.3822962705023142,
+                "above_26_count": 3,
+                "above_26_fraction": 0.375,
+                "mean_future_return": -0.00319028143515733
+              }
+            }
+          },
+          "wide_corr_25_totalcny25": {
+            "since_2020_01": {
+              "all_executions": {
+                "count": 83,
+                "median": 0.22107101068932797,
+                "p90": 0.34239860403174316,
+                "max": 0.6750029326995554,
+                "above_26_count": 20,
+                "above_26_fraction": 0.24096385542168675,
+                "mean_future_return": 0.022358231040788126
+              },
+              "nonoverlap": {
+                "count": 52,
+                "median": 0.21897590529284633,
+                "p90": 0.3324750322467957,
+                "max": 0.6750029326995554,
+                "above_26_count": 14,
+                "above_26_fraction": 0.2692307692307692,
+                "mean_future_return": 0.020540310949825717
+              }
+            },
+            "since_2023_01": {
+              "all_executions": {
+                "count": 48,
+                "median": 0.19901472780445,
+                "p90": 0.34916356802366993,
+                "max": 0.6750029326995554,
+                "above_26_count": 13,
+                "above_26_fraction": 0.2708333333333333,
+                "mean_future_return": 0.03476583932790429
+              },
+              "nonoverlap": {
+                "count": 31,
+                "median": 0.20091679599145623,
+                "p90": 0.3197615211036093,
+                "max": 0.6750029326995554,
+                "above_26_count": 9,
+                "above_26_fraction": 0.2903225806451613,
+                "mean_future_return": 0.0325568931468427
+              }
+            },
+            "since_2025_01": {
+              "all_executions": {
+                "count": 28,
+                "median": 0.22232685334616215,
+                "p90": 0.36159987891265777,
+                "max": 0.39767075004903296,
+                "above_26_count": 9,
+                "above_26_fraction": 0.32142857142857145,
+                "mean_future_return": 0.04069793596144034
+              },
+              "nonoverlap": {
+                "count": 16,
+                "median": 0.22879587017548733,
+                "p90": 0.33188571070648737,
+                "max": 0.39767075004903296,
+                "above_26_count": 6,
+                "above_26_fraction": 0.375,
+                "mean_future_return": 0.03889197857904501
+              }
+            },
+            "since_2026_01": {
+              "all_executions": {
+                "count": 12,
+                "median": 0.2591477048065308,
+                "p90": 0.37190151506862607,
+                "max": 0.39767075004903296,
+                "above_26_count": 6,
+                "above_26_fraction": 0.5,
+                "mean_future_return": 0.006802975869174471
+              },
+              "nonoverlap": {
+                "count": 8,
+                "median": 0.23481412809648633,
+                "p90": 0.34313428978723637,
+                "max": 0.39767075004903296,
+                "above_26_count": 3,
+                "above_26_fraction": 0.375,
+                "mean_future_return": -0.0038741905438306468
+              }
+            }
+          },
+          "wide_corr_25": {
+            "since_2020_01": {
+              "all_executions": {
+                "count": 83,
+                "median": 0.23245296830689663,
+                "p90": 0.3575836012874714,
+                "max": 0.676947073877548,
+                "above_26_count": 30,
+                "above_26_fraction": 0.3614457831325301,
+                "mean_future_return": 0.021614224905251975
+              },
+              "nonoverlap": {
+                "count": 52,
+                "median": 0.2284020291645046,
+                "p90": 0.3375236118133726,
+                "max": 0.676947073877548,
+                "above_26_count": 19,
+                "above_26_fraction": 0.36538461538461536,
+                "mean_future_return": 0.020225165847707522
+              }
+            },
+            "since_2023_01": {
+              "all_executions": {
+                "count": 48,
+                "median": 0.20821042310364163,
+                "p90": 0.3612953576801702,
+                "max": 0.676947073877548,
+                "above_26_count": 15,
+                "above_26_fraction": 0.3125,
+                "mean_future_return": 0.03449429431015444
+              },
+              "nonoverlap": {
+                "count": 31,
+                "median": 0.2133926620555394,
+                "p90": 0.31984138817955104,
+                "max": 0.676947073877548,
+                "above_26_count": 11,
+                "above_26_fraction": 0.3548387096774194,
+                "mean_future_return": 0.0323836313051583
+              }
+            },
+            "since_2025_01": {
+              "all_executions": {
+                "count": 28,
+                "median": 0.24230083770767347,
+                "p90": 0.3687561406279431,
+                "max": 0.47533253355554256,
+                "above_26_count": 11,
+                "above_26_fraction": 0.39285714285714285,
+                "mean_future_return": 0.04035186232270006
+              },
+              "nonoverlap": {
+                "count": 16,
+                "median": 0.25697081528918986,
+                "p90": 0.3319256442444578,
+                "max": 0.47533253355554256,
+                "above_26_count": 8,
+                "above_26_fraction": 0.5,
+                "mean_future_return": 0.03878419828445216
+              }
+            },
+            "since_2026_01": {
+              "all_executions": {
+                "count": 12,
+                "median": 0.290948476384924,
+                "p90": 0.4416522625350304,
+                "max": 0.47533253355554256,
+                "above_26_count": 8,
+                "above_26_fraction": 0.6666666666666666,
+                "mean_future_return": 0.005122896470205122
+              },
+              "nonoverlap": {
+                "count": 8,
+                "median": 0.2748326153136034,
+                "p90": 0.3664887317923485,
+                "max": 0.47533253355554256,
+                "above_26_count": 5,
+                "above_26_fraction": 0.625,
+                "mean_future_return": -0.005145309488351596
+              }
+            }
+          },
+          "ref_raw_25": {
+            "since_2020_01": {
+              "all_executions": {
+                "count": 68,
+                "median": 0.24158363995643073,
+                "p90": 0.34641787660238227,
+                "max": 0.6699047928417811,
+                "above_26_count": 27,
+                "above_26_fraction": 0.39705882352941174,
+                "mean_future_return": 0.025102204481970508
+              },
+              "nonoverlap": {
+                "count": 44,
+                "median": 0.23884671206893066,
+                "p90": 0.32656313699173295,
+                "max": 0.6699047928417811,
+                "above_26_count": 17,
+                "above_26_fraction": 0.38636363636363635,
+                "mean_future_return": 0.025035752763502894
+              }
+            },
+            "since_2023_01": {
+              "all_executions": {
+                "count": 35,
+                "median": 0.2510541266116428,
+                "p90": 0.3776223190239248,
+                "max": 0.6699047928417811,
+                "above_26_count": 14,
+                "above_26_fraction": 0.4,
+                "mean_future_return": 0.04003311672839442
+              },
+              "nonoverlap": {
+                "count": 24,
+                "median": 0.25489185871458575,
+                "p90": 0.32292335053868293,
+                "max": 0.6699047928417811,
+                "above_26_count": 11,
+                "above_26_fraction": 0.4583333333333333,
+                "mean_future_return": 0.03800391480834479
+              }
+            },
+            "since_2025_01": {
+              "all_executions": {
+                "count": 21,
+                "median": 0.25524425010191715,
+                "p90": 0.3864838186753488,
+                "max": 0.489801649028981,
+                "above_26_count": 10,
+                "above_26_fraction": 0.47619047619047616,
+                "mean_future_return": 0.04928244541158454
+              },
+              "nonoverlap": {
+                "count": 12,
+                "median": 0.2726327683038893,
+                "p90": 0.32617644030871634,
+                "max": 0.489801649028981,
+                "above_26_count": 8,
+                "above_26_fraction": 0.6666666666666666,
+                "mean_future_return": 0.04901851790922541
+              }
+            },
+            "since_2026_01": {
+              "all_executions": {
+                "count": 9,
+                "median": 0.2985026689747324,
+                "p90": 0.4666190904215941,
+                "max": 0.489801649028981,
+                "above_26_count": 7,
+                "above_26_fraction": 0.7777777777777778,
+                "mean_future_return": 0.006093016742156898
+              },
+              "nonoverlap": {
+                "count": 6,
+                "median": 0.2884198852190576,
+                "p90": 0.408802317111357,
+                "max": 0.489801649028981,
+                "above_26_count": 5,
+                "above_26_fraction": 0.8333333333333334,
+                "mean_future_return": 0.0022175976494509717
+              }
+            }
+          }
+        },
+        "worst_candidate_execution": {
+          "candidate_id": "wide_corr_25_frozenexec25",
+          "signal_date": "2024-08-30",
+          "trade_date": "2024-09-02",
+          "estimated_risk": 0.2490698481601947,
+          "future_observations": 20,
+          "complete_20d": true,
+          "disjoint_20d": true,
+          "future_start": "2024-09-03",
+          "future_end": "2024-10-09",
+          "realized_20d_vol": 0.6750029326995559,
+          "realized_20d_return": 0.2778213371973264
+        },
+        "future_hard_cap_hypothesis": "reject",
+        "forward_new_month": {
+          "signal_date": "2026-12-31",
+          "execution": "NOT RUN",
+          "reason": "缓存截止12/31，下一交易日尚未发生；不把新信号或历史切片算独立前向实跑"
+        },
+        "limitations": [
+          "策略选择发生在历史数据之后，时间顺序留出不是独立OOS",
+          "20日窗口可能覆盖后续再平衡，诊断真实策略路径而不是固定权重条件分布",
+          "all_executions存在重叠；nonoverlap贪心取互不重叠收益段，跨评分窗口仍重叠",
+          "未校准未来置信区间，不保证硬上限"
+        ]
+      },
+      "risk_decomposition": {
+        "worst_execution": {
+          "candidate_id": "wide_corr_25_frozenexec25",
+          "trade_date": "2024-09-02",
+          "signal_date": "2024-08-30",
+          "nonoverlap": true,
+          "estimated_variance": 0.06203578926254248,
+          "volatility_variance_delta": 0.1594370845925332,
+          "correlation_variance_delta": 0.19391724487944823,
+          "path_and_drift_variance_delta": 0.040238840418477306,
+          "fixed_weights_future_vol": 0.6445076560713021,
+          "realized_strategy_vol": 0.6750029326995559,
+          "estimate_reconstruction_error": 8.326672684688674e-17
+        },
+        "row_count": 317,
+        "max_estimate_error": 1.1102230246251565e-16,
+        "method": "固定先更新个股波动、再更新相关性；各项为方差变化，可加总但顺序敏感，不是独立因果归因。path_and_drift包含权重漂移、真实再平衡、费用与条件估计差。",
+        "conclusion": "未来风险硬上限失败可在冻结执行权重条件下检查；不把估计风险合规等同未来风险保证。"
+      },
+      "stress_scenarios": {
+        "control": {
+          "wide_corr_25_frozenexec25": {
+            "since_2020_01": {
+              "cagr": 0.3103181480898829,
+              "sharpe_ratio": 1.221795528815819,
+              "max_drawdown": -0.3110993282628154,
+              "average_annual_turnover": 1.870463163537998
+            },
+            "since_2023_01": {
+              "cagr": 0.4719754878424127,
+              "sharpe_ratio": 1.713927156724394,
+              "max_drawdown": -0.2779030949225002,
+              "average_annual_turnover": 1.8023533926859727
+            },
+            "since_2025_01": {
+              "cagr": 0.529001918710359,
+              "sharpe_ratio": 1.866233491004499,
+              "max_drawdown": -0.2779030949225002,
+              "average_annual_turnover": 1.898315241476877
+            },
+            "since_2026_01": {
+              "cagr": 0.16500822821832717,
+              "sharpe_ratio": 0.7137396784641563,
+              "max_drawdown": -0.2779030949225002,
+              "average_annual_turnover": 1.7689854428323597
+            }
+          },
+          "wide_corr_25_totalcny25": {
+            "since_2020_01": {
+              "cagr": 0.30864888412597397,
+              "sharpe_ratio": 1.2152628822894989,
+              "max_drawdown": -0.31236654152463383,
+              "average_annual_turnover": 1.86549135987045
+            },
+            "since_2023_01": {
+              "cagr": 0.4691936389067721,
+              "sharpe_ratio": 1.7029211594430174,
+              "max_drawdown": -0.28335004175794687,
+              "average_annual_turnover": 1.7956515590673745
+            },
+            "since_2025_01": {
+              "cagr": 0.5232202419484329,
+              "sharpe_ratio": 1.8436193293131449,
+              "max_drawdown": -0.28335004175794687,
+              "average_annual_turnover": 1.8848932130516822
+            },
+            "since_2026_01": {
+              "cagr": 0.156214300716943,
+              "sharpe_ratio": 0.6820960666065455,
+              "max_drawdown": -0.28335004175794687,
+              "average_annual_turnover": 1.7421413859819699
+            }
+          },
+          "wide_corr_25": {
+            "since_2020_01": {
+              "cagr": 0.3063457762440869,
+              "sharpe_ratio": 1.167804965071637,
+              "max_drawdown": -0.3388710250383621,
+              "average_annual_turnover": 1.890314230880452
+            },
+            "since_2023_01": {
+              "cagr": 0.4670544898274518,
+              "sharpe_ratio": 1.638690018172886,
+              "max_drawdown": -0.3143512555624877,
+              "average_annual_turnover": 1.8219942044406894
+            },
+            "since_2025_01": {
+              "cagr": 0.5201881508659048,
+              "sharpe_ratio": 1.7280436720321788,
+              "max_drawdown": -0.3143512555624877,
+              "average_annual_turnover": 1.9190190603171338
+            },
+            "since_2026_01": {
+              "cagr": 0.14389148245896433,
+              "sharpe_ratio": 0.6087895470114408,
+              "max_drawdown": -0.3143512555624877,
+              "average_annual_turnover": 1.7395513266939862
+            }
+          },
+          "ref_raw_25": {
+            "since_2020_01": {
+              "cagr": 0.29192930383277793,
+              "sharpe_ratio": 1.1308614340892695,
+              "max_drawdown": -0.3244385943136212,
+              "average_annual_turnover": 1.4775870072799193
+            },
+            "since_2023_01": {
+              "cagr": 0.4537401657565876,
+              "sharpe_ratio": 1.602321261677063,
+              "max_drawdown": -0.2952421133781691,
+              "average_annual_turnover": 1.3147856159366262
+            },
+            "since_2025_01": {
+              "cagr": 0.49823167114345046,
+              "sharpe_ratio": 1.690573566167722,
+              "max_drawdown": -0.2952421133781691,
+              "average_annual_turnover": 1.418750492268546
+            },
+            "since_2026_01": {
+              "cagr": 0.1439102202869238,
+              "sharpe_ratio": 0.609363874088929,
+              "max_drawdown": -0.2952421133781691,
+              "average_annual_turnover": 1.2300468107011668
+            }
+          }
+        },
+        "double": {
+          "wide_corr_25_frozenexec25": {
+            "since_2020_01": {
+              "cagr": 0.30771106213410215,
+              "sharpe_ratio": 1.2138982625501908,
+              "max_drawdown": -0.3113139731306329,
+              "average_annual_turnover": 1.870404499663322
+            },
+            "since_2023_01": {
+              "cagr": 0.4692871153867246,
+              "sharpe_ratio": 1.7069405357027605,
+              "max_drawdown": -0.27858572861775566,
+              "average_annual_turnover": 1.8023242146604679
+            },
+            "since_2025_01": {
+              "cagr": 0.526262148034969,
+              "sharpe_ratio": 1.859075477810824,
+              "max_drawdown": -0.27858572861775566,
+              "average_annual_turnover": 1.898186312438124
+            },
+            "since_2026_01": {
+              "cagr": 0.16279081758120584,
+              "sharpe_ratio": 0.7065373640022848,
+              "max_drawdown": -0.27858572861775566,
+              "average_annual_turnover": 1.7688202490297291
+            }
+          },
+          "wide_corr_25_totalcny25": {
+            "since_2020_01": {
+              "cagr": 0.3060417901091157,
+              "sharpe_ratio": 1.2073617207834682,
+              "max_drawdown": -0.31259915528938753,
+              "average_annual_turnover": 1.8654111346160918
+            },
+            "since_2023_01": {
+              "cagr": 0.4665121022265297,
+              "sharpe_ratio": 1.6959469261686653,
+              "max_drawdown": -0.284024096391013,
+              "average_annual_turnover": 1.7956145014976435
+            },
+            "since_2025_01": {
+              "cagr": 0.5204944756495218,
+              "sharpe_ratio": 1.8364931285192347,
+              "max_drawdown": -0.284024096391013,
+              "average_annual_turnover": 1.8847485033366869
+            },
+            "since_2026_01": {
+              "cagr": 0.1540191599181313,
+              "sharpe_ratio": 0.6749630841959269,
+              "max_drawdown": -0.284024096391013,
+              "average_annual_turnover": 1.7419446308268542
+            }
+          },
+          "wide_corr_25": {
+            "since_2020_01": {
+              "cagr": 0.3036690181224948,
+              "sharpe_ratio": 1.1600063968200112,
+              "max_drawdown": -0.33912151609192975,
+              "average_annual_turnover": 1.8902378858342876
+            },
+            "since_2023_01": {
+              "cagr": 0.46428472755474703,
+              "sharpe_ratio": 1.631683525971688,
+              "max_drawdown": -0.315078314805312,
+              "average_annual_turnover": 1.8218979513442901
+            },
+            "since_2025_01": {
+              "cagr": 0.5172947092589777,
+              "sharpe_ratio": 1.7209324178815772,
+              "max_drawdown": -0.315078314805312,
+              "average_annual_turnover": 1.9189301332889697
+            },
+            "since_2026_01": {
+              "cagr": 0.14150305353674963,
+              "sharpe_ratio": 0.6016861812490064,
+              "max_drawdown": -0.315078314805312,
+              "average_annual_turnover": 1.7393825574567443
+            }
+          },
+          "ref_raw_25": {
+            "since_2020_01": {
+              "cagr": 0.2899542004690834,
+              "sharpe_ratio": 1.1250283986543728,
+              "max_drawdown": -0.3246086528266443,
+              "average_annual_turnover": 1.477591334164423
+            },
+            "since_2023_01": {
+              "cagr": 0.4518353161389228,
+              "sharpe_ratio": 1.5975888270823124,
+              "max_drawdown": -0.29579328521683657,
+              "average_annual_turnover": 1.314784556625072
+            },
+            "since_2025_01": {
+              "cagr": 0.49615853858222536,
+              "sharpe_ratio": 1.6854257805433852,
+              "max_drawdown": -0.29579328521683657,
+              "average_annual_turnover": 1.4186726711075592
+            },
+            "since_2026_01": {
+              "cagr": 0.14212979629112452,
+              "sharpe_ratio": 0.6040721886851766,
+              "max_drawdown": -0.29579328521683657,
+              "average_annual_turnover": 1.2299211665847052
+            }
+          }
+        },
+        "300502.SZ": {
+          "wide_corr_25_frozenexec25": {
+            "since_2020_01": {
+              "cagr": 0.2746876220621544,
+              "sharpe_ratio": 1.1220579597650866,
+              "max_drawdown": -0.31109932826281517,
+              "average_annual_turnover": 1.8405523774609092
+            },
+            "since_2023_01": {
+              "cagr": 0.41099220627458055,
+              "sharpe_ratio": 1.5704214740789877,
+              "max_drawdown": -0.27307155130722083,
+              "average_annual_turnover": 1.7981563958483182
+            },
+            "since_2025_01": {
+              "cagr": 0.5013704197453797,
+              "sharpe_ratio": 1.8188733351790445,
+              "max_drawdown": -0.27307155130722083,
+              "average_annual_turnover": 1.9591969984776945
+            },
+            "since_2026_01": {
+              "cagr": 0.1687427476900789,
+              "sharpe_ratio": 0.7339653044270719,
+              "max_drawdown": -0.27307155130722083,
+              "average_annual_turnover": 1.7735990043779828
+            }
+          },
+          "wide_corr_25_totalcny25": {
+            "since_2020_01": {
+              "cagr": 0.2721535622327276,
+              "sharpe_ratio": 1.1116706855842196,
+              "max_drawdown": -0.3123665415246337,
+              "average_annual_turnover": 1.8361098814406924
+            },
+            "since_2023_01": {
+              "cagr": 0.40656504910397495,
+              "sharpe_ratio": 1.5514823565309743,
+              "max_drawdown": -0.282158179655231,
+              "average_annual_turnover": 1.7923803075472495
+            },
+            "since_2025_01": {
+              "cagr": 0.491950895573819,
+              "sharpe_ratio": 1.7793501914162628,
+              "max_drawdown": -0.282158179655231,
+              "average_annual_turnover": 1.947628996976102
+            },
+            "since_2026_01": {
+              "cagr": 0.15412348324496095,
+              "sharpe_ratio": 0.6796494991450893,
+              "max_drawdown": -0.282158179655231,
+              "average_annual_turnover": 1.750463001374798
+            }
+          },
+          "wide_corr_25": {
+            "since_2020_01": {
+              "cagr": 0.2691480551031886,
+              "sharpe_ratio": 1.0649149161152294,
+              "max_drawdown": -0.3388710250383619,
+              "average_annual_turnover": 1.861419385189597
+            },
+            "since_2023_01": {
+              "cagr": 0.4034410485782802,
+              "sharpe_ratio": 1.4870811929286212,
+              "max_drawdown": -0.314153441445277,
+              "average_annual_turnover": 1.8167084599300511
+            },
+            "since_2025_01": {
+              "cagr": 0.48578385612169694,
+              "sharpe_ratio": 1.6553114424310458,
+              "max_drawdown": -0.314153441445277,
+              "average_annual_turnover": 1.9691615933690432
+            },
+            "since_2026_01": {
+              "cagr": 0.14032200319244478,
+              "sharpe_ratio": 0.600114493545593,
+              "max_drawdown": -0.314153441445277,
+              "average_annual_turnover": 1.7347201577785163
+            }
+          },
+          "ref_raw_25": {
+            "since_2020_01": {
+              "cagr": 0.2640982971527879,
+              "sharpe_ratio": 1.0541358323483008,
+              "max_drawdown": -0.3244385943136212,
+              "average_annual_turnover": 1.4496055728848598
+            },
+            "since_2023_01": {
+              "cagr": 0.3957468283745553,
+              "sharpe_ratio": 1.4639703072202055,
+              "max_drawdown": -0.2958267417942232,
+              "average_annual_turnover": 1.3209505250970814
+            },
+            "since_2025_01": {
+              "cagr": 0.47624434115965725,
+              "sharpe_ratio": 1.6514642872093828,
+              "max_drawdown": -0.2958267417942232,
+              "average_annual_turnover": 1.3600681380055668
+            },
+            "since_2026_01": {
+              "cagr": 0.14029389929372948,
+              "sharpe_ratio": 0.6010714038439448,
+              "max_drawdown": -0.2958267417942232,
+              "average_annual_turnover": 1.1513552339190964
+            }
+          }
+        }
+      },
+      "execution_checks": {
+        "control": {
+          "executions": 83,
+          "max_total_cny_risk": 0.25,
+          "max_prediction_error": 5.551115123125783e-17,
+          "missing_pairs": 0,
+          "infeasible_on_grid": 0
+        },
+        "double": {
+          "executions": 83,
+          "max_total_cny_risk": 0.25,
+          "max_prediction_error": 5.551115123125783e-17,
+          "missing_pairs": 0,
+          "infeasible_on_grid": 0
+        },
+        "300502.SZ": {
+          "executions": 85,
+          "max_total_cny_risk": 0.25,
+          "max_prediction_error": 2.7755575615628914e-17,
+          "missing_pairs": 0,
+          "infeasible_on_grid": 0
+        }
+      },
+      "hypothesis_result": "执行实现仍合规；未来硬上限明确否定。相对totalcny25后20日波动中位数/P90基本相同，未支持投影提高未来风险预测能力；相对wide父版尾部有所改善。保持keep_watch，不晋级。",
+      "limitations": [
+        "四窗连续账户切片，不是四份独立样本",
+        "12/31新信号的次日执行NOT RUN，尚无独立前向证据",
+        "2017不适用，本路径2020起；成本、容量、PIT/历史池未全面独立审计"
+      ]
+    },
+    {
+      "path": "ashare_path5",
+      "candidate_id": "ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101",
+      "current_winner_or_robust_id": "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn",
+      "basket_id": "ai_datacenter_power_grid_202607_v0",
+      "windows": [
+        "20d",
+        "40d",
+        "60d"
+      ],
+      "candidate_metrics": {
+        "20d": {
+          "cagr": 0.2715482166814669,
+          "sharpe_ratio": 1.322471704532478,
+          "max_drawdown": -0.06114812667504699,
+          "average_annual_turnover": 5.5929748739909515,
+          "total_return": 0.01925719101666945,
+          "cumulative_trading_cost": 0.0004982668752122592,
+          "start": "2026-07-21",
+          "end": "2026-08-18",
+          "observations": 21,
+          "exposure": 0.4386600000000001
+        },
+        "40d": {
+          "cagr": -0.15485852786420506,
+          "sharpe_ratio": -0.9144143644527892,
+          "max_drawdown": -0.06114812667504699,
+          "average_annual_turnover": 2.7637228129442546,
+          "total_return": -0.02591515325875693,
+          "cumulative_trading_cost": 0.000462100066344824,
+          "start": "2026-07-21",
+          "end": "2026-09-15",
+          "observations": 41,
+          "exposure": 0.4386600000000001
+        },
+        "60d": {
+          "cagr": -0.27803395210378834,
+          "sharpe_ratio": -2.133255914187681,
+          "max_drawdown": -0.10965991673980346,
+          "average_annual_turnover": 1.6278847785912305,
+          "total_return": -0.07960230227779919,
+          "cumulative_trading_cost": 0.00041911595984439,
+          "start": "2026-07-21",
+          "end": "2026-10-21",
+          "observations": 61,
+          "exposure": 0.4386600000000001
+        }
+      },
+      "current_winner_or_robust_metrics": {
+        "20d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-08-18"
+        },
+        "40d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-09-15"
+        },
+        "60d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-10-21"
+        }
+      },
+      "delta": {
+        "20d": {
+          "cagr": null,
+          "sharpe_ratio": null,
+          "max_drawdown": null,
+          "average_annual_turnover": null,
+          "cumulative_trading_cost": null
+        },
+        "40d": {
+          "cagr": null,
+          "sharpe_ratio": null,
+          "max_drawdown": null,
+          "average_annual_turnover": null,
+          "cumulative_trading_cost": null
+        },
+        "60d": {
+          "cagr": null,
+          "sharpe_ratio": null,
+          "max_drawdown": null,
+          "average_annual_turnover": null,
+          "cumulative_trading_cost": null
+        }
+      },
+      "hypothesis": "冻结同敞口事件篮子信号后次日收盘成交，扣费20/40/60日持续正收益，60日优于事件前Path4冻结持仓。",
+      "experiment_kind": "new_hypothesis_confirmation",
+      "outcome": "reject",
+      "reason": "40/60日扣费净收益为负，否定持续性联合假设；强参照600183.SH在7/21涨停无法按预登记买入，其比较fail closed，不能声称相对胜出。",
+      "cost_scenarios": {
+        "event_matched__cost1__20d": {
+          "cagr": 0.2715482166814669,
+          "sharpe_ratio": 1.322471704532478,
+          "max_drawdown": -0.06114812667504699,
+          "average_annual_turnover": 5.5929748739909515,
+          "total_return": 0.01925719101666945,
+          "cumulative_trading_cost": 0.0004982668752122592,
+          "start": "2026-07-21",
+          "end": "2026-08-18",
+          "observations": 21,
+          "exposure": 0.4386600000000001
+        },
+        "event_matched__cost1__40d": {
+          "cagr": -0.15485852786420506,
+          "sharpe_ratio": -0.9144143644527892,
+          "max_drawdown": -0.06114812667504699,
+          "average_annual_turnover": 2.7637228129442546,
+          "total_return": -0.02591515325875693,
+          "cumulative_trading_cost": 0.000462100066344824,
+          "start": "2026-07-21",
+          "end": "2026-09-15",
+          "observations": 41,
+          "exposure": 0.4386600000000001
+        },
+        "event_matched__cost1__60d": {
+          "cagr": -0.27803395210378834,
+          "sharpe_ratio": -2.133255914187681,
+          "max_drawdown": -0.10965991673980346,
+          "average_annual_turnover": 1.6278847785912305,
+          "total_return": -0.07960230227779919,
+          "cumulative_trading_cost": 0.00041911595984439,
+          "start": "2026-07-21",
+          "end": "2026-10-21",
+          "observations": 61,
+          "exposure": 0.4386600000000001
+        },
+        "event_matched__cost2__20d": {
+          "cagr": 0.2637028622827793,
+          "sharpe_ratio": 1.289151321588592,
+          "max_drawdown": -0.06114812667504643,
+          "average_annual_turnover": 5.5926114880538105,
+          "total_return": 0.018756456154122247,
+          "cumulative_trading_cost": 0.0009964026430829536,
+          "start": "2026-07-21",
+          "end": "2026-08-18",
+          "observations": 21,
+          "exposure": 0.4386600000000001
+        },
+        "event_matched__cost2__40d": {
+          "cagr": -0.1574051081971083,
+          "sharpe_ratio": -0.9320606298755386,
+          "max_drawdown": -0.06114812667504643,
+          "average_annual_turnover": 2.7635379323797444,
+          "total_return": -0.02637378304468263,
+          "cumulative_trading_cost": 0.0009240785418028174,
+          "start": "2026-07-21",
+          "end": "2026-09-15",
+          "observations": 41,
+          "exposure": 0.4386600000000001
+        },
+        "event_matched__cost2__60d": {
+          "cagr": -0.2792918691567493,
+          "sharpe_ratio": -2.1452079089668916,
+          "max_drawdown": -0.10965991673980291,
+          "average_annual_turnover": 1.6277714646968533,
+          "total_return": -0.08001089034994402,
+          "cumulative_trading_cost": 0.0008381216390700267,
+          "start": "2026-07-21",
+          "end": "2026-10-21",
+          "observations": 61,
+          "exposure": 0.4386600000000001
+        },
+        "path4_matched__cost1__20d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-08-18"
+        },
+        "path4_matched__cost1__40d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-09-15"
+        },
+        "path4_matched__cost1__60d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-10-21"
+        },
+        "path4_matched__cost2__20d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-08-18"
+        },
+        "path4_matched__cost2__40d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-09-15"
+        },
+        "path4_matched__cost2__60d": {
+          "status": "blocked_execution",
+          "blocked_orders": [
+            {
+              "ts_code": "600183.SH",
+              "side": "buy",
+              "date": "2026-07-21"
+            }
+          ],
+          "start": "2026-07-21",
+          "end": "2026-10-21"
+        },
+        "event_full__cost1__20d": {
+          "cagr": 0.7177781547351203,
+          "sharpe_ratio": 1.411789198523172,
+          "max_drawdown": -0.13667953038168934,
+          "average_annual_turnover": 12.592938928666227,
+          "total_return": 0.04389264815524796,
+          "cumulative_trading_cost": 0.001135692771711877,
+          "start": "2026-07-21",
+          "end": "2026-08-18",
+          "observations": 21,
+          "exposure": 1.0
+        },
+        "event_full__cost1__40d": {
+          "cagr": -0.3230387165326074,
+          "sharpe_ratio": -0.8226697667519959,
+          "max_drawdown": -0.13667953038168934,
+          "average_annual_turnover": 6.40693384090036,
+          "total_return": -0.05906804906755625,
+          "cumulative_trading_cost": 0.0010532582663293274,
+          "start": "2026-07-21",
+          "end": "2026-09-15",
+          "observations": 41,
+          "exposure": 1.0
+        },
+        "event_full__cost1__60d": {
+          "cagr": -0.544466440010655,
+          "sharpe_ratio": -2.1248538754153503,
+          "max_drawdown": -0.24140546788114992,
+          "average_annual_turnover": 3.9268304186163503,
+          "total_return": -0.18143642253964576,
+          "cumulative_trading_cost": 0.0009552851890898642,
+          "start": "2026-07-21",
+          "end": "2026-10-21",
+          "observations": 61,
+          "exposure": 1.0
+        },
+        "event_full__cost2__20d": {
+          "cagr": 0.6941259910245965,
+          "sharpe_ratio": 1.3796075394972203,
+          "max_drawdown": -0.13667953038168934,
+          "average_annual_turnover": 12.591051403640574,
+          "total_return": 0.042744135988558085,
+          "cumulative_trading_cost": 0.0022707045363649617,
+          "start": "2026-07-21",
+          "end": "2026-08-18",
+          "observations": 21,
+          "exposure": 1.0
+        },
+        "event_full__cost2__40d": {
+          "cagr": -0.32779718427294624,
+          "sharpe_ratio": -0.8406326477519593,
+          "max_drawdown": -0.13667953038168934,
+          "average_annual_turnover": 6.405973521150466,
+          "total_return": -0.060103281757031723,
+          "cumulative_trading_cost": 0.002105884956644465,
+          "start": "2026-07-21",
+          "end": "2026-09-15",
+          "observations": 41,
+          "exposure": 1.0
+        },
+        "event_full__cost2__60d": {
+          "cagr": -0.5464316454476081,
+          "sharpe_ratio": -2.1376354646817735,
+          "max_drawdown": -0.2414054678811498,
+          "average_annual_turnover": 3.926241835543834,
+          "total_return": -0.18233702302723775,
+          "cumulative_trading_cost": 0.0019099975507627246,
+          "start": "2026-07-21",
+          "end": "2026-10-21",
+          "observations": 61,
+          "exposure": 1.0
+        }
+      },
+      "audit_status": "source_audited",
+      "affects_official_winners": false,
+      "limitations": [
+        "仅一个事件及重叠持有期，不是五个独立样本",
+        "六个覆盖成员由既有冻结记录指定，四个未覆盖成员未纳入，存在覆盖选择偏差",
+        "公告PIT沿用既有来源审计，未重新逐份核实发布时间",
+        "固定快照参照不是动态Path4实盘收益",
+        "未建模冲击和容量，最多keep_watch"
+      ],
+      "window_gaps": {
+        "since_2017_01": "事件尚未发生，不能形成独立历史事件样本",
+        "since_2020_01": "同一2026事件，不能重贴窗口标签",
+        "since_2023_01": "同一2026事件，不能重贴窗口标签",
+        "since_2025_01": "同一2026事件，不能重贴窗口标签",
+        "since_2026_01": "仅单事件20/40/60重叠期限，未通过策略五窗验证"
+      }
+    },
+    {
+      "path": "hkconnect_path4",
+      "candidate_id": "hkconnect_path4_fixedset_equal_20270101",
+      "current_winner_or_robust_id": "hkconnect_path4_liquidity_momentum_biweekly_smoke",
+      "windows": [
+        "since_2017_01",
+        "since_2020_01",
+        "since_2023_01",
+        "since_2025_01",
+        "since_2026_01"
+      ],
+      "candidate_metrics": {
+        "since_2017_01": {
+          "cagr": 0.09761764411523077,
+          "sharpe_ratio": 0.5097651572675806,
+          "max_drawdown": -0.4678331690774241,
+          "average_annual_turnover": 9.480781800922625,
+          "cumulative_trading_cost": 0.10227911483119165
+        },
+        "since_2020_01": {
+          "cagr": 0.08750607833104396,
+          "sharpe_ratio": 0.45282389808354856,
+          "max_drawdown": -0.4678331690774298,
+          "average_annual_turnover": 9.309392556968556,
+          "cumulative_trading_cost": 0.05584741483779403
+        },
+        "since_2023_01": {
+          "cagr": 0.02029012999841462,
+          "sharpe_ratio": 0.193520323254089,
+          "max_drawdown": -0.3780512529969591,
+          "average_annual_turnover": 9.699300386808659,
+          "cumulative_trading_cost": 0.019789287515283107
+        },
+        "since_2025_01": {
+          "cagr": 0.3437100704501941,
+          "sharpe_ratio": 1.2738760014111759,
+          "max_drawdown": -0.14748696304481745,
+          "average_annual_turnover": 10.27846782341609,
+          "cumulative_trading_cost": 0.017908264067245456
+        },
+        "since_2026_01": {
+          "cagr": 0.08590010099825518,
+          "sharpe_ratio": 0.5383841264758715,
+          "max_drawdown": -0.07347256742851749,
+          "average_annual_turnover": 7.989136933612234,
+          "cumulative_trading_cost": 0.004921263491495575
+        }
+      },
+      "current_winner_or_robust_metrics": {
+        "since_2017_01": {
+          "cagr": 0.09506306416055965,
+          "sharpe_ratio": 0.49877344428414094,
+          "max_drawdown": -0.47293231936267033,
+          "average_annual_turnover": 9.417845596257234,
+          "cumulative_trading_cost": 0.10133686162143331
+        },
+        "since_2020_01": {
+          "cagr": 0.08619181146003885,
+          "sharpe_ratio": 0.4469983579593294,
+          "max_drawdown": -0.47293231936266666,
+          "average_annual_turnover": 9.22646809706312,
+          "cumulative_trading_cost": 0.056039999214490745
+        },
+        "since_2023_01": {
+          "cagr": 0.0191921215294677,
+          "sharpe_ratio": 0.18904030638759195,
+          "max_drawdown": -0.3677298008883989,
+          "average_annual_turnover": 9.576080358444294,
+          "cumulative_trading_cost": 0.019920397140921302
+        },
+        "since_2025_01": {
+          "cagr": 0.31992681452629745,
+          "sharpe_ratio": 1.2041723643843616,
+          "max_drawdown": -0.14054876151850537,
+          "average_annual_turnover": 10.108377392027835,
+          "cumulative_trading_cost": 0.01759609675484913
+        },
+        "since_2026_01": {
+          "cagr": 0.042110820730759,
+          "sharpe_ratio": 0.2726163307218098,
+          "max_drawdown": -0.08116027878990739,
+          "average_annual_turnover": 7.867418334012393,
+          "cumulative_trading_cost": 0.004769919070087313
+        }
+      },
+      "delta": {
+        "since_2017_01": {
+          "cagr": 0.002554579954671121,
+          "sharpe_ratio": 0.010991712983439705,
+          "max_drawdown": 0.005099150285246212,
+          "average_annual_turnover": 0.06293620466539096,
+          "cumulative_trading_cost": 0.0009422532097583397
+        },
+        "since_2020_01": {
+          "cagr": 0.0013142668710051097,
+          "sharpe_ratio": 0.005825540124219153,
+          "max_drawdown": 0.005099150285236886,
+          "average_annual_turnover": 0.08292445990543484,
+          "cumulative_trading_cost": -0.00019258437669671807
+        },
+        "since_2023_01": {
+          "cagr": 0.0010980084689469205,
+          "sharpe_ratio": 0.004480016866497044,
+          "max_drawdown": -0.01032145210856017,
+          "average_annual_turnover": 0.12322002836436496,
+          "cumulative_trading_cost": -0.0001311096256381948
+        },
+        "since_2025_01": {
+          "cagr": 0.02378325592389663,
+          "sharpe_ratio": 0.06970363702681426,
+          "max_drawdown": -0.006938201526312082,
+          "average_annual_turnover": 0.17009043138825497,
+          "cumulative_trading_cost": 0.00031216731239632617
+        },
+        "since_2026_01": {
+          "cagr": 0.04378928026749618,
+          "sharpe_ratio": 0.26576779575406173,
+          "max_drawdown": 0.007687711361389904,
+          "average_annual_turnover": 0.12171859959984133,
+          "cumulative_trading_cost": 0.0001513444214082619
+        }
+      },
+      "hypothesis": "同信号日完全固定正式robust最终目标集合/总敞口，仅改为集合内等权；中窗至少一窗DD改善2pp且另一不恶化，并不触3pp/5pp/0.3。",
+      "stability_breaches": [],
+      "outcome": "keep_watch",
+      "affects_official_winners": false,
+      "experiment_kind": "new_mechanism_ablation",
+      "cost_scenarios": {
+        "original": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.09761764411523077,
+              "sharpe_ratio": 0.5097651572675806,
+              "max_drawdown": -0.4678331690774241,
+              "average_annual_turnover": 9.480781800922625,
+              "cumulative_trading_cost": 0.10227911483119165
+            },
+            "since_2020_01": {
+              "cagr": 0.08750607833104396,
+              "sharpe_ratio": 0.45282389808354856,
+              "max_drawdown": -0.4678331690774298,
+              "average_annual_turnover": 9.309392556968556,
+              "cumulative_trading_cost": 0.05584741483779403
+            },
+            "since_2023_01": {
+              "cagr": 0.02029012999841462,
+              "sharpe_ratio": 0.193520323254089,
+              "max_drawdown": -0.3780512529969591,
+              "average_annual_turnover": 9.699300386808659,
+              "cumulative_trading_cost": 0.019789287515283107
+            },
+            "since_2025_01": {
+              "cagr": 0.3437100704501941,
+              "sharpe_ratio": 1.2738760014111759,
+              "max_drawdown": -0.14748696304481745,
+              "average_annual_turnover": 10.27846782341609,
+              "cumulative_trading_cost": 0.017908264067245456
+            },
+            "since_2026_01": {
+              "cagr": 0.08590010099825518,
+              "sharpe_ratio": 0.5383841264758715,
+              "max_drawdown": -0.07347256742851749,
+              "average_annual_turnover": 7.989136933612234,
+              "cumulative_trading_cost": 0.004921263491495575
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.09506306416055965,
+              "sharpe_ratio": 0.49877344428414094,
+              "max_drawdown": -0.47293231936267033,
+              "average_annual_turnover": 9.417845596257234,
+              "cumulative_trading_cost": 0.10133686162143331
+            },
+            "since_2020_01": {
+              "cagr": 0.08619181146003885,
+              "sharpe_ratio": 0.4469983579593294,
+              "max_drawdown": -0.47293231936266666,
+              "average_annual_turnover": 9.22646809706312,
+              "cumulative_trading_cost": 0.056039999214490745
+            },
+            "since_2023_01": {
+              "cagr": 0.0191921215294677,
+              "sharpe_ratio": 0.18904030638759195,
+              "max_drawdown": -0.3677298008883989,
+              "average_annual_turnover": 9.576080358444294,
+              "cumulative_trading_cost": 0.019920397140921302
+            },
+            "since_2025_01": {
+              "cagr": 0.31992681452629745,
+              "sharpe_ratio": 1.2041723643843616,
+              "max_drawdown": -0.14054876151850537,
+              "average_annual_turnover": 10.108377392027835,
+              "cumulative_trading_cost": 0.01759609675484913
+            },
+            "since_2026_01": {
+              "cagr": 0.042110820730759,
+              "sharpe_ratio": 0.2726163307218098,
+              "max_drawdown": -0.08116027878990739,
+              "average_annual_turnover": 7.867418334012393,
+              "cumulative_trading_cost": 0.004769919070087313
+            }
+          }
+        },
+        "double": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.09157296721272679,
+              "sharpe_ratio": 0.48643431270910203,
+              "max_drawdown": -0.4785233198591462,
+              "average_annual_turnover": 9.479278335056733,
+              "cumulative_trading_cost": 0.19841408289168816
+            },
+            "since_2020_01": {
+              "cagr": 0.08165950426406687,
+              "sharpe_ratio": 0.4316925819287115,
+              "max_drawdown": -0.4785233198591422,
+              "average_annual_turnover": 9.308082631338525,
+              "cumulative_trading_cost": 0.10953268852015137
+            },
+            "since_2023_01": {
+              "cagr": 0.014675883670127288,
+              "sharpe_ratio": 0.1708624172302956,
+              "max_drawdown": -0.3846744078570611,
+              "average_annual_turnover": 9.698343780285347,
+              "cumulative_trading_cost": 0.03912755651882223
+            },
+            "since_2025_01": {
+              "cagr": 0.33621191803581096,
+              "sharpe_ratio": 1.252463855596596,
+              "max_drawdown": -0.14847766487971292,
+              "average_annual_turnover": 10.278336501148909,
+              "cumulative_trading_cost": 0.03561073481827238
+            },
+            "since_2026_01": {
+              "cagr": 0.08070807689754633,
+              "sharpe_ratio": 0.5081716296766048,
+              "max_drawdown": -0.07461316386306127,
+              "average_annual_turnover": 7.988296677420345,
+              "cumulative_trading_cost": 0.009819531691873952
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.08898713516311596,
+              "sharpe_ratio": 0.4753424471639059,
+              "max_drawdown": -0.483124618386625,
+              "average_annual_turnover": 9.416271569392055,
+              "cumulative_trading_cost": 0.19664797879960785
+            },
+            "since_2020_01": {
+              "cagr": 0.08023987106111008,
+              "sharpe_ratio": 0.4255638902097321,
+              "max_drawdown": -0.483124618386628,
+              "average_annual_turnover": 9.223536227819036,
+              "cumulative_trading_cost": 0.10988782179466684
+            },
+            "since_2023_01": {
+              "cagr": 0.013377281774731298,
+              "sharpe_ratio": 0.16553512819765429,
+              "max_drawdown": -0.3739637313780555,
+              "average_annual_turnover": 9.571935394225363,
+              "cumulative_trading_cost": 0.039365377100422566
+            },
+            "since_2025_01": {
+              "cagr": 0.31190723275434684,
+              "sharpe_ratio": 1.1806092336652423,
+              "max_drawdown": -0.1414133779578033,
+              "average_annual_turnover": 10.106195966652848,
+              "cumulative_trading_cost": 0.03496272154594895
+            },
+            "since_2026_01": {
+              "cagr": 0.03712712403364504,
+              "sharpe_ratio": 0.24182425195636367,
+              "max_drawdown": -0.08231363982036577,
+              "average_annual_turnover": 7.865854549918557,
+              "cumulative_trading_cost": 0.009516806825468266
+            }
+          }
+        }
+      },
+      "fixed_target_validation": {
+        "signal_count": 626,
+        "same_set": true,
+        "max_exposure_error": 2.220446049250313e-16,
+        "max_weight_change": 0.0312045916884626
+      },
+      "reason": "中窗CAGR仅小幅提升、2023 DD略恶化，未达到预登记防守支持；2026有收益改善，保留一次前向观察，不扫混合配权比例。",
+      "limitations": [
+        "历史事后假设不是独立OOS",
+        "仅佣金模型，未含港股印花税/冲击，未完成容量/最大贡献公司排除，不晋级",
+        "固定的是信号日目标集合/敞口；不可交易与费用后实际持仓可不同，不能混称实际权重固定",
+        "当前回测使用最新可得沪深交易所港股通名单作为静态池，存在历史通道/幸存者偏差，不能视为历史成员PIT验证通过。"
+      ]
+    },
+    {
+      "path": "hkconnect_path5",
+      "candidate_id": "hkconnect_path5_fixedset_equal_20270101",
+      "current_winner_or_robust_id": "hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair",
+      "windows": [
+        "since_2017_01",
+        "since_2020_01",
+        "since_2023_01",
+        "since_2025_01",
+        "since_2026_01"
+      ],
+      "candidate_metrics": {
+        "since_2017_01": {
+          "cagr": 0.020214220335130983,
+          "sharpe_ratio": 0.383844380791967,
+          "max_drawdown": -0.11840975059944303,
+          "average_annual_turnover": 0.8822673848648475,
+          "cumulative_trading_cost": 0.006062028806349092
+        },
+        "since_2020_01": {
+          "cagr": 0.019301842463377517,
+          "sharpe_ratio": 0.36987234718516576,
+          "max_drawdown": -0.10783527277614413,
+          "average_annual_turnover": 0.7894046604605797,
+          "cumulative_trading_cost": 0.0036218299346572
+        },
+        "since_2023_01": {
+          "cagr": 0.008716397985643054,
+          "sharpe_ratio": 0.1740184010142344,
+          "max_drawdown": -0.0678605747853821,
+          "average_annual_turnover": 0.9485680055972687,
+          "cumulative_trading_cost": 0.0022444665935303022
+        },
+        "since_2025_01": {
+          "cagr": 0.04432465247942741,
+          "sharpe_ratio": 0.6469567104242425,
+          "max_drawdown": -0.06546615352190877,
+          "average_annual_turnover": 1.132446638436212,
+          "cumulative_trading_cost": 0.001408277304238721
+        },
+        "since_2026_01": {
+          "cagr": -0.030763139363591874,
+          "sharpe_ratio": -0.4220654154376489,
+          "max_drawdown": -0.0637108321622194,
+          "average_annual_turnover": 0.7225467678289449,
+          "cumulative_trading_cost": 0.0003966245583484675
+        }
+      },
+      "current_winner_or_robust_metrics": {
+        "since_2017_01": {
+          "cagr": 0.020214220335130983,
+          "sharpe_ratio": 0.383844380791967,
+          "max_drawdown": -0.11840975059944303,
+          "average_annual_turnover": 0.8822673848648472,
+          "cumulative_trading_cost": 0.006062028806349092
+        },
+        "since_2020_01": {
+          "cagr": 0.019301842463377517,
+          "sharpe_ratio": 0.3698723471851653,
+          "max_drawdown": -0.10783527277614413,
+          "average_annual_turnover": 0.7894046604605797,
+          "cumulative_trading_cost": 0.0036218299346571997
+        },
+        "since_2023_01": {
+          "cagr": 0.008716397985643054,
+          "sharpe_ratio": 0.17401840101423488,
+          "max_drawdown": -0.06786057478538188,
+          "average_annual_turnover": 0.9485680055972687,
+          "cumulative_trading_cost": 0.002244466593530302
+        },
+        "since_2025_01": {
+          "cagr": 0.04432465247942741,
+          "sharpe_ratio": 0.6469567104242425,
+          "max_drawdown": -0.06546615352190877,
+          "average_annual_turnover": 1.132446638436212,
+          "cumulative_trading_cost": 0.001408277304238721
+        },
+        "since_2026_01": {
+          "cagr": -0.030763139363591874,
+          "sharpe_ratio": -0.4220654154376489,
+          "max_drawdown": -0.0637108321622194,
+          "average_annual_turnover": 0.7225467678289449,
+          "cumulative_trading_cost": 0.0003966245583484675
+        }
+      },
+      "delta": {
+        "since_2017_01": {
+          "cagr": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown": 0.0,
+          "average_annual_turnover": 2.220446049250313e-16,
+          "cumulative_trading_cost": 0.0
+        },
+        "since_2020_01": {
+          "cagr": 0.0,
+          "sharpe_ratio": 4.440892098500626e-16,
+          "max_drawdown": 0.0,
+          "average_annual_turnover": 0.0,
+          "cumulative_trading_cost": 4.336808689942018e-19
+        },
+        "since_2023_01": {
+          "cagr": 0.0,
+          "sharpe_ratio": -4.718447854656915e-16,
+          "max_drawdown": -2.220446049250313e-16,
+          "average_annual_turnover": 0.0,
+          "cumulative_trading_cost": 4.336808689942018e-19
+        },
+        "since_2025_01": {
+          "cagr": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown": 0.0,
+          "average_annual_turnover": 0.0,
+          "cumulative_trading_cost": 0.0
+        },
+        "since_2026_01": {
+          "cagr": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown": 0.0,
+          "average_annual_turnover": 0.0,
+          "cumulative_trading_cost": 0.0
+        }
+      },
+      "hypothesis": "同信号日完全固定正式robust最终目标集合/总敞口，仅改为集合内等权；中窗至少一窗DD改善2pp且另一不恶化，并不触3pp/5pp/0.3。",
+      "stability_breaches": [],
+      "outcome": "archive",
+      "affects_official_winners": false,
+      "experiment_kind": "diagnostic_no_intervention",
+      "cost_scenarios": {
+        "original": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.020214220335130983,
+              "sharpe_ratio": 0.383844380791967,
+              "max_drawdown": -0.11840975059944303,
+              "average_annual_turnover": 0.8822673848648475,
+              "cumulative_trading_cost": 0.006062028806349092
+            },
+            "since_2020_01": {
+              "cagr": 0.019301842463377517,
+              "sharpe_ratio": 0.36987234718516576,
+              "max_drawdown": -0.10783527277614413,
+              "average_annual_turnover": 0.7894046604605797,
+              "cumulative_trading_cost": 0.0036218299346572
+            },
+            "since_2023_01": {
+              "cagr": 0.008716397985643054,
+              "sharpe_ratio": 0.1740184010142344,
+              "max_drawdown": -0.0678605747853821,
+              "average_annual_turnover": 0.9485680055972687,
+              "cumulative_trading_cost": 0.0022444665935303022
+            },
+            "since_2025_01": {
+              "cagr": 0.04432465247942741,
+              "sharpe_ratio": 0.6469567104242425,
+              "max_drawdown": -0.06546615352190877,
+              "average_annual_turnover": 1.132446638436212,
+              "cumulative_trading_cost": 0.001408277304238721
+            },
+            "since_2026_01": {
+              "cagr": -0.030763139363591874,
+              "sharpe_ratio": -0.4220654154376489,
+              "max_drawdown": -0.0637108321622194,
+              "average_annual_turnover": 0.7225467678289449,
+              "cumulative_trading_cost": 0.0003966245583484675
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.020214220335130983,
+              "sharpe_ratio": 0.383844380791967,
+              "max_drawdown": -0.11840975059944303,
+              "average_annual_turnover": 0.8822673848648472,
+              "cumulative_trading_cost": 0.006062028806349092
+            },
+            "since_2020_01": {
+              "cagr": 0.019301842463377517,
+              "sharpe_ratio": 0.3698723471851653,
+              "max_drawdown": -0.10783527277614413,
+              "average_annual_turnover": 0.7894046604605797,
+              "cumulative_trading_cost": 0.0036218299346571997
+            },
+            "since_2023_01": {
+              "cagr": 0.008716397985643054,
+              "sharpe_ratio": 0.17401840101423488,
+              "max_drawdown": -0.06786057478538188,
+              "average_annual_turnover": 0.9485680055972687,
+              "cumulative_trading_cost": 0.002244466593530302
+            },
+            "since_2025_01": {
+              "cagr": 0.04432465247942741,
+              "sharpe_ratio": 0.6469567104242425,
+              "max_drawdown": -0.06546615352190877,
+              "average_annual_turnover": 1.132446638436212,
+              "cumulative_trading_cost": 0.001408277304238721
+            },
+            "since_2026_01": {
+              "cagr": -0.030763139363591874,
+              "sharpe_ratio": -0.4220654154376489,
+              "max_drawdown": -0.0637108321622194,
+              "average_annual_turnover": 0.7225467678289449,
+              "cumulative_trading_cost": 0.0003966245583484675
+            }
+          }
+        },
+        "double": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.019914000363801865,
+              "sharpe_ratio": 0.3790364330831928,
+              "max_drawdown": -0.11941316955059567,
+              "average_annual_turnover": 0.8813514545065861,
+              "cumulative_trading_cost": 0.012079201418088652
+            },
+            "since_2020_01": {
+              "cagr": 0.019160634832788848,
+              "sharpe_ratio": 0.3680127828524401,
+              "max_drawdown": -0.10868139955768996,
+              "average_annual_turnover": 0.7880844021806832,
+              "cumulative_trading_cost": 0.007219628514972015
+            },
+            "since_2023_01": {
+              "cagr": 0.00873700823964918,
+              "sharpe_ratio": 0.1746715890542322,
+              "max_drawdown": -0.06830702515260001,
+              "average_annual_turnover": 0.9462202225842651,
+              "cumulative_trading_cost": 0.004472738899704737
+            },
+            "since_2025_01": {
+              "cagr": 0.0448708881216493,
+              "sharpe_ratio": 0.6574027480960973,
+              "max_drawdown": -0.06351299128378252,
+              "average_annual_turnover": 1.1276352877535583,
+              "cumulative_trading_cost": 0.002802916518244425
+            },
+            "since_2026_01": {
+              "cagr": -0.031186104955060245,
+              "sharpe_ratio": -0.4283785607067433,
+              "max_drawdown": -0.06392004693183118,
+              "average_annual_turnover": 0.722533932654649,
+              "cumulative_trading_cost": 0.0007931076906072256
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.019914000363801865,
+              "sharpe_ratio": 0.3790364330831927,
+              "max_drawdown": -0.11941316955059567,
+              "average_annual_turnover": 0.8813514545065861,
+              "cumulative_trading_cost": 0.012079201418088652
+            },
+            "since_2020_01": {
+              "cagr": 0.019160634832788848,
+              "sharpe_ratio": 0.36801278285244027,
+              "max_drawdown": -0.10868139955768996,
+              "average_annual_turnover": 0.7880844021806832,
+              "cumulative_trading_cost": 0.007219628514972014
+            },
+            "since_2023_01": {
+              "cagr": 0.00873700823964918,
+              "sharpe_ratio": 0.17467158905423252,
+              "max_drawdown": -0.06830702515260012,
+              "average_annual_turnover": 0.9462202225842653,
+              "cumulative_trading_cost": 0.0044727388997047365
+            },
+            "since_2025_01": {
+              "cagr": 0.0448708881216493,
+              "sharpe_ratio": 0.6574027480960973,
+              "max_drawdown": -0.06351299128378252,
+              "average_annual_turnover": 1.1276352877535583,
+              "cumulative_trading_cost": 0.002802916518244425
+            },
+            "since_2026_01": {
+              "cagr": -0.031186104955060245,
+              "sharpe_ratio": -0.4283785607067433,
+              "max_drawdown": -0.06392004693183118,
+              "average_annual_turnover": 0.722533932654649,
+              "cumulative_trading_cost": 0.0007931076906072256
+            }
+          }
+        }
+      },
+      "fixed_target_validation": {
+        "signal_count": 288,
+        "same_set": true,
+        "max_exposure_error": 2.7755575615628914e-17,
+        "max_weight_change": 1.734723475976807e-18
+      },
+      "archive_only": true,
+      "counts_as_new_experiment": false,
+      "reason": "原参照在已选集合内本来已等权，权重最大变化仅浮点噪声，NAV不变；停止该无效消融，不计新增策略探索。正式robust仍近窗负收益，进入观察位，不是强稳定winner。",
+      "limitations": [
+        "历史事后假设不是独立OOS",
+        "仅佣金模型，未含港股印花税/冲击，未完成容量/最大贡献公司排除，不晋级",
+        "固定的是信号日目标集合/敞口；不可交易与费用后实际持仓可不同，不能混称实际权重固定",
+        "当前回测使用最新可得沪深交易所港股通名单作为静态池，存在历史通道/幸存者偏差，不能视为历史成员PIT验证通过。"
+      ]
+    },
+    {
+      "path": "hkconnect_path6",
+      "candidate_id": "hkconnect_path6_fixedset_equal_20270101",
+      "current_winner_or_robust_id": "hkconnect_path6_lowvol_hold18_20261008",
+      "windows": [
+        "since_2017_01",
+        "since_2020_01",
+        "since_2023_01",
+        "since_2025_01",
+        "since_2026_01"
+      ],
+      "candidate_metrics": {
+        "since_2017_01": {
+          "cagr": 0.09351722730178147,
+          "sharpe_ratio": 0.6475014046535765,
+          "max_drawdown": -0.2522711048281363,
+          "average_annual_turnover": 2.789980202791022,
+          "cumulative_trading_cost": 0.023365278244632935
+        },
+        "since_2020_01": {
+          "cagr": 0.1029849335599069,
+          "sharpe_ratio": 0.6788764147869857,
+          "max_drawdown": -0.19475787471615935,
+          "average_annual_turnover": 2.7083679705023345,
+          "cumulative_trading_cost": 0.013774402777334552
+        },
+        "since_2023_01": {
+          "cagr": 0.16247163079671334,
+          "sharpe_ratio": 0.9861556349516322,
+          "max_drawdown": -0.122182522601468,
+          "average_annual_turnover": 2.4154212047030468,
+          "cumulative_trading_cost": 0.007392260213192831
+        },
+        "since_2025_01": {
+          "cagr": 0.2359328052445715,
+          "sharpe_ratio": 1.4845148609030645,
+          "max_drawdown": -0.0855702678340704,
+          "average_annual_turnover": 2.307296842134798,
+          "cumulative_trading_cost": 0.0035477410134542174
+        },
+        "since_2026_01": {
+          "cagr": 0.09274591285397848,
+          "sharpe_ratio": 0.755238159864222,
+          "max_drawdown": -0.07013137968980243,
+          "average_annual_turnover": 2.7579274244936727,
+          "cumulative_trading_cost": 0.0016856138949915467
+        }
+      },
+      "current_winner_or_robust_metrics": {
+        "since_2017_01": {
+          "cagr": 0.09398383845828939,
+          "sharpe_ratio": 0.6495794768867896,
+          "max_drawdown": -0.2609478286751622,
+          "average_annual_turnover": 2.230762117323985,
+          "cumulative_trading_cost": 0.018566370992561275
+        },
+        "since_2020_01": {
+          "cagr": 0.10245058414967145,
+          "sharpe_ratio": 0.6778228226318309,
+          "max_drawdown": -0.21190913772167919,
+          "average_annual_turnover": 2.1318162495555715,
+          "cumulative_trading_cost": 0.010670825971793182
+        },
+        "since_2023_01": {
+          "cagr": 0.16691961826414814,
+          "sharpe_ratio": 1.0215862732115149,
+          "max_drawdown": -0.11569306850163208,
+          "average_annual_turnover": 1.8616526806959317,
+          "cumulative_trading_cost": 0.005720564105442739
+        },
+        "since_2025_01": {
+          "cagr": 0.22256982976425288,
+          "sharpe_ratio": 1.4128552036462292,
+          "max_drawdown": -0.08604811884316454,
+          "average_annual_turnover": 1.7393645511875346,
+          "cumulative_trading_cost": 0.0026228049947340363
+        },
+        "since_2026_01": {
+          "cagr": 0.10433021734113912,
+          "sharpe_ratio": 0.8297204655885632,
+          "max_drawdown": -0.07048043632692547,
+          "average_annual_turnover": 2.34144274273825,
+          "cumulative_trading_cost": 0.0014341820238492997
+        }
+      },
+      "delta": {
+        "since_2017_01": {
+          "cagr": -0.0004666111565079234,
+          "sharpe_ratio": -0.002078072233213102,
+          "max_drawdown": 0.008676723847025891,
+          "average_annual_turnover": 0.559218085467037,
+          "cumulative_trading_cost": 0.00479890725207166
+        },
+        "since_2020_01": {
+          "cagr": 0.0005343494102354462,
+          "sharpe_ratio": 0.00105359215515477,
+          "max_drawdown": 0.017151263005519835,
+          "average_annual_turnover": 0.576551720946763,
+          "cumulative_trading_cost": 0.00310357680554137
+        },
+        "since_2023_01": {
+          "cagr": -0.0044479874674348,
+          "sharpe_ratio": -0.035430638259882685,
+          "max_drawdown": -0.006489454099835923,
+          "average_annual_turnover": 0.5537685240071151,
+          "cumulative_trading_cost": 0.0016716961077500921
+        },
+        "since_2025_01": {
+          "cagr": 0.013362975480318617,
+          "sharpe_ratio": 0.07165965725683532,
+          "max_drawdown": 0.00047785100909414346,
+          "average_annual_turnover": 0.5679322909472633,
+          "cumulative_trading_cost": 0.0009249360187201811
+        },
+        "since_2026_01": {
+          "cagr": -0.011584304487160635,
+          "sharpe_ratio": -0.07448230572434111,
+          "max_drawdown": 0.00034905663712303525,
+          "average_annual_turnover": 0.41648468175542286,
+          "cumulative_trading_cost": 0.000251431871142247
+        }
+      },
+      "hypothesis": "同信号日完全固定正式robust最终目标集合/总敞口，仅改为集合内等权；中窗至少一窗DD改善2pp且另一不恶化，并不触3pp/5pp/0.3。",
+      "stability_breaches": [],
+      "outcome": "reject",
+      "affects_official_winners": false,
+      "experiment_kind": "new_mechanism_ablation",
+      "cost_scenarios": {
+        "original": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.09351722730178147,
+              "sharpe_ratio": 0.6475014046535765,
+              "max_drawdown": -0.2522711048281363,
+              "average_annual_turnover": 2.789980202791022,
+              "cumulative_trading_cost": 0.023365278244632935
+            },
+            "since_2020_01": {
+              "cagr": 0.1029849335599069,
+              "sharpe_ratio": 0.6788764147869857,
+              "max_drawdown": -0.19475787471615935,
+              "average_annual_turnover": 2.7083679705023345,
+              "cumulative_trading_cost": 0.013774402777334552
+            },
+            "since_2023_01": {
+              "cagr": 0.16247163079671334,
+              "sharpe_ratio": 0.9861556349516322,
+              "max_drawdown": -0.122182522601468,
+              "average_annual_turnover": 2.4154212047030468,
+              "cumulative_trading_cost": 0.007392260213192831
+            },
+            "since_2025_01": {
+              "cagr": 0.2359328052445715,
+              "sharpe_ratio": 1.4845148609030645,
+              "max_drawdown": -0.0855702678340704,
+              "average_annual_turnover": 2.307296842134798,
+              "cumulative_trading_cost": 0.0035477410134542174
+            },
+            "since_2026_01": {
+              "cagr": 0.09274591285397848,
+              "sharpe_ratio": 0.755238159864222,
+              "max_drawdown": -0.07013137968980243,
+              "average_annual_turnover": 2.7579274244936727,
+              "cumulative_trading_cost": 0.0016856138949915467
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.09398383845828939,
+              "sharpe_ratio": 0.6495794768867896,
+              "max_drawdown": -0.2609478286751622,
+              "average_annual_turnover": 2.230762117323985,
+              "cumulative_trading_cost": 0.018566370992561275
+            },
+            "since_2020_01": {
+              "cagr": 0.10245058414967145,
+              "sharpe_ratio": 0.6778228226318309,
+              "max_drawdown": -0.21190913772167919,
+              "average_annual_turnover": 2.1318162495555715,
+              "cumulative_trading_cost": 0.010670825971793182
+            },
+            "since_2023_01": {
+              "cagr": 0.16691961826414814,
+              "sharpe_ratio": 1.0215862732115149,
+              "max_drawdown": -0.11569306850163208,
+              "average_annual_turnover": 1.8616526806959317,
+              "cumulative_trading_cost": 0.005720564105442739
+            },
+            "since_2025_01": {
+              "cagr": 0.22256982976425288,
+              "sharpe_ratio": 1.4128552036462292,
+              "max_drawdown": -0.08604811884316454,
+              "average_annual_turnover": 1.7393645511875346,
+              "cumulative_trading_cost": 0.0026228049947340363
+            },
+            "since_2026_01": {
+              "cagr": 0.10433021734113912,
+              "sharpe_ratio": 0.8297204655885632,
+              "max_drawdown": -0.07048043632692547,
+              "average_annual_turnover": 2.34144274273825,
+              "cumulative_trading_cost": 0.0014341820238492997
+            }
+          }
+        },
+        "double": {
+          "candidate": {
+            "since_2017_01": {
+              "cagr": 0.09142091937628338,
+              "sharpe_ratio": 0.6350485588082453,
+              "max_drawdown": -0.256766360275943,
+              "average_annual_turnover": 2.790929144736934,
+              "cumulative_trading_cost": 0.046222346830559556
+            },
+            "since_2020_01": {
+              "cagr": 0.10119420484862052,
+              "sharpe_ratio": 0.6688313300139469,
+              "max_drawdown": -0.19719095418159138,
+              "average_annual_turnover": 2.707543935796565,
+              "cumulative_trading_cost": 0.02736789520074217
+            },
+            "since_2023_01": {
+              "cagr": 0.16076164053888964,
+              "sharpe_ratio": 0.9772319033555992,
+              "max_drawdown": -0.12244365638802912,
+              "average_annual_turnover": 2.414689716239923,
+              "cumulative_trading_cost": 0.014732014675290808
+            },
+            "since_2025_01": {
+              "cagr": 0.23412667138133103,
+              "sharpe_ratio": 1.4752129459390135,
+              "max_drawdown": -0.08567238721190762,
+              "average_annual_turnover": 2.3062671428582107,
+              "cumulative_trading_cost": 0.00708192770744785
+            },
+            "since_2026_01": {
+              "cagr": 0.09093697987291516,
+              "sharpe_ratio": 0.7408629793169687,
+              "max_drawdown": -0.07041120138086354,
+              "average_annual_turnover": 2.75757368079207,
+              "cumulative_trading_cost": 0.0033682654666114826
+            }
+          },
+          "reference": {
+            "since_2017_01": {
+              "cagr": 0.09150157089692734,
+              "sharpe_ratio": 0.6352524430863431,
+              "max_drawdown": -0.2634928995867263,
+              "average_annual_turnover": 2.225966374638678,
+              "cumulative_trading_cost": 0.03672290239473748
+            },
+            "since_2020_01": {
+              "cagr": 0.09956306303219464,
+              "sharpe_ratio": 0.6619510335988914,
+              "max_drawdown": -0.21368481556042163,
+              "average_annual_turnover": 2.1252355337982967,
+              "cumulative_trading_cost": 0.021123577755038658
+            },
+            "since_2023_01": {
+              "cagr": 0.16272336939819088,
+              "sharpe_ratio": 1.000310147704914,
+              "max_drawdown": -0.11591588306733047,
+              "average_annual_turnover": 1.8507495912689185,
+              "cumulative_trading_cost": 0.011305608594940848
+            },
+            "since_2025_01": {
+              "cagr": 0.2212660243384743,
+              "sharpe_ratio": 1.4063944149212502,
+              "max_drawdown": -0.08610471639282302,
+              "average_annual_turnover": 1.7388830234649946,
+              "cumulative_trading_cost": 0.005238562726229048
+            },
+            "since_2026_01": {
+              "cagr": 0.10279000224641033,
+              "sharpe_ratio": 0.8181207941761256,
+              "max_drawdown": -0.07068256450894295,
+              "average_annual_turnover": 2.341489097978856,
+              "cumulative_trading_cost": 0.0028666515893565974
+            }
+          }
+        }
+      },
+      "fixed_target_validation": {
+        "signal_count": 626,
+        "same_set": true,
+        "max_exposure_error": 1.1102230246251563e-16,
+        "max_weight_change": 0.0365034569441364
+      },
+      "reason": "中窗DD一好一坏，改善不足2pp，2023与2026收益下降且换手更高；未支持等权防守联合假设，停止该方向扩参。",
+      "limitations": [
+        "历史事后假设不是独立OOS",
+        "仅佣金模型，未含港股印花税/冲击，未完成容量/最大贡献公司排除，不晋级",
+        "固定的是信号日目标集合/敞口；不可交易与费用后实际持仓可不同，不能混称实际权重固定",
+        "当前回测使用最新可得沪深交易所港股通名单作为静态池，存在历史通道/幸存者偏差，不能视为历史成员PIT验证通过。"
+      ]
+    }
+  ],
+  "nav_audit": {
+    "hk_fixedset_original": {
+      "windows": 30,
+      "max_error": 1.6213159287348233e-15,
+      "scope_complete": true
+    },
+    "hk_fixedset_double": {
+      "windows": 30,
+      "max_error": 1.6897290858186587e-15,
+      "scope_complete": true
+    },
+    "cohort_batch2": {
+      "windows": 20,
+      "max_error": 2.8101029532837107e-15,
+      "scope_complete": true
+    }
+  },
+  "promotion_count": 0,
+  "official_active_added": 0,
+  "official_evicted": 0,
+  "official_archived": 0,
+  "research_archived_noop": 1,
+  "recorded_at": "2027-01-01T01:18:36.397903+08:00",
+  "coverage_initial": {
+    "status": "block",
+    "blocking_missing_count": 810,
+    "warning_missing_count": 0
+  },
+  "coverage_final": {
+    "status": "block",
+    "blocking_missing_count": 809,
+    "warning_missing_count": 0
+  },
+  "next_coverage_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31",
+  "engine_cohort": {
+    "active_count": 60,
+    "branch_reachable": 21,
+    "new_requested_ids": [
+      "core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top10_cash_off_and_cap95__port_weekly_exposure",
+      "core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top15_cash_off_and_risk50_cap95__sat_three_stage_buffered"
+    ],
+    "new_requested_windows": 10,
+    "automatic_parent_windows": 10,
+    "remaining_ids": [
+      "core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_3_1_cash_off_and_cap100__sat_three_stage_buffered_asym13",
+      "core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_6_1_promo_6_1_top15_cash_off_and_cap100__sat_three_stage_risk",
+      "core_explore_80_20_total_mv_winner_core__aggr_02_98_prom2_cash_off_and_cap90__port_weekly_exposure_asym",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk10_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk12_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk16_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk18_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk20_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom7_sat_three_stage_buffered_cost_guard_risk25_reconfirm",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom9_satellite_breadth_20261003",
+      "core_explore_80_20_total_mv_winner_core__aggr_06_94_prom4_core_6_1_full_risk_cap70__sat_three_stage_buffered",
+      "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6__sat_three_stage_buffered_cost_guard",
+      "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6__sat_three_stage_buffered_cost_guard_cashguard",
+      "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6_cash_off__port_weekly_exposure_buffered",
+      "core_explore_80_20_total_mv_winner_core__aggr_08_92_prom6_cash_off__sat_weekly_risk",
+      "core_explore_80_20_total_mv_winner_core__aggr_10_90_prom6__sat_three_stage_buffered_cost_guard",
+      "core_explore_80_20_total_mv_winner_core__aggr_10_90_prom6__sat_three_stage_buffered_cost_guard_cashguard"
+    ],
+    "remaining_count": 17,
+    "max_nav_error": 2.8101029532837107e-15,
+    "no_claim_all_official_repaired": true
+  },
+  "next_cohort_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_3_1_cash_off_and_cap100__sat_three_stage_buffered_asym13,core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_6_1_promo_6_1_top15_cash_off_and_cap100__sat_three_stage_risk --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270102_01/cohort_batch3",
+  "export_validation": {
+    "hk_artifacts": {
+      "status": "pass",
+      "isolated": true
+    },
+    "live": {
+      "status": "blocked",
+      "error": "正式发布策略的估值截止日落后于最新行情，拒绝导出 stale 收益。\na_share core_explore_80_20_equal_weight_winner_core/since_2020_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31\na_share core_explore_70_30_equal_weight_winner_core/since_2020_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31\n请先执行：\nAIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --family-scope live_active --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01",
+      "isolated": true
+    },
+    "public": {
+      "status": "blocked",
+      "error": "a_share core_explore_80_20_equal_weight_winner_core/since_2020_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31",
+      "isolated": true
+    }
+  },
+  "weighted_sync": {
+    "formal_role_changes": false,
+    "changed_metrics": [
+      [
+        "/strategies/core_explore_80_20_equal_weight_winner_core/windows/since_2017_01/total_return",
+        2.05239811,
+        2.10255929
+      ],
+      [
+        "/strategies/core_explore_80_20_equal_weight_winner_core/windows/since_2017_01/sample_end",
+        "2026-12-31",
+        "2026-12-17"
+      ],
+      [
+        "/strategies/core_explore_80_20_equal_weight_winner_core/windows/since_2017_01/cagr",
+        0.11805744,
+        0.12042185
+      ],
+      [
+        "/strategies/core_explore_80_20_equal_weight_winner_core/windows/since_2017_01/turnover",
+        2.79607688,
+        2.80799307
+      ],
+      [
+        "/strategies/core_explore_80_20_equal_weight_winner_core/windows/since_2017_01/sharpe",
+        0.63728299,
+        0.6522185
+      ],
+      [
+        "/strategies/core_explore_70_30_equal_weight_winner_core/windows/since_2017_01/total_return",
+        1.62799482,
+        1.66659702
+      ],
+      [
+        "/strategies/core_explore_70_30_equal_weight_winner_core/windows/since_2017_01/sample_end",
+        "2026-12-31",
+        "2026-12-17"
+      ],
+      [
+        "/strategies/core_explore_70_30_equal_weight_winner_core/windows/since_2017_01/cagr",
+        0.10144407,
+        0.10351254
+      ],
+      [
+        "/strategies/core_explore_70_30_equal_weight_winner_core/windows/since_2017_01/turnover",
+        2.87496592,
+        2.88721832
+      ],
+      [
+        "/strategies/core_explore_70_30_equal_weight_winner_core/windows/since_2017_01/sharpe",
+        0.56810039,
+        0.58155182
+      ]
+    ],
+    "applied": true,
+    "hk_artifact_identical": true,
+    "registry_identical": true
+  },
+  "kb_web": {
+    "new_calls": 0,
+    "actual_credits": 0,
+    "reason": "无新字段假设，复用现有缓存信息；不重复1.58%覆盖失败pilot。",
+    "snapshots_searched": [
+      "data_cache/kb_web/snapshots/query_earnings_revision"
+    ]
+  },
+  "next_priority": {
+    "domestic_ai": {
+      "candidate_id": "wide_corr_25_frozenexec25",
+      "reference_ids": [
+        "wide_corr_25_totalcny25",
+        "wide_corr_25",
+        "ref_raw_25"
+      ],
+      "finding": "执行点估计25%不是未来26%硬上限，最坏未来波动67.50%、冻结成交权重仍64.45%；投影与total父版未来分布近乎相同。",
+      "implementation_task": "先在冻结成交权重下，用信号日前已知的历史市场压力期重估协方差，分别报告个股波动/相关性压力与可行风险，不改变权重；只做一次预登记模型诊断，不注册邻值候选。实现signal_date切片、未来数据禁止、方差可加总及空持仓验收后，再对四窗/当前强参照比较。",
+      "new_candidate_id": null,
+      "command": null,
+      "existing_evidence_command": "PYTHONPATH=. .venv/bin/python results/research/iteration_20270101_01/path8_risk_decomposition.py",
+      "expected": "识别历史估计对共同冲击的低估，未验证时不声称替代风险模型优越。",
+      "falsification": "若风险低估无法由可见历史压力诊断分层，不引入新的择时/预算调整。",
+      "stop_rule": "不扫预算/回看窗口/收缩邻值；真实前向等待12/31信号之后首个执行与完整20日，不把历史切片叫独立OOS。"
+    },
+    "ashare": {
+      "candidate_id": null,
+      "reference_ids": [
+        "core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly",
+        "core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly"
+      ],
+      "finding": "Path5同敞口次日入场60日-7.96%，持续性否定；A2/A3仍逾7天，A1估值审计剩17条。",
+      "implementation_task": "优先Path3退出/保护事件联接：冻结已归档hold0与当前正式robust，按真实净账户共有股票权重、保护状态、退出事件与收益贡献联接。先实现可加总与NAV≤1e-6、signal<execute；归档ID仅诊断、不恢复active，再以五窗做一次退出保护机制确认。",
+      "command": null,
+      "cohort_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_3_1_cash_off_and_cap100__sat_three_stage_buffered_asym13,core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_6_1_promo_6_1_top15_cash_off_and_cap100__sat_three_stage_risk --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270102_01/cohort_batch3",
+      "coverage_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31",
+      "expected": "区分退出保护/股票暴露/成本，不能用调hold邻值代替解释。",
+      "falsification": "联接不完整或NAV误差>1e-6即NOT RUN；无法区别退出与股票选择则停止因果解释。",
+      "stop_rule": "不继续电网事件weight/horizon邻值，不补事后成员。Path2覆盖未齐最多keep_watch，后续在现有独立growth_elastic中先做中周期机制确认而不等828全清。"
+    },
+    "hkconnect": {
+      "candidate_id": null,
+      "reference_ids": [
+        "hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair",
+        "hkconnect_path5_pullback_continuation_monthly_smoke"
+      ],
+      "finding": "HK5原目标已等权，无效消融不计探索；HK4近窗改善但中窗DD不支持，HK6混合回撤与高换手否定联合假设。",
+      "implementation_task": "最高优先仍逾期HK5真实失败突破退出联接。冻结当前v35和smoke，先用已有capture-selection把signal分位/entry/exit与随后5/10/20日收益、净股票贡献联接，检验质量确认是否只延迟入场而错过上涨。先实现无未来信号、同执行日期/数据截止/费用、NAV与贡献可加总，再做五窗一次确认；HK2同集合任务继续待办。",
+      "command": null,
+      "existing_input_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair,hkconnect_path5_pullback_continuation_monthly_smoke --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270102_01/hk5_inputs",
+      "expected": "分清确认延迟和选股，不再做等权混合比例。",
+      "falsification": "若收益来自不同股票/敞口而非退出联接，保持无法判断，不声称入场/退出因果。",
+      "stop_rule": "停止HK4/6等权比例扩参，HK5 noop归档研究定义，正式弱robust仅观察位。"
+    }
+  },
+  "budget": {
+    "log_span_seconds": {
+      "domestic_ai": 26.27425241470337,
+      "ashare": 220.05608797073364,
+      "hkconnect": 308.78940415382385
+    },
+    "share_percent": {
+      "domestic_ai": 4.73,
+      "ashare": 39.64,
+      "hkconnect": 55.63
+    },
+    "week_log_span_seconds": {
+      "domestic_ai": 98.91647815704346,
+      "ashare": 1660.2505505084991,
+      "hkconnect": 689.7038235664368
+    },
+    "week_share_percent": {
+      "domestic_ai": 4.04,
+      "ashare": 67.8,
+      "hkconnect": 28.16
+    },
+    "coverage_and_dependency_seconds": 99.04939579963684,
+    "coverage_fraction_of_run_walltime": 0.1333,
+    "research_line_targets": "50/25/25",
+    "activity_targets": "新机制40/优化40/稳健性20",
+    "classification_counts": {
+      "new_mechanism": 2,
+      "new_hypothesis_confirmation": 2,
+      "diagnostic_no_intervention": 1
+    },
+    "method": "日志跨度含并发/缓存准备/缓冲，不是CPU或人工时间；先单列实现设计未计时，不能按候选数量伪造时间达标；三线与40/40/20均未证实达到目标。",
+    "four_week_review": "2027-01-26",
+    "elapsed_wall_seconds": 742.847288,
+    "weekly_note": "已知12/30 process_log_seconds、12/31 log_span_seconds与本轮求和；12/29缺机器可读计时，周统计明确为部分记录，不能补零当完整周。",
+    "week_missing_log_span_days": [
+      "20261229"
+    ]
+  },
+  "path_inventory": [
+    {
+      "path": "ashare_path1",
+      "last_confirmed_experiment_date": "2026-12-30",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 2,
+      "status": "DIAGNOSTIC_ONLY",
+      "candidate_ids": [
+        "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual",
+        "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907"
+      ],
+      "focus": "core_multifactor_coverage",
+      "reason": "仅估值审计，不计探索。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top10_cash_off_and_cap95__port_weekly_exposure,core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top15_cash_off_and_risk50_cap95__sat_three_stage_buffered --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270101_01/cohort_batch2",
+      "next_implementation_or_diagnostic": "本轮下一2条cohort及2合法父各五窗净NAV通过；累计4条明确请求、剩17条，保持精确批次，不称已全部统一。core_multifactor代码实际64/64存在，本轮无新增多因子实验，停止shape扩参。",
+      "no_promotion": true,
+      "result": "DIAGNOSTIC_ONLY",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top10_cash_off_and_cap95__port_weekly_exposure,core_explore_80_20_total_mv_winner_core__aggr_01_99_prom2_core_6_1_promo_liqmom_top15_cash_off_and_risk50_cap95__sat_three_stage_buffered --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270101_01/cohort_batch2"
+    },
+    {
+      "path": "ashare_path2",
+      "last_confirmed_experiment_date": "2026-10-10",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 83,
+      "status": "COVERAGE_ONLY",
+      "candidate_ids": [
+        "core_explore_70_30_equal_weight_winner_core",
+        "core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90"
+      ],
+      "focus": "medium_cycle_growth",
+      "reason": "仅增量补缺/candidate-pass，不计探索。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core --end-date 2026-12-31",
+      "next_implementation_or_diagnostic": "仅首ID四窗补缺，810→809/828；candidate-pass只是诊断。未用coverage代替中周期新机制，下一轮应从独立growth_elastic冻结一个当前强参照做机制确认，仍不得晋级。",
+      "no_promotion": true,
+      "result": "COVERAGE_ONLY",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core --end-date 2026-12-31"
+    },
+    {
+      "path": "ashare_path3",
+      "last_confirmed_experiment_date": "2026-10-13",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 80,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly",
+        "core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly"
+      ],
+      "focus": "risk_downshift",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly,core_explore_80_20_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100_weekly",
+      "next_implementation_or_diagnostic": "优先Path3退出/保护事件联接：冻结已归档hold0与当前正式robust，按真实净账户共有股票权重、保护状态、退出事件与收益贡献联接。先实现可加总与NAV≤1e-6、signal<execute；归档ID仅诊断、不恢复active，再以五窗做一次退出保护机制确认。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "ashare_path4",
+      "last_confirmed_experiment_date": "2026-12-31",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 1,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90",
+        "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn"
+      ],
+      "focus": "theme_signal_quality",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90,core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/path4",
+      "next_implementation_or_diagnostic": "risk40相对当前signal30 robust在2020/2023 DD恶化36.87/36.68pp，reject；2023净对数优势0.70935中688691/688041合计0.71316，存在明显单票/少票依赖。停止相邻risk/cap/leader调参，改真实主题席位与持仓贡献诊断。signal30近窗-6.72%，进入观察位，不是强稳定winner。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "ashare_path5",
+      "last_confirmed_experiment_date": "2027-01-01",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 0,
+      "status": "RUN",
+      "candidate_ids": [
+        "ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101",
+        "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn"
+      ],
+      "focus": "path4_comparison",
+      "reason": "",
+      "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/event_nextclose.py",
+      "next_implementation_or_diagnostic": "次日/同敞口扣费20/40/60日+1.926/-2.592/-7.960%，持续性reject；参照600183.SH涨停不可买，比较NOT RUN，不移除该股或追延成交。不再扫权重/持有期。",
+      "no_promotion": true,
+      "result": "reject",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/event_nextclose.py"
+    },
+    {
+      "path": "ashare_path6",
+      "last_confirmed_experiment_date": "2026-12-28",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 4,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly",
+        "core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5"
+      ],
+      "focus": "short_window_breakout",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly,core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5",
+      "next_implementation_or_diagnostic": "只竞争2025/2026两窗。下一轮先复核周频回踩与月度两股篮子的实际风险阶段/费用归因；本轮共享估值修复影响未独立验证的结果不进正式跨窗赢家。不新增相邻topN。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "ashare_path7",
+      "last_confirmed_experiment_date": "2026-12-30",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 2,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash50_static_fast_pulse_v3_defbar",
+        "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash70_weekly30_fast_combined_v1_defbar"
+      ],
+      "focus": "defensive_sleeve",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20261230_01/replay_path7_fixed.py",
+      "next_implementation_or_diagnostic": "旧现金/脉冲机制新端点确认失败；v3中窗CAGR1.24%/0.93%、2026 -0.26%，reject，停止现金比例/脉冲邻值。兑现最久未跑轮换。下一轮先实现质量低波防守腿+冻结30%周频进攻的双sleeve独立runner；先验防守腿2020/2023 CAGR为正，再验五窗DD与收益代价。未实现，不能给虚构ID回测命令。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "domestic_ai_focus",
+      "last_confirmed_experiment_date": "2027-01-01",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 0,
+      "status": "RUN",
+      "candidate_ids": [
+        "wide_corr_25_frozenexec25",
+        "wide_corr_25_totalcny25"
+      ],
+      "focus": "risk_calibration",
+      "reason": "",
+      "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domestic_ai/experiments/20270101_01/risk_total.py wide_corr_25_frozenexec25 wide_corr_25_totalcny25\n.venv/bin/python results/research/iteration_20270101_01/path8_calibration.py\nPYTHONPATH=. .venv/bin/python results/research/iteration_20270101_01/path8_risk_decomposition.py",
+      "next_implementation_or_diagnostic": "先在冻结成交权重下，用信号日前已知的历史市场压力期重估协方差，分别报告个股波动/相关性压力与可行风险，不改变权重；只做一次预登记模型诊断，不注册邻值候选。实现signal_date切片、未来数据禁止、方差可加总及空持仓验收后，再对四窗/当前强参照比较。",
+      "no_promotion": true,
+      "result": "keep_watch",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domestic_ai/experiments/20270101_01/risk_total.py wide_corr_25_frozenexec25 wide_corr_25_totalcny25\n.venv/bin/python results/research/iteration_20270101_01/path8_calibration.py\nPYTHONPATH=. .venv/bin/python results/research/iteration_20270101_01/path8_risk_decomposition.py"
+    },
+    {
+      "path": "hkconnect_path1",
+      "last_confirmed_experiment_date": "2026-12-31",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 1,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34",
+        "hkconnect_path1_biweekly_lowvol"
+      ],
+      "focus": "biweekly_buffer",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34,hkconnect_path1_biweekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path1_reproduction",
+      "next_implementation_or_diagnostic": "overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "hkconnect_path2",
+      "last_confirmed_experiment_date": "2026-12-30",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 2,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "hkconnect_path2_theme_entry11_20261007",
+        "hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard"
+      ],
+      "focus": "biweekly_breakout",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path2_theme_entry11_20261007,hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk_signal_reproduction",
+      "next_implementation_or_diagnostic": "入口/退出/信号分位及年度风险阶段联接已兑现，entry11较v27的2020/2023 CAGR仅+0.19/+0.74pp但DD恶化21.75/6.41pp，reject其跨窗稳健假设。下一轮实现同目标集合的敞口/选股分离消融，先做冻结2023和2026信号集合检查；不恢复entry10，不调entry阈值。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "hkconnect_path3",
+      "last_confirmed_experiment_date": "2026-12-31",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 1,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "hkconnect_path3_theme_fast_weekly_buffered",
+        "hkconnect_path3_stable_weekly_lowvol"
+      ],
+      "focus": "weekly_defensive_overlay",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path3_theme_fast_weekly_buffered,hkconnect_path3_stable_weekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path3_reproduction",
+      "next_implementation_or_diagnostic": "快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "hkconnect_path4",
+      "last_confirmed_experiment_date": "2027-01-01",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 0,
+      "status": "RUN",
+      "candidate_ids": [
+        "hkconnect_path4_fixedset_equal_20270101",
+        "hkconnect_path4_liquidity_momentum_biweekly_smoke"
+      ],
+      "focus": "liquidity_momentum",
+      "reason": "",
+      "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double",
+      "next_implementation_or_diagnostic": "固定集合等权中窗CAGR仅+0.131/+0.110pp，2023 DD恶化1.032pp；2026+4.379pp仅keep_watch，未支持2pp防守门槛。不扫配权混合比例。",
+      "no_promotion": true,
+      "result": "keep_watch",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double"
+    },
+    {
+      "path": "hkconnect_path5",
+      "last_confirmed_experiment_date": "2026-10-08",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 85,
+      "status": "DIAGNOSTIC_NOOP",
+      "candidate_ids": [
+        "hkconnect_path5_fixedset_equal_20270101",
+        "hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair"
+      ],
+      "focus": "retest_confirmation",
+      "reason": "固定集合等权未形成有效权重干预，不计新策略实验。",
+      "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double",
+      "next_implementation_or_diagnostic": "最高优先仍逾期HK5真实失败突破退出联接。冻结当前v35和smoke，先用已有capture-selection把signal分位/entry/exit与随后5/10/20日收益、净股票贡献联接，检验质量确认是否只延迟入场而错过上涨。先实现无未来信号、同执行日期/数据截止/费用、NAV与贡献可加总，再做五窗一次确认；HK2同集合任务继续待办。",
+      "no_promotion": true,
+      "result": "archive",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double"
+    },
+    {
+      "path": "hkconnect_path6",
+      "last_confirmed_experiment_date": "2027-01-01",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 0,
+      "status": "RUN",
+      "candidate_ids": [
+        "hkconnect_path6_fixedset_equal_20270101",
+        "hkconnect_path6_lowvol_hold18_20261008"
+      ],
+      "focus": "lowvol_liquid_core",
+      "reason": "",
+      "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double",
+      "next_implementation_or_diagnostic": "固定集合等权2020 DD改善1.715pp，2023恶化0.649pp，2026收益-1.158pp且换手高，reject；停止等权比例搜索。",
+      "no_promotion": true,
+      "result": "reject",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/hk_fixedset.py double"
+    },
+    {
+      "path": "hkconnect_path7",
+      "last_confirmed_experiment_date": "2026-12-30",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 2,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7",
+        "hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2"
+      ],
+      "focus": "biweekly_barbell",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk7_reproduction",
+      "next_implementation_or_diagnostic": "v7/v2五窗及净NAV确认完成，v7中窗收益代价-0.17/-1.46pp，2023 DD反而恶化0.84pp、2026改善3.74pp。keep_watch，不能泛化为各阶段均占优。下一轮先按年度/风险状态联接实际股票贡献，判断近窗低回撤是否仅特定资产驱动，不扫core比例。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    },
+    {
+      "path": "hkconnect_path8",
+      "last_confirmed_experiment_date": "2026-12-28",
+      "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+      "days_since": 4,
+      "status": "NOT RUN",
+      "candidate_ids": [
+        "hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2",
+        "hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1"
+      ],
+      "focus": "weekly_concentration",
+      "reason": "本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。",
+      "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1",
+      "next_implementation_or_diagnostic": "只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。",
+      "no_promotion": true,
+      "result": "NOT RUN",
+      "restore_command_is_new_experiment": false,
+      "actual_run_command": null
+    }
+  ],
+  "plan_validation": {
+    "documents": 12,
+    "paths": 16,
+    "overdue_paths": [
+      "ashare_path2",
+      "ashare_path3",
+      "hkconnect_path5"
+    ],
+    "four_sections_per_path": true,
+    "focus_pools_include_guard": true
+  },
+  "opening_commitment_review": {
+    "domestic_ai": {
+      "promised": "冻结25/26执行投影，以新完整月份前向观察，不重复基线充数。",
+      "done": "本轮只新增未来20日风险校准假设及冻结权重方差分解；12/31新月末信号已产生但未有次日执行，明确NOT RUN，不冒充独立前向。",
+      "not_done": "独立前向及容量/PIT逐项审计未完成。",
+      "decision": "继续冻结实施；先做历史压力期可见风险估计诊断，不改预算/回看邻值。"
+    },
+    "ashare": {
+      "promised": "cohort下一批2条；Path3退出联接/Path5冻结事件；停止risk40/shape/hold相邻扩参。",
+      "done": "cohort2条+2父五窗净值通过，剩17；Path5严格次日/同敞口/成本确认。",
+      "not_done": "Path3联接、Path7质量防守腿未实现；Path2新增机制仍未做，不能以补缺替代。",
+      "decision": "A2/A3逾期，下一轮优先Path3联接实现；A2不等全828清零即可设计隔离确认，但未齐不晋级。"
+    },
+    "hkconnect": {
+      "promised": "优先HK4/5/6固定集合质量/流动性消融，HK2继续待办。",
+      "done": "改变为各正式robust内部固定目标集合/敞口等权消融，减少跨频率/选股混杂。HK4/6有效，HK5实际零干预归档。",
+      "not_done": "HK5失败突破联接、HK2同集合任务仍未实现。",
+      "decision": "HK5仍逾期，下一轮最高优先真实入口/退出联接；停止配权混合比例搜索。"
+    }
+  },
+  "code_scope_audit": {
+    "core_multifactor_direction_variant_count": 64,
+    "core_multifactor_fast_pass_intersection_count": 64,
+    "path4_base_count": 3,
+    "path4_variant_count": 21,
+    "path4_in_path2": false,
+    "path4_path2_variant_intersection": []
+  },
+  "ledger_entries_added": 22
+}

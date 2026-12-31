@@ -1,0 +1,11 @@
+[path2] research iteration coverage gate is blocking; preserving existing Path 2 winners and robust candidate.
+[path2] no scan rows in comparison CSV; preserving existing Path 2 winners.
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/scripts/update_weighted_winners.py", line 3420, in <module>
+    main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/update_weighted_winners.py", line 2961, in main
+    path2_winners = existing_path_window_map("path2")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/update_weighted_winners.py", line 2713, in existing_path_window_map
+    raise RuntimeError(f"No existing {path_key} tracks available for fallback.")
+RuntimeError: No existing path2 tracks available for fallback.

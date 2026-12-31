@@ -3293,3 +3293,30 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/event_theme_backtest_entry.p
 - `path4_comparison`：`ai_datacenter_power_grid_202607_v0`、`ai_power_liquid_cooling_20260528_v0`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · ashare_path5 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态NOT RUN，最后有效实跑2026-10-13。 上轮候选/参照`ai_datacenter_power_grid_202607_v0` / `ai_power_liquid_cooling_20260528_v0`，判定`NOT RUN`；关键证据与原待办：当前active电网篮子为source_audited；另一液冷篮子已archived，只能历史参照，不能当active事件。下一轮优先复核冻结事件日期/成员与20/40/60日成熟度，同Path4可比截止，未完成来源的新事件保持pending、不进回测。 本轮 **RUN / reject**。40/60日扣费净收益为负，否定持续性联合假设；强参照600183.SH在7/21涨停无法按预登记买入，其比较fail closed，不能声称相对胜出。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101`、`core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn`。本轮真实隔离实跑。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270101_01/event_nextclose.py
+```
+
+### 下一轮 focus 提示
+
+`path4_comparison`：次日/同敞口扣费20/40/60日+1.926/-2.592/-7.960%，持续性reject；参照600183.SH涨停不可买，比较NOT RUN，不移除该股或追延成交。不再扫权重/持有期。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `event_basket_registry`：`ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101`、`core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `frozen_candidate_audit`：`ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101`、`core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `event_backtest_entry`：`ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101`、`core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `path4_comparison`：`ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101`、`core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

@@ -224,3 +224,29 @@ PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domest
 - `frozen_execution_oos`：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · domestic_ai_focus · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态RUN，最后有效实跑2026-12-31。 上轮候选/参照`wide_corr_25_frozenexec25` / `wide_corr_25_totalcny25`，判定`keep_watch`；关键证据与原待办：冻结实现与参数，先建立12/31之后新数据的研究前向观察；仅在有新完整月份时做同端点重选及实际风险核验。历史四窗不能充作独立OOS。 无新增月份不反复刷新以凑实验；连续三次观察无实质改善archive。不改预算邻值。 本轮 **RUN / keep_watch**。执行实现仍合规；未来硬上限明确否定。相对totalcny25后20日波动中位数/P90基本相同，未支持投影提高未来风险预测能力；相对wide父版尾部有所改善。保持keep_watch，不晋级。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`。本轮真实隔离实跑。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/domestic_ai/experiments/20270101_01/risk_total.py wide_corr_25_frozenexec25 wide_corr_25_totalcny25
+.venv/bin/python results/research/iteration_20270101_01/path8_calibration.py
+PYTHONPATH=. .venv/bin/python results/research/iteration_20270101_01/path8_risk_decomposition.py
+```
+
+### 下一轮 focus 提示
+
+`risk_calibration`：先在冻结成交权重下，用信号日前已知的历史市场压力期重估协方差，分别报告个股波动/相关性压力与可行风险，不改变权重；只做一次预登记模型诊断，不注册邻值候选。实现signal_date切片、未来数据禁止、方差可加总及空持仓验收后，再对四窗/当前强参照比较。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `risk_calibration`：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

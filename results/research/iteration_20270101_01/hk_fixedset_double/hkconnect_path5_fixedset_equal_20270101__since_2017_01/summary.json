@@ -1,0 +1,66 @@
+{
+  "pool_id": "hkconnect_static_latest",
+  "pool_name": "沪港通静态标的池（最新可得名单）",
+  "sample_start": "2017-02-01",
+  "sample_end": "2026-12-31",
+  "latest_valuation_date": "2026-12-31",
+  "latest_formal_signal_date": "2026-11-30",
+  "is_provisional_period_end": true,
+  "month_end_preview": {
+    "mode": "month_end_preview",
+    "status": "available",
+    "preview_as_of": "2026-12-31",
+    "formal_signal_date": "2026-11-30",
+    "note": "月中观察口径：使用当日收盘数据模拟“如果今天是月末”的沪港通候选组合，不进入正式回测收益或 winner 规则。",
+    "target_total_exposure": 0.0,
+    "risk_state": "risk_off",
+    "market_momentum": -0.2055147218365515,
+    "selected_count": 0,
+    "selection_counts": {
+      "selected_count": 32,
+      "buy_candidate_count": 159,
+      "keep_candidate_count": 297,
+      "quality_pass_count": 334
+    },
+    "selection_diagnostics": {},
+    "holdings": [
+      {
+        "ts_code": "CASH",
+        "name": "现金",
+        "weight": 1.0,
+        "latest_price": null
+      }
+    ]
+  },
+  "sample_tag": "since_2017_01",
+  "sample_label": "2017-01 起",
+  "sample_short_label": "2017-01",
+  "stock_count": 667,
+  "strategy_name": "hkconnect_path5_fixedset_equal_20270101",
+  "strategy_id": "hkconnect_path5_fixedset_equal_20270101",
+  "path": "path5",
+  "candidate_family": "fixedset_weight_ablation",
+  "rebalance_frequency": "monthly",
+  "risk_evaluation_frequency": "monthly",
+  "risk_overlay_scope": "",
+  "signal_family": "path5_pullback_continuation",
+  "base_weight_method": "equal_weight",
+  "selection_overlay": "独立沪港通策略线：仅限最新可得沪港通（SH_HK/SZ_HK）名单内的港股，基于动量、突破、流动性与仓位风控做优胜劣汰。",
+  "universe_note": "当前使用沪深交易所官方发布的最新可得港股通股票名单作为静态回测池，并排除 ETF。",
+  "data_source_note": "港股行情主口径为 Tushare hk_daily_adj；若 warnings 标明 AkShare fallback，则仅对应缺口日使用 Tushare hk_daily + AkShare stock_hk_hist(qfq) 构造前复权价，total_mv/free_mv 沿用上一有效 Tushare hk_daily_adj。",
+  "transaction_cost_note": "当前港股交易成本采用近似双边佣金模型（无印花税建模），仅用于研究比较。",
+  "metrics": {
+    "total_return": 0.2159673236648767,
+    "cagr": 0.019914000363801865,
+    "max_drawdown": -0.11941316955059567,
+    "monthly_win_rate": 0.42016806722689076,
+    "annual_volatility": 0.056196740439982684,
+    "sharpe_ratio": 0.3790364330831928,
+    "average_annual_turnover": 0.8813514545065861,
+    "cumulative_trading_cost": 0.012079201418088652
+  },
+  "warnings": [
+    "沪港通研究使用沪深交易所官方发布的最新可得港股通股票名单作为静态回测池，并以深交所名单做交叉校验；ETF 不纳入股票策略池。",
+    "回测起点被后移：requested=2017-01-01 effective=2017-02-01 (受可用调仓点/数据覆盖影响)"
+  ]
+}

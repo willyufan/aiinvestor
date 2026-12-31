@@ -3698,3 +3698,29 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions
 - `cost_stress`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；固定此二者做该focus的机制诊断，非新增相邻参数授权。
 
 完整证据：`results/research/iteration_20261231_01/scorecard.json`、`path_inventory.json`。无新增active/evict/archive；reject停止同形搜索并保留历史定义。
+
+## 2027-01-01 本轮记录 · hkconnect_path3 · 20270101_01
+
+### 上一轮候选与结果摘要
+
+上轮状态RUN，最后有效实跑2026-12-31。 上轮候选/参照`hkconnect_path3_theme_fast_weekly_buffered` / `hkconnect_path3_stable_weekly_lowvol`，判定`reject`；关键证据与原待办：快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。 本轮 **NOT RUN / NOT RUN**。本轮预算用于国产AI风险校准、A5事件与HK4/6配权结构，未实现该路径新机制；保留下一实现任务，不以同步充数。 原始数据、scorecard及相对上轮调整见本轮报告；历史定义不删除。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`。下列为本轮诊断/补缺或未运行的恢复输入命令，不充作探索。复现前复制本轮脚本及冻结配置至新的唯一运行目录并调整输出路径，不覆盖冻结证据。HK新ID仅在隔离runner内存注册，不能直接传正式backtest入口。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path3_theme_fast_weekly_buffered,hkconnect_path3_stable_weekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path3_reproduction
+```
+
+### 下一轮 focus 提示
+
+`weekly_defensive_overlay`：快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。 未实现候选先完成实现和验收，candidate_id=null，不编造命令。2020/2023 CAGR损失>3pp、DD恶化>5pp或Sharpe损失>0.3即禁止晋级；新机制的预登记支持条件未达到也不算支持。缺独立OOS/完整费用/容量最多观察，连续3轮无实质改善停止相邻扩参。
+
+### Focus 候选池
+
+- `weekly_turnover_reduction`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `weekly_defensive_overlay`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+- `cost_stress`：`hkconnect_path3_theme_fast_weekly_buffered`、`hkconnect_path3_stable_weekly_lowvol`；以此二者做明确机制诊断/参照，不授权邻值扫参。
+
+证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。

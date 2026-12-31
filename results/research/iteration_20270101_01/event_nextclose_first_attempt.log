@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20270101_01/event_nextclose.py", line 34, in <module>
+    assert all(executable(c,start,'buy') and executable(c,end,'sell') for c in w.index), '涨跌停/停牌阻断，不顺延'
+AssertionError: 涨跌停/停牌阻断，不顺延
