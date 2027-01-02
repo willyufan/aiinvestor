@@ -5330,3 +5330,136 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 202
 - `turnover_cost`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；以此二者做明确机制诊断/参照，不授权邻值扫参。
 
 证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。
+
+## 2027-01-02 本轮记录 · hkconnect_path4 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`hkconnect_path4_fixedset_equal_20270101` / `hkconnect_path4_liquidity_momentum_biweekly_smoke`，状态RUN、判定keep_watch，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**NOT RUN / NOT RUN**。本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path4_fixedset_equal_20270101`、`hkconnect_path4_liquidity_momentum_biweekly_smoke`。以下仅补缺或NOT RUN的精确恢复输入，不计新实验；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py original
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py double
+```
+
+### 下一轮 focus 提示
+
+`liquidity_momentum`：固定集合等权中窗CAGR仅+0.131/+0.110pp，2023 DD恶化1.032pp；2026+4.379pp仅keep_watch，未支持2pp防守门槛。不扫配权混合比例。 相比上轮：该路径本轮未推进，继续而非假称落实；下一轮按逾期排序。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `quality_momentum`：`hkconnect_path4_fixedset_equal_20270101`、`hkconnect_path4_liquidity_momentum_biweekly_smoke`；只用于明确机制诊断，不授权邻值扩参。
+- `liquidity_momentum`：`hkconnect_path4_fixedset_equal_20270101`、`hkconnect_path4_liquidity_momentum_biweekly_smoke`；只用于明确机制诊断，不授权邻值扩参。
+- `ytd_guard`：`hkconnect_path4_fixedset_equal_20270101`、`hkconnect_path4_liquidity_momentum_biweekly_smoke`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。
+
+## 2027-01-02 本轮记录 · hkconnect_path5 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`hkconnect_path5_fixedset_equal_20270101` / `hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`，状态DIAGNOSTIC_NOOP、判定archive，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**RUN / reject**。v35失败入场比例未稳定下降10pp；smoke的中窗DD恶化触护栏。v35更低DD不能证明质量确认有效，两个配置还同时改变敞口、只数、cap和买卖阈值。正式v35仍为观察位，不是强稳定winner。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path5_pullback_continuation_monthly_smoke`、`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`。以下本轮真实新假设/机制诊断实跑；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/exit_diagnostic.py hkconnect
+```
+
+### 下一轮 focus 提示
+
+`retest_confirmation`：停止“质量确认已有效”叙述。先实现v35保留全部信号分数/资格池/风险档位/cap/费用，仅取消选股保留状态的结构消融；真实当前持仓仍送交易引擎，不能把组合清空。预跑确认目标确有变化、无未来信息、NAV≤1e-6，再内存注册研究ID做五窗/双成本一次验证。此结构尚未实现，不给虚构ID命令。 相比上轮：兑现已承诺的退出/风险诊断，依据结果停止无效预测或扩参。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `pullback_definition`：`hkconnect_path5_pullback_continuation_monthly_smoke`、`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`；只用于明确机制诊断，不授权邻值扩参。
+- `retest_confirmation`：`hkconnect_path5_pullback_continuation_monthly_smoke`、`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`；只用于明确机制诊断，不授权邻值扩参。
+- `pause_or_redesign`：`hkconnect_path5_pullback_continuation_monthly_smoke`、`hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。
+
+## 2027-01-02 本轮记录 · hkconnect_path6 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`hkconnect_path6_fixedset_equal_20270101` / `hkconnect_path6_lowvol_hold18_20261008`，状态RUN、判定reject，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**NOT RUN / NOT RUN**。本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path6_fixedset_equal_20270101`、`hkconnect_path6_lowvol_hold18_20261008`。以下仅补缺或NOT RUN的精确恢复输入，不计新实验；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py original
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py double
+```
+
+### 下一轮 focus 提示
+
+`lowvol_liquid_core`：固定集合等权2020 DD改善1.715pp，2023恶化0.649pp，2026收益-1.158pp且换手高，reject；停止等权比例搜索。 相比上轮：该路径本轮未推进，继续而非假称落实；下一轮按逾期排序。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `large_liquid_core`：`hkconnect_path6_fixedset_equal_20270101`、`hkconnect_path6_lowvol_hold18_20261008`；只用于明确机制诊断，不授权邻值扩参。
+- `lowvol_liquid_core`：`hkconnect_path6_fixedset_equal_20270101`、`hkconnect_path6_lowvol_hold18_20261008`；只用于明确机制诊断，不授权邻值扩参。
+- `capacity_cost`：`hkconnect_path6_fixedset_equal_20270101`、`hkconnect_path6_lowvol_hold18_20261008`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。
+
+## 2027-01-02 本轮记录 · hkconnect_path7 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7` / `hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`，状态NOT RUN、判定NOT RUN，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**NOT RUN / NOT RUN**。本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`。以下仅补缺或NOT RUN的精确恢复输入，不计新实验；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk7_reproduction
+```
+
+### 下一轮 focus 提示
+
+`biweekly_barbell`：v7/v2五窗及净NAV确认完成，v7中窗收益代价-0.17/-1.46pp，2023 DD反而恶化0.84pp、2026改善3.74pp。keep_watch，不能泛化为各阶段均占优。下一轮先按年度/风险状态联接实际股票贡献，判断近窗低回撤是否仅特定资产驱动，不扫core比例。 相比上轮：该路径本轮未推进，继续而非假称落实；下一轮按逾期排序。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `barbell_sleeve_structure`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；只用于明确机制诊断，不授权邻值扩参。
+- `biweekly_barbell`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；只用于明确机制诊断，不授权邻值扩参。
+- `turnover_control`：`hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7`、`hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。
+
+## 2027-01-02 本轮记录 · hkconnect_path8 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2` / `hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`，状态NOT RUN、判定NOT RUN，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**NOT RUN / NOT RUN**。本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`。以下仅补缺或NOT RUN的精确恢复输入，不计新实验；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1
+```
+
+### 下一轮 focus 提示
+
+`weekly_concentration`：只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。 相比上轮：该路径本轮未推进，继续而非假称落实；下一轮按逾期排序。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `short_window_momentum`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；只用于明确机制诊断，不授权邻值扩参。
+- `weekly_concentration`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；只用于明确机制诊断，不授权邻值扩参。
+- `biweekly_breakout`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；只用于明确机制诊断，不授权邻值扩参。
+- `turnover_cost`：`hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2`、`hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。

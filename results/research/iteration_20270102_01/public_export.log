@@ -1,0 +1,17 @@
+✓ Exported 4 path1 + 4 path2 + 4 path3 + 4 path4 + 35 hkconnect entries → /Users/valselee/my-code/aiinvestor/results/research/iteration_20270102_01/public_snapshot_validation.json
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20270102_01/validate_exports.py", line 20, in <module>
+    m.main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/generate_public_snapshot.py", line 615, in main
+    export_strategy_detail(
+  File "/Users/valselee/my-code/aiinvestor/scripts/generate_public_snapshot.py", line 412, in export_strategy_detail
+    detail = build_strategy_detail_payload(strategy_id, preferred_tag, market_scope=market_scope)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 1031, in build_strategy_detail_payload
+    view = _load_sample_view(base_id, tag, market_scope=market_scope)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 911, in _load_sample_view
+    _validate_strategy_valuation_freshness(
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 796, in _validate_strategy_valuation_freshness
+    raise StaleStrategyValuationError(
+scripts.export_live_platform_data.StaleStrategyValuationError: a_share core_explore_80_20_equal_weight_winner_core/since_2023_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31

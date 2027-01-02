@@ -1,0 +1,28 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-31 (cache target 2026-12-31, exact prices 667/667)
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2020_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2020_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2017_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2017_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2023_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2023_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2025_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2025_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2026_01 | monthly
+[HK] Running hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair | since_2026_01 | monthly
+
+===== HK Connect Strategy Summary =====
+   sample_tag  path            strategy_name      cagr  max_drawdown  sharpe_ratio
+since_2017_01 path5   沪港通Path5 月度回踩续涨(smoke)  0.069413     -0.328641      0.464013
+since_2017_01 path5 沪港通Path5 月度回踩续涨(年内修复v35)  0.020214     -0.118410      0.383844
+since_2020_01 path5   沪港通Path5 月度回踩续涨(smoke)  0.063578     -0.248362      0.425157
+since_2020_01 path5 沪港通Path5 月度回踩续涨(年内修复v35)  0.019302     -0.107835      0.369872
+since_2023_01 path5   沪港通Path5 月度回踩续涨(smoke)  0.023180     -0.248362      0.214872
+since_2023_01 path5 沪港通Path5 月度回踩续涨(年内修复v35)  0.008716     -0.067861      0.174018
+since_2025_01 path5   沪港通Path5 月度回踩续涨(smoke)  0.069326     -0.248362      0.401320
+since_2025_01 path5 沪港通Path5 月度回踩续涨(年内修复v35)  0.044325     -0.065466      0.646957
+since_2026_01 path5 沪港通Path5 月度回踩续涨(年内修复v35) -0.030763     -0.063711     -0.422065
+since_2026_01 path5   沪港通Path5 月度回踩续涨(smoke) -0.187886     -0.245487     -0.737280
+真实退出联接完成 hkconnect 12779

@@ -5020,3 +5020,43 @@ AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-t
 - `capacity_and_cost_stress`：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`；以此二者做明确机制诊断/参照，不授权邻值扫参。
 
 证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。
+
+## 2027-01-02 本轮记录 · ashare_path2 · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`core_explore_70_30_equal_weight_winner_core` / `core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`，状态COVERAGE_ONLY、判定COVERAGE_ONLY，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**COVERAGE_ONLY / COVERAGE_ONLY**。本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`core_explore_70_30_equal_weight_winner_core`、`core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90`。以下仅补缺或NOT RUN的精确恢复输入，不计新实验；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31
+```
+
+### 下一轮 focus 提示
+
+`medium_cycle_growth`：下一轮优先Path2既有v63与mom61信号消融的真实成交/阶段/个股贡献确认，先验两者除promotion_signal_mode外参数和alpha_pool一致，若不一致先隔离对齐且不编造新ID。A1 cohort第三批保留待办，不能声称余17条已统一。 相比上轮：该路径本轮未推进，继续而非假称落实；下一轮按逾期排序。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+
+下一轮独立growth_elastic候选/强参照完整ID：`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009` / `core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn`；同截止五窗真实贡献确认命令（先核参数/alpha_pool一致，不是补缺）：
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009,core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270103_01/path2_signal_inputs
+```
+
+下一条coverage恢复只补最终guard首个ID，不计探索：
+
+```sh
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_02_98_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31
+```
+
+### Focus 候选池
+
+- `medium_cycle_growth`：`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009`、`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn`；先固定池与参数核验，再按该focus做信号/阶段贡献诊断，不扫相邻参数。
+- `risk_reconfirm_sensitivity`：`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009`、`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn`；先固定池与参数核验，再按该focus做信号/阶段贡献诊断，不扫相邻参数。
+- `underrepresented_families`：`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009`、`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn`；先固定池与参数核验，再按该focus做信号/阶段贡献诊断，不扫相邻参数。
+- `capacity_and_cost_stress`：`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_liqmom_signal_mom61_20261009`、`core_explore_80_20_equal_weight_winner_core__aggr_03_97_prom3_core_6_1_liqmom_elastic_biweekly_risk20_exit40_cap14_cost_guard_v63_underrepresented_lowturn`；先固定池与参数核验，再按该focus做信号/阶段贡献诊断，不扫相邻参数。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。

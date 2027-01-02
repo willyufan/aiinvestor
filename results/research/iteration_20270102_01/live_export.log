@@ -1,0 +1,17 @@
+/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py:1443: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  connect = pd.read_csv(connect_list_path)
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20270102_01/validate_exports.py", line 20, in <module>
+    m.main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 1888, in main
+    payload = export_live_data()
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 1804, in export_live_data
+    _validate_live_specs_valuation_freshness([*registry_specs, *favorite_specs])
+  File "/Users/valselee/my-code/aiinvestor/scripts/export_live_platform_data.py", line 849, in _validate_live_specs_valuation_freshness
+    raise StaleStrategyValuationError(
+scripts.export_live_platform_data.StaleStrategyValuationError: 正式发布策略的估值截止日落后于最新行情，拒绝导出 stale 收益。
+a_share core_explore_80_20_equal_weight_winner_core/since_2023_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31
+a_share core_explore_70_30_equal_weight_winner_core/since_2023_01 valuation_as_of=2026-12-28 早于 raw data_as_of=2026-12-31
+请先执行：
+AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --family-scope live_active --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01

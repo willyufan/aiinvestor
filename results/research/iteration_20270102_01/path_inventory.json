@@ -1,0 +1,306 @@
+[
+  {
+    "path": "ashare_path1",
+    "last_confirmed_experiment_date": "2026-12-30",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 3,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_core_multifactor_shape_control_20261008_manual",
+      "core_explore_80_20_total_mv_winner_core__aggr_05_95_prom8_sat_three_stage_buffered_cost_guard_risk20_breadth_v20260907"
+    ],
+    "focus": "core_multifactor_coverage",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_3_1_cash_off_and_cap100__sat_three_stage_buffered_asym13,core_explore_80_20_total_mv_winner_core__aggr_02_98_prom1_core_6_1_promo_6_1_top15_cash_off_and_cap100__sat_three_stage_risk --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20270103_01/cohort_batch3",
+    "next_implementation_or_diagnostic": "A1 cohort第三批未做，保留17条明确请求；本轮core_multifactor实际64/64方向定义仍在，无新增多因子实跑，不以guard覆盖充探索。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "ashare_path2",
+    "last_confirmed_experiment_date": "2026-10-10",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 84,
+    "status": "COVERAGE_ONLY",
+    "candidate_ids": [
+      "core_explore_70_30_equal_weight_winner_core",
+      "core_explore_80_20_equal_weight_winner_core__aggr_02_98_prom2_core_3_1_cash_off_and_cap90"
+    ],
+    "focus": "medium_cycle_growth",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31",
+    "next_implementation_or_diagnostic": "下一轮优先Path2既有v63与mom61信号消融的真实成交/阶段/个股贡献确认，先验两者除promotion_signal_mode外参数和alpha_pool一致，若不一致先隔离对齐且不编造新ID。A1 cohort第三批保留待办，不能声称余17条已统一。",
+    "no_promotion": true,
+    "result": "COVERAGE_ONLY",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01 --only-base-ids core_explore_60_40_equal_weight_winner_core__aggr_01_99_prom1_core_6_1_cash_off_and_cap100 --end-date 2026-12-31"
+  },
+  {
+    "path": "ashare_path3",
+    "last_confirmed_experiment_date": "2027-01-02",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_hold_protection_ablation_20261008_manual_weekly",
+      "core_explore_80_20_equal_weight_winner_core__aggr_08_92_prom6_cost_guard_cap52_hold6_turn04_exit98_risk16_weekly"
+    ],
+    "focus": "risk_downshift",
+    "reason": "",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/exit_diagnostic.py ashare",
+    "next_implementation_or_diagnostic": "hold0仍archive。已完成退出保护联接；只保留描述性归因，停止hold邻值。下次需同一信号目标下局部保护反事实验收，尚未实现不注册。",
+    "no_promotion": true,
+    "result": "archive",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/exit_diagnostic.py ashare"
+  },
+  {
+    "path": "ashare_path4",
+    "last_confirmed_experiment_date": "2026-12-31",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 2,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90",
+      "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn"
+    ],
+    "focus": "theme_signal_quality",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market ashare --only-base-ids core_explore_90_10_total_mv_winner_core__aggr_02_98_prom2_emergent_theme_risk40_cap90,core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/path4",
+    "next_implementation_or_diagnostic": "risk40相对当前signal30 robust在2020/2023 DD恶化36.87/36.68pp，reject；2023净对数优势0.70935中688691/688041合计0.71316，存在明显单票/少票依赖。停止相邻risk/cap/leader调参，改真实主题席位与持仓贡献诊断。signal30近窗-6.72%，进入观察位，不是强稳定winner。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "ashare_path5",
+    "last_confirmed_experiment_date": "2027-01-01",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 1,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "ai_datacenter_power_grid_202607_v0__nextclose_cost_20270101",
+      "core_explore_90_10_equal_weight_winner_core__aggr_13_87_prom22_emergent_theme_quality_gate_signal30_leader78_coverage_penalty_risk08_cap05_exit66_lowturn"
+    ],
+    "focus": "path4_comparison",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/event_nextclose.py",
+    "next_implementation_or_diagnostic": "次日/同敞口扣费20/40/60日+1.926/-2.592/-7.960%，持续性reject；参照600183.SH涨停不可买，比较NOT RUN，不移除该股或追延成交。不再扫权重/持有期。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "ashare_path6",
+    "last_confirmed_experiment_date": "2026-12-28",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 5,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly",
+      "core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5"
+    ],
+    "focus": "short_window_breakout",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_marketcap_etf.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-base-ids core_explore_80_20_equal_weight_winner_core__path6_short_window_weekly_pullback_top3_cashoff_v4_weekly,core_explore_80_20_total_mv_winner_core__path6_short_window_monthly_3_1_top2_risk15_v5",
+    "next_implementation_or_diagnostic": "只竞争2025/2026两窗。下一轮先复核周频回踩与月度两股篮子的实际风险阶段/费用归因；本轮共享估值修复影响未独立验证的结果不进正式跨窗赢家。不新增相邻topN。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "ashare_path7",
+    "last_confirmed_experiment_date": "2026-12-30",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 3,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash50_static_fast_pulse_v3_defbar",
+      "core_explore_80_20_equal_weight_winner_core__path7_crash_resilience_cash70_weekly30_fast_combined_v1_defbar"
+    ],
+    "focus": "defensive_sleeve",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20261230_01/replay_path7_fixed.py",
+    "next_implementation_or_diagnostic": "旧现金/脉冲机制新端点确认失败；v3中窗CAGR1.24%/0.93%、2026 -0.26%，reject，停止现金比例/脉冲邻值。兑现最久未跑轮换。下一轮先实现质量低波防守腿+冻结30%周频进攻的双sleeve独立runner；先验防守腿2020/2023 CAGR为正，再验五窗DD与收益代价。未实现，不能给虚构ID回测命令。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "domestic_ai_focus",
+    "last_confirmed_experiment_date": "2027-01-02",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "wide_corr_25_frozenexec25",
+      "wide_corr_25_totalcny25"
+    ],
+    "focus": "risk_error_decomposition",
+    "reason": "",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/path8_stress.py\nPYTHONPATH=. .venv/bin/python results/research/iteration_20270102_01/path8_error_diagnosis.py",
+    "next_implementation_or_diagnostic": "停止该压力包络预测方向。下一次只做对称风险误差归因确认：同冻结四策略和实际成交，固定先波动后相关及反向顺序各做一遍，报告顺序敏感性及均分交互项；先验方差可加总≤1e-10、零方差/空仓和未来注入负例，不改权重/信号，不注册交易ID。独立前向等待12/31信号真实执行及完整20日。",
+    "no_promotion": true,
+    "result": "keep_watch",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/path8_stress.py\nPYTHONPATH=. .venv/bin/python results/research/iteration_20270102_01/path8_error_diagnosis.py"
+  },
+  {
+    "path": "hkconnect_path1",
+    "last_confirmed_experiment_date": "2026-12-31",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 2,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34",
+      "hkconnect_path1_biweekly_lowvol"
+    ],
+    "focus": "biweekly_buffer",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path1_monthly_equal_buffered_weekly_overlay_soft_exit34,hkconnect_path1_biweekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path1_reproduction",
+    "next_implementation_or_diagnostic": "overlay相对当前双周低波robust，2023 CAGR-3.16pp、DD恶化6.88pp；2026 CAGR-10.51%对10.42%，reject。2026净对数缺口0.19608仅0.00053为费用，否定仅频率费用解释；下一步固定目标集合/敞口再分离选股。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path2",
+    "last_confirmed_experiment_date": "2026-12-30",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 3,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path2_theme_entry11_20261007",
+      "hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard"
+    ],
+    "focus": "biweekly_breakout",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path2_theme_entry11_20261007,hkconnect_path2_high_return_monthly_quality_liquidity_v27_cost_guard --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk_signal_reproduction",
+    "next_implementation_or_diagnostic": "入口/退出/信号分位及年度风险阶段联接已兑现，entry11较v27的2020/2023 CAGR仅+0.19/+0.74pp但DD恶化21.75/6.41pp，reject其跨窗稳健假设。下一轮实现同目标集合的敞口/选股分离消融，先做冻结2023和2026信号集合检查；不恢复entry10，不调entry阈值。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path3",
+    "last_confirmed_experiment_date": "2026-12-31",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 2,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path3_theme_fast_weekly_buffered",
+      "hkconnect_path3_stable_weekly_lowvol"
+    ],
+    "focus": "weekly_defensive_overlay",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --capture-selection --only-strategy-ids hkconnect_path3_theme_fast_weekly_buffered,hkconnect_path3_stable_weekly_lowvol --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261231_01/hkconnect_path3_reproduction",
+    "next_implementation_or_diagnostic": "快主题周频2020 CAGR-3.03pp、DD恶化35.54pp，年换手多约2830pp，reject；费用净对数代价0.11866占总缺口0.18976约62.5%，仍有非费用部分。停止缓冲/频率邻值，先同目标集合双成本完整成交诊断。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path4",
+    "last_confirmed_experiment_date": "2027-01-01",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 1,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path4_fixedset_equal_20270101",
+      "hkconnect_path4_liquidity_momentum_biweekly_smoke"
+    ],
+    "focus": "liquidity_momentum",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py double",
+    "next_implementation_or_diagnostic": "固定集合等权中窗CAGR仅+0.131/+0.110pp，2023 DD恶化1.032pp；2026+4.379pp仅keep_watch，未支持2pp防守门槛。不扫配权混合比例。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path5",
+    "last_confirmed_experiment_date": "2027-01-02",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 0,
+    "status": "RUN",
+    "candidate_ids": [
+      "hkconnect_path5_pullback_continuation_monthly_smoke",
+      "hkconnect_path5_pullback_continuation_monthly_quality_retest_v35_ytd_repair"
+    ],
+    "focus": "retest_confirmation",
+    "reason": "",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/exit_diagnostic.py hkconnect",
+    "next_implementation_or_diagnostic": "停止“质量确认已有效”叙述。先实现v35保留全部信号分数/资格池/风险档位/cap/费用，仅取消选股保留状态的结构消融；真实当前持仓仍送交易引擎，不能把组合清空。预跑确认目标确有变化、无未来信息、NAV≤1e-6，再内存注册研究ID做五窗/双成本一次验证。此结构尚未实现，不给虚构ID命令。",
+    "no_promotion": true,
+    "result": "reject",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/exit_diagnostic.py hkconnect"
+  },
+  {
+    "path": "hkconnect_path6",
+    "last_confirmed_experiment_date": "2027-01-01",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 1,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path6_fixedset_equal_20270101",
+      "hkconnect_path6_lowvol_hold18_20261008"
+    ],
+    "focus": "lowvol_liquid_core",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py original\nPYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270103_01/hk_fixedset.py double",
+    "next_implementation_or_diagnostic": "固定集合等权2020 DD改善1.715pp，2023恶化0.649pp，2026收益-1.158pp且换手高，reject；停止等权比例搜索。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path7",
+    "last_confirmed_experiment_date": "2026-12-30",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 3,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7",
+      "hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2"
+    ],
+    "focus": "biweekly_barbell",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python scripts/audit_executed_contributions.py --market hkconnect --only-strategy-ids hkconnect_path7_barbell_quality_growth_biweekly_defensive_core_sleeve_v7,hkconnect_path7_barbell_quality_growth_biweekly_defensive_v2 --sample-tags since_2017_01,since_2020_01,since_2023_01,since_2025_01,since_2026_01 --end-date 2026-12-31 --output-dir results/research/iteration_20261230_01/hk7_reproduction",
+    "next_implementation_or_diagnostic": "v7/v2五窗及净NAV确认完成，v7中窗收益代价-0.17/-1.46pp，2023 DD反而恶化0.84pp、2026改善3.74pp。keep_watch，不能泛化为各阶段均占优。下一轮先按年度/风险状态联接实际股票贡献，判断近窗低回撤是否仅特定资产驱动，不扫core比例。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  },
+  {
+    "path": "hkconnect_path8",
+    "last_confirmed_experiment_date": "2026-12-28",
+    "date_basis": "历史报告可确认下界；不把最新comparison估值日当研究日期",
+    "days_since": 5,
+    "status": "NOT RUN",
+    "candidate_ids": [
+      "hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2",
+      "hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1"
+    ],
+    "focus": "weekly_concentration",
+    "reason": "本轮优先三线新假设与逾期A3/HK5联接；未分配新机制回测，既有方向维持停止/待实现，不能用同步/旧窗口充配额。",
+    "next_replay_command": "AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python backtest_hkconnect.py --end-date 2026-12-31 --sample-tags since_2025_01,since_2026_01 --only-strategy-ids hkconnect_path8_short_window_momentum_weekly_top5_cashoff_v2,hkconnect_path8_short_window_momentum_weekly_top8_risk20_v1",
+    "next_implementation_or_diagnostic": "只竞争2025/2026；下一轮固定top5现金关闭与top8防守，核验修复复权后真实收益和费用；数据修复同步不计探索，未做长窗不得进跨窗正式winner。",
+    "no_promotion": true,
+    "result": "NOT RUN",
+    "restore_command_is_new_experiment": false,
+    "actual_run_command": null
+  }
+]

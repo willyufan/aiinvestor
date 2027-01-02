@@ -1,0 +1,323 @@
+{
+  "as_of": "2026-12-31",
+  "nonoverlap": {
+    "wide_corr_25_frozenexec25": {
+      "false_negative": {
+        "count": 4,
+        "mean_variance_components": {
+          "variance_vol_delta": -0.0028460481375051252,
+          "variance_corr_delta": 0.018096831286172822,
+          "volatility_variance_delta": 0.03684356411634247,
+          "correlation_variance_delta": 0.029960429335136873,
+          "path_and_drift_variance_delta": -0.0088891666022495,
+          "prediction_variance_error": -0.05032014791163104
+        },
+        "stress_dates": {
+          "2025-04-07": 3,
+          "2022-03-15": 1
+        },
+        "median_stress_age_calendar_days": 312.5,
+        "base_mae": 0.1186210421399187,
+        "envelope_mae": 0.07479411553733376
+      },
+      "false_positive": {
+        "count": 18,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.056482241264880245,
+          "variance_corr_delta": 0.020494383448447676,
+          "volatility_variance_delta": -0.014909501893383695,
+          "correlation_variance_delta": -0.0019168968979899953,
+          "path_and_drift_variance_delta": 0.00047592331287895,
+          "prediction_variance_error": 0.09380302350470172
+        },
+        "stress_dates": {
+          "2020-03-23": 11,
+          "2022-03-15": 3,
+          "2025-04-07": 2,
+          "2026-07-20": 2
+        },
+        "median_stress_age_calendar_days": 297.5,
+        "base_mae": 0.0392688487438185,
+        "envelope_mae": 0.15484061225391677
+      },
+      "true_negative": {
+        "count": 10,
+        "mean_variance_components": {
+          "variance_vol_delta": -0.00752508900015537,
+          "variance_corr_delta": 0.0104477479516191,
+          "volatility_variance_delta": -0.012536001827464486,
+          "correlation_variance_delta": -0.00160006579274217,
+          "path_and_drift_variance_delta": 0.0011971907901378,
+          "prediction_variance_error": 0.02468428414862498
+        },
+        "stress_dates": {
+          "2022-03-15": 5,
+          "2020-03-23": 2,
+          "2025-04-07": 2,
+          "2026-10-27": 1
+        },
+        "median_stress_age_calendar_days": 392.0,
+        "base_mae": 0.06107424592045472,
+        "envelope_mae": 0.07522525952862172
+      },
+      "true_positive": {
+        "count": 6,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.05334980094758035,
+          "variance_corr_delta": 0.03356999005670567,
+          "volatility_variance_delta": 0.03574987636545595,
+          "correlation_variance_delta": 0.0173664794218623,
+          "path_and_drift_variance_delta": -0.0008249039319032326,
+          "prediction_variance_error": 0.03380343521696777
+        },
+        "stress_dates": {
+          "2020-03-23": 3,
+          "2025-04-07": 2,
+          "2026-07-20": 1
+        },
+        "median_stress_age_calendar_days": 426.0,
+        "base_mae": 0.08709098924361415,
+        "envelope_mae": 0.05682723619848456
+      }
+    },
+    "wide_corr_25_totalcny25": {
+      "false_negative": {
+        "count": 3,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.0038690919130951666,
+          "variance_corr_delta": 0.018109368806702598,
+          "volatility_variance_delta": 0.025045987890097432,
+          "correlation_variance_delta": 0.022995901604537197,
+          "path_and_drift_variance_delta": 0.0012944001576790335,
+          "prediction_variance_error": -0.02606342877483686
+        },
+        "stress_dates": {
+          "2025-04-07": 2,
+          "2022-03-15": 1
+        },
+        "median_stress_age_calendar_days": 176.0,
+        "base_mae": 0.11406263268578676,
+        "envelope_mae": 0.055626730549006805
+      },
+      "false_positive": {
+        "count": 18,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.056482241264880315,
+          "variance_corr_delta": 0.020494383448447763,
+          "volatility_variance_delta": -0.014909501893383711,
+          "correlation_variance_delta": -0.001916896897990017,
+          "path_and_drift_variance_delta": 0.0005309729888741501,
+          "prediction_variance_error": 0.09380302350470192
+        },
+        "stress_dates": {
+          "2020-03-23": 11,
+          "2022-03-15": 3,
+          "2025-04-07": 2,
+          "2026-07-20": 2
+        },
+        "median_stress_age_calendar_days": 297.5,
+        "base_mae": 0.039131305812768434,
+        "envelope_mae": 0.15470306932286693
+      },
+      "true_negative": {
+        "count": 10,
+        "mean_variance_components": {
+          "variance_vol_delta": -0.00752508900015537,
+          "variance_corr_delta": 0.0104477479516191,
+          "volatility_variance_delta": -0.012536001827464486,
+          "correlation_variance_delta": -0.00160006579274217,
+          "path_and_drift_variance_delta": 0.00119719079013775,
+          "prediction_variance_error": 0.02468428414862498
+        },
+        "stress_dates": {
+          "2022-03-15": 5,
+          "2020-03-23": 2,
+          "2025-04-07": 2,
+          "2026-10-27": 1
+        },
+        "median_stress_age_calendar_days": 392.0,
+        "base_mae": 0.061074245920454406,
+        "envelope_mae": 0.07522525952862173
+      },
+      "true_positive": {
+        "count": 7,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.042115388844458444,
+          "variance_corr_delta": 0.031700314275486155,
+          "volatility_variance_delta": 0.04196562481572327,
+          "correlation_variance_delta": 0.023044856050352096,
+          "path_and_drift_variance_delta": -0.0073942612086179416,
+          "prediction_variance_error": 0.009492197137598413
+        },
+        "stress_dates": {
+          "2020-03-23": 3,
+          "2025-04-07": 3,
+          "2026-07-20": 1
+        },
+        "median_stress_age_calendar_days": 449.0,
+        "base_mae": 0.09404917134475545,
+        "envelope_mae": 0.06810881159178725
+      }
+    },
+    "wide_corr_25": {
+      "false_negative": {
+        "count": 3,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.0038690919130951666,
+          "variance_corr_delta": 0.018109368806702598,
+          "volatility_variance_delta": 0.025045987890097432,
+          "correlation_variance_delta": 0.022995901604537197,
+          "path_and_drift_variance_delta": 0.001294400157678433,
+          "prediction_variance_error": -0.026063428774836833
+        },
+        "stress_dates": {
+          "2025-04-07": 2,
+          "2022-03-15": 1
+        },
+        "median_stress_age_calendar_days": 176.0,
+        "base_mae": 0.11406263268578576,
+        "envelope_mae": 0.0556267305490058
+      },
+      "false_positive": {
+        "count": 13,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.07280847612245003,
+          "variance_corr_delta": 0.02200818988857806,
+          "volatility_variance_delta": -0.022854137760579558,
+          "correlation_variance_delta": -0.0027411698559060417,
+          "path_and_drift_variance_delta": -0.0001931789297152651,
+          "prediction_variance_error": 0.12041197362751382
+        },
+        "stress_dates": {
+          "2020-03-23": 8,
+          "2022-03-15": 3,
+          "2025-04-07": 1,
+          "2026-07-20": 1
+        },
+        "median_stress_age_calendar_days": 312.0,
+        "base_mae": 0.0543107621930072,
+        "envelope_mae": 0.18358653253887544
+      },
+      "true_negative": {
+        "count": 10,
+        "mean_variance_components": {
+          "variance_vol_delta": -0.0076334133633175205,
+          "variance_corr_delta": 0.01046730224337708,
+          "volatility_variance_delta": -0.012669247506888656,
+          "correlation_variance_delta": -0.0016082017713538997,
+          "path_and_drift_variance_delta": 0.00154664163347137,
+          "prediction_variance_error": 0.024826748809643244
+        },
+        "stress_dates": {
+          "2022-03-15": 5,
+          "2020-03-23": 2,
+          "2025-04-07": 2,
+          "2026-10-27": 1
+        },
+        "median_stress_age_calendar_days": 392.0,
+        "base_mae": 0.06193321435889924,
+        "envelope_mae": 0.07599133496939971
+      },
+      "true_positive": {
+        "count": 12,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.050391651340706035,
+          "variance_corr_delta": 0.034968046550354494,
+          "volatility_variance_delta": 0.022384019110397908,
+          "correlation_variance_delta": 0.016245706533649894,
+          "path_and_drift_variance_delta": -0.003768187453108583,
+          "prediction_variance_error": 0.047173703059896314
+        },
+        "stress_dates": {
+          "2020-03-23": 6,
+          "2025-04-07": 4,
+          "2026-07-20": 2
+        },
+        "median_stress_age_calendar_days": 373.0,
+        "base_mae": 0.06722288026421926,
+        "envelope_mae": 0.10361753952865775
+      }
+    },
+    "ref_raw_25": {
+      "false_negative": {
+        "count": 3,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.005120944100965233,
+          "variance_corr_delta": 0.017412563216649166,
+          "volatility_variance_delta": 0.0249343466260146,
+          "correlation_variance_delta": 0.021730017365202598,
+          "path_and_drift_variance_delta": 0.001094686581372133,
+          "prediction_variance_error": -0.0241308566736028
+        },
+        "stress_dates": {
+          "2025-04-07": 2,
+          "2022-03-15": 1
+        },
+        "median_stress_age_calendar_days": 176.0,
+        "base_mae": 0.11053131591566366,
+        "envelope_mae": 0.05131707511373635
+      },
+      "false_positive": {
+        "count": 14,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.08113826135737037,
+          "variance_corr_delta": 0.023789772364610193,
+          "volatility_variance_delta": -0.022407368266790604,
+          "correlation_variance_delta": -0.0018494603140710145,
+          "path_and_drift_variance_delta": 0.0005638075692707001,
+          "prediction_variance_error": 0.12918486230284235
+        },
+        "stress_dates": {
+          "2020-03-23": 11,
+          "2022-03-15": 2,
+          "2025-04-07": 1
+        },
+        "median_stress_age_calendar_days": 448.0,
+        "base_mae": 0.05151474859713344,
+        "envelope_mae": 0.20108987390559283
+      },
+      "true_negative": {
+        "count": 11,
+        "mean_variance_components": {
+          "variance_vol_delta": -0.0009909291274757175,
+          "variance_corr_delta": 0.009744471661057236,
+          "volatility_variance_delta": -0.006567863349082745,
+          "correlation_variance_delta": -0.0011213284910323547,
+          "path_and_drift_variance_delta": 0.002407647779554009,
+          "prediction_variance_error": 0.019449594641975113
+        },
+        "stress_dates": {
+          "2022-03-15": 6,
+          "2020-03-23": 3,
+          "2025-04-07": 2
+        },
+        "median_stress_age_calendar_days": 442.0,
+        "base_mae": 0.05184117236834607,
+        "envelope_mae": 0.06825313831564848
+      },
+      "true_positive": {
+        "count": 12,
+        "mean_variance_components": {
+          "variance_vol_delta": 0.04077722166281177,
+          "variance_corr_delta": 0.0286525210272605,
+          "volatility_variance_delta": 0.03524276170026899,
+          "correlation_variance_delta": 0.022181431776030037,
+          "path_and_drift_variance_delta": -0.0002644525567585745,
+          "prediction_variance_error": 0.012043938257073367
+        },
+        "stress_dates": {
+          "2020-03-23": 4,
+          "2025-04-07": 4,
+          "2022-03-15": 2,
+          "2026-07-20": 2
+        },
+        "median_stress_age_calendar_days": 418.5,
+        "base_mae": 0.08027672782232355,
+        "envelope_mae": 0.12229492628986037
+      }
+    }
+  },
+  "max_reconciliation_error": 2.220446049250313e-16,
+  "evaluation_check": "冻结投影估计本来≤25%，以26%做告警时基线召回0是构造属性，不能单靠召回提升宣称预测有效；同时看误报与连续风险MAE。",
+  "limits": "固定先波动后相关，顺序敏感；false_positive等为事后诊断标签，未来协方差从不参与历史压力选择。模型事后选择，未独立OOS。"
+}

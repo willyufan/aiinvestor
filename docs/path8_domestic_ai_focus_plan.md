@@ -250,3 +250,28 @@ PYTHONPATH=. .venv/bin/python results/research/iteration_20270101_01/path8_risk_
 - `risk_calibration`：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`；以此二者做明确机制诊断/参照，不授权邻值扫参。
 
 证据：`results/research/iteration_20270101_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270101.md`。正式active/evict/archive新增均0；HK5无效干预仅归档本轮研究定义，不改正式弱观察位。
+
+## 2027-01-02 本轮记录 · domestic_ai_focus · 20270102_01
+
+### 上一轮候选与结果摘要
+
+上轮候选/参照`wide_corr_25_frozenexec25` / `wide_corr_25_totalcny25`，状态RUN、判定keep_watch，证据`results/research/iteration_20270101_01/scorecard.json`。 本轮**RUN / keep_watch**。压力矩阵召回提高但误报远超20pp，连续风险MAE恶化，不接入择时、不扫窗口/预算。冻结交易策略仍keep_watch。 同截止关键指标与差值见本轮scorecard；未跑不覆盖原结论。
+
+### 本轮候选 ID 与命令
+
+候选/参照：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`。以下本轮真实新假设/机制诊断实跑；复现前复制runner至新唯一目录并调整输出，保留本轮冻结证据；归档ID仅诊断，不恢复active。
+
+```sh
+PYTHONPATH=. AIINVESTOR_FORCE_OFFLINE=1 .venv/bin/python results/research/iteration_20270102_01/path8_stress.py
+PYTHONPATH=. .venv/bin/python results/research/iteration_20270102_01/path8_error_diagnosis.py
+```
+
+### 下一轮 focus 提示
+
+`risk_error_decomposition`：停止该压力包络预测方向。下一次只做对称风险误差归因确认：同冻结四策略和实际成交，固定先波动后相关及反向顺序各做一遍，报告顺序敏感性及均分交互项；先验方差可加总≤1e-10、零方差/空仓和未来注入负例，不改权重/信号，不注册交易ID。独立前向等待12/31信号真实执行及完整20日。 相比上轮：兑现已承诺的退出/风险诊断，依据结果停止无效预测或扩参。 未实现ID保持null。中窗CAGR下降>3pp、DD恶化>5pp或Sharpe下降>0.3不得promote，独立OOS/费用/容量缺失最多观察。
+
+### Focus 候选池
+
+- `risk_error_decomposition`：`wide_corr_25_frozenexec25`、`wide_corr_25_totalcny25`；只用于明确机制诊断，不授权邻值扩参。
+
+证据：`results/research/iteration_20270102_01/scorecard.json`、`path_inventory.json`、`docs/research_iteration_20270102.md`。新增正式active/evict/archive均0；旧归档状态保持，历史快照保留。

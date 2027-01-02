@@ -1,0 +1,79 @@
+{
+  "false_negative": {
+    "count": 4,
+    "mean_variance_components": {
+      "variance_vol_delta": -0.0028460481375051252,
+      "variance_corr_delta": 0.018096831286172822,
+      "volatility_variance_delta": 0.03684356411634247,
+      "correlation_variance_delta": 0.029960429335136873,
+      "path_and_drift_variance_delta": -0.0088891666022495,
+      "prediction_variance_error": -0.05032014791163104
+    },
+    "stress_dates": {
+      "2025-04-07": 3,
+      "2022-03-15": 1
+    },
+    "median_stress_age_calendar_days": 312.5,
+    "base_mae": 0.1186210421399187,
+    "envelope_mae": 0.07479411553733376
+  },
+  "false_positive": {
+    "count": 18,
+    "mean_variance_components": {
+      "variance_vol_delta": 0.056482241264880245,
+      "variance_corr_delta": 0.020494383448447676,
+      "volatility_variance_delta": -0.014909501893383695,
+      "correlation_variance_delta": -0.0019168968979899953,
+      "path_and_drift_variance_delta": 0.00047592331287895,
+      "prediction_variance_error": 0.09380302350470172
+    },
+    "stress_dates": {
+      "2020-03-23": 11,
+      "2022-03-15": 3,
+      "2025-04-07": 2,
+      "2026-07-20": 2
+    },
+    "median_stress_age_calendar_days": 297.5,
+    "base_mae": 0.0392688487438185,
+    "envelope_mae": 0.15484061225391677
+  },
+  "true_negative": {
+    "count": 10,
+    "mean_variance_components": {
+      "variance_vol_delta": -0.00752508900015537,
+      "variance_corr_delta": 0.0104477479516191,
+      "volatility_variance_delta": -0.012536001827464486,
+      "correlation_variance_delta": -0.00160006579274217,
+      "path_and_drift_variance_delta": 0.0011971907901378,
+      "prediction_variance_error": 0.02468428414862498
+    },
+    "stress_dates": {
+      "2022-03-15": 5,
+      "2020-03-23": 2,
+      "2025-04-07": 2,
+      "2026-10-27": 1
+    },
+    "median_stress_age_calendar_days": 392.0,
+    "base_mae": 0.06107424592045472,
+    "envelope_mae": 0.07522525952862172
+  },
+  "true_positive": {
+    "count": 6,
+    "mean_variance_components": {
+      "variance_vol_delta": 0.05334980094758035,
+      "variance_corr_delta": 0.03356999005670567,
+      "volatility_variance_delta": 0.03574987636545595,
+      "correlation_variance_delta": 0.0173664794218623,
+      "path_and_drift_variance_delta": -0.0008249039319032326,
+      "prediction_variance_error": 0.03380343521696777
+    },
+    "stress_dates": {
+      "2020-03-23": 3,
+      "2025-04-07": 2,
+      "2026-07-20": 1
+    },
+    "median_stress_age_calendar_days": 426.0,
+    "base_mae": 0.08709098924361415,
+    "envelope_mae": 0.05682723619848456
+  }
+}

@@ -1,0 +1,29 @@
+/Users/valselee/my-code/aiinvestor/backtest_marketcap_etf.py:18340: DtypeWarning: Columns (0: type_name) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path)
+[Warn] 港股 trade_calendar 更新失败，回退使用本地缓存。
+[HK Data] prepared panel covers 2026-12-31 (cache target 2026-12-31, exact prices 667/667)
+[HK] Running hkconnect_path5_pullback_continuation_monthly_smoke | since_2020_01 | monthly
+Traceback (most recent call last):
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20270102_01/exit_diagnostic.py", line 65, in <module>
+    audit.main()
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 232, in main
+    engine.main()
+  File "/Users/valselee/my-code/aiinvestor/backtest_hkconnect.py", line 11258, in main
+    equity_curve, monthly_returns, annual_returns, latest_weights, weights_history, turnover, summary = run_hk_backtest(prepared, strategy_config)
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 196, in run
+    result=original_run(prepared,config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/results/research/iteration_20270102_01/exit_diagnostic.py", line 60, in run
+    result=original_run(prepared,config);state['active']=False
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/backtest_hkconnect.py", line 10901, in run_hk_backtest
+    positions, cash_value, gross_positions, gross_cash_value, trade_stats = compute_rebalance_trades(
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 175, in trade
+    gross_shadow = all(b[key] == 0.0 for key in ('buy_commission', 'sell_commission_rate', 'stamp_rate_override'))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/valselee/my-code/aiinvestor/scripts/audit_executed_contributions.py", line 175, in <genexpr>
+    gross_shadow = all(b[key] == 0.0 for key in ('buy_commission', 'sell_commission_rate', 'stamp_rate_override'))
+                       ~^^^^^
+KeyError: 'buy_commission'
